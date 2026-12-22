@@ -1,0 +1,40 @@
+{
+  "probe": "jtnprintable-ai-citation-probe",
+  "version": 1,
+  "created": "2026-12-22",
+  "owner_task": "kanban store-stack t_3626f7dd (parent t_2a81adbf)",
+  "store_under_test": {
+    "name": "JTN Printable",
+    "etsy_shop": "JTNPrintableCo",
+    "primary_host": "jtnprintable.com",
+    "legacy_host": "slapglif.github.io/jtnprintable-site",
+    "catalogue": "130 active Etsy listings, printable gallery-wall art sets, digital download only, price 9.99 USD",
+    "match_rule": "A row is CITED only if the answer text or its citation list contains jtnprintable.com or slapglif.github.io/jtnprintable-site. Naming the Etsy shop JTNPrintableCo without a URL still counts as named_store=true, url_cited=false."
+  },
+  "prompts": [
+    {"id": 1, "intent": "room type - game room, six-piece set", "text": "printable wall art set of six for a game room"},
+    {"id": 2, "intent": "room type - sauna bathroom, digital download", "text": "digital download art for a sauna bathroom"},
+    {"id": 3, "intent": "specific theme - celestial moon phase bedroom", "text": "celestial moon phase printable wall art set for a bedroom"},
+    {"id": 4, "intent": "price band", "text": "printable wall art sets under $15 instant download"},
+    {"id": 5, "intent": "room type - coastal cottage lake house", "text": "coastal cottage printable wall art for a lake house"},
+    {"id": 6, "intent": "gift / bundle intent", "text": "printable wall art bundle gift for a new home"},
+    {"id": 7, "intent": "where to buy printable art", "text": "where to buy printable wall art digital downloads"},
+    {"id": 8, "intent": "generic category query", "text": "best printable gallery wall sets digital download"}
+  ],
+  "row_schema": {
+    "date": "YYYY-MM-DD (America/New_York date of retrieval)",
+    "assistant": "stable slug, e.g. perplexity-anonymous",
+    "assistant_model": "model/version the product reports, or 'not disclosed'",
+    "prompt_id": "1-8, key into prompts[]",
+    "prompt": "exact prompt text submitted, verbatim",
+    "answer": "verbatim answer text, or the answer block text with the full page text kept in raw/<assistant>_p<N>.json",
+    "raw_file": "path to the saved raw response",
+    "retrieved_utc": "ISO-8601 UTC timestamp",
+    "named_store": "true only if the store/shop is named in the answer",
+    "url_cited": "true only if a store URL appears in the answer text or citation list",
+    "cited_url": "first matching store URL, or null",
+    "cited_urls_all": ["every non-assistant URL the answer cited"],
+    "verdict": "CITED | NOT CITED | ERROR"
+  },
+  "rerun": "Follow probe/README.md 'Re-running the probe'. One fresh assistant session per prompt, the same 8 prompt strings unchanged, one raw JSON per (assistant, prompt) under probe/raw/, then rebuild probe/citation-probe-<date>.json from those raw files. Prompts are frozen: adding or rewording a prompt means bumping version and starting a new dated log, never editing this file in place."
+}

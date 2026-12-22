@@ -23,6 +23,7 @@ This repository contains static public site source only. It contains no credenti
 - [Sitemap](https://jtnprintable.com/sitemap.xml)
 - [RSS collection feed](https://jtnprintable.com/feed.xml)
 - [AI discovery map](https://jtnprintable.com/llms.txt)
+- [AI-assistant citation probe](https://jtnprintable.com/probe/README.md) — 8 buyer prompts x 4 answer surfaces, measured 2026-12-22 (0 of 25 rows cited the shop)
 
 - [Mahjong Game Room Wall Art Guide](https://jtnprintable.com/mahjong-game-room-wall-art/?utm_source=github&utm_medium=repository_readme&utm_campaign=owned_discovery_2026q3)
 
