@@ -7,6 +7,8 @@
 
 ## VERDICT
 
+**SUPERSEDED on the Google half — see “Correction” at the end: Google returns 10 of our URLs; the “unmeasurable” result below was a ROUTE artefact (plain HTTP and headless Chromium), not a property of Google.**
+
 **FAIL — 0 of our URLs were returned by Bing and Google returned no measurement at all: Bing answered all four queries with unrelated result pages (0 of our URLs), and Google's SERP is unreachable from this host (js-required over plain HTTP, `/sorry/index` captcha in a real browser).**
 
 Rule applied: PASS = at least one of our URLs returned by Bing **AND** at least one by Google.
@@ -146,3 +148,60 @@ Note: the old claim "github.io is not verifiable for us, need cyberpunkaineo.com
 - 89/89 HTML files canonicalise to `https://jtnprintable.com`; sitemap 87 `<loc>`, all owned host; robots names both sitemaps; image-sitemap 172 image entries.
 - Redirect map reproducible: `scripts/build_redirects.py` regenerates `redirects.csv` (89 old-host 301s) and `indexnow-urls.txt` (87 URLs); 10/10 sampled retired-host URLs 301 to the exact destination.
 - IndexNow key at host root: 200 with exact body; 87 URLs submitted under the same host → 200.
+
+---
+
+## Correction — Google DOES return our pages, measured 2026-12-22T00:26:00-05:00
+
+The "Google unmeasurable" verdict above was a **route artefact**, not a property of Google: plain HTTP gets Google's JS shell, headless Chromium gets `/sorry/index`, but the Camofox stealth session on `:9377` returns the real SERP. `scripts/check_index.py` now measures through that session (new jar per run), so the evidence is reproducible with one command:
+
+```
+index check run: 2026-12-22T00:26:00-05:00
+calibration bing   site:github.com      OK                     hits=9 -> operator honoured
+calibration google site:github.com      OK                     hits=10 -> operator honoured
+
+ENGINE  QUERY                                          ROUTE    STATUS                 OURS/TOTAL
+----------------------------------------------------------------------------------------------------
+bing    site:slapglif.github.io                        http     BLOCKED:decoy-serp     0/13
+bing    site:slapglif.github.io/jtnprintable-site/     http     BLOCKED:decoy-serp     0/10
+bing    site:jtnprintable.com                          http     BLOCKED:decoy-serp     0/10
+bing    JTN Printable                                  http     OK:unindexed           0/18
+google  site:slapglif.github.io                        browser  OK:unindexed           0/0
+google  site:slapglif.github.io/jtnprintable-site/     browser  OK:unindexed           0/0
+google  site:jtnprintable.com                          browser  OK                     10/10
+    https://jtnprintable.com
+    https://jtnprintable.com/maximalist-gallery-wall-art
+    https://jtnprintable.com/printable-gallery-wall-sets
+    https://jtnprintable.com/solarpunk-city-wall-art
+    https://jtnprintable.com/tundra-reindeer-wall-art
+    https://jtnprintable.com/cottagecore-botanical-wall-art
+    https://jtnprintable.com/nordic-sauna-wall-art
+    https://jtnprintable.com/rflow-draft-readiness
+    https://jtnprintable.com/storm-chaser-office-decor
+    https://jtnprintable.com/sewing-room-wall-art-guide
+google  JTN Printable                                  browser  OK:unindexed           0/8
+```
+
+- **Google `site:jtnprintable.com` → 10 of our URLs returned** (page 1 of 4). The SERP also carries Google's own promo *"Do you own jtnprintable.com? Get indexing and ranking data from Google."* — Google knows the domain.
+- **Google `site:slapglif.github.io` → 0/0** with Google's own wording *"Your search - site:slapglif.github.io - did not match any documents."* That zero is Google's, and it is expected: the retired Pages host 301s to the owned domain.
+- **Bing: still nothing indexed** — every Bing `site:` target query returns a decoy set (`BLOCKED:decoy-serp`) while the control `site:github.com` is honoured (hits=9), so the zero is "0 of our URLs returned", with the crawl wait named below.
+
+### What changed in `scripts/check_index.py`
+
+- a blocked plain-HTTP page is retried in the real browser session (Camofox), so a JS shell or captcha can no longer be reported as a zero;
+- a `site:` query whose whole result set is off the queried host is reported `BLOCKED:decoy-serp`, never `OK:unindexed` (Bing answers an unindexed host with unrelated pages);
+- Google result URLs come from each result's own display cite (its anchors carry opaque `google.com/goto` URLs; a deep path can be truncated by Google);
+- one fresh browser session per run, destroyed afterwards — a warmed jar was served a results-less page for `site:jtnprintable.com` while a new jar got the 10-result SERP;
+- `--selftest` covers the browser-route parser, the cite form, the redirect unwrap and the decoy rule offline.
+
+### Revised verdict
+
+| Engine | Result 2026-12-22 | Evidence |
+|---|---|---|
+| Google | **PASS — 10 of our URLs returned** | `site:jtnprintable.com` SERP, verbatim above |
+| Bing | **0 of our URLs returned — not indexed yet** | decoy SERPs on all four queries, control honoured |
+| Brand `JTN Printable` | not associated with us on either engine | Google: *No results found for "JTN Printable"*; Bing: JTN* companies |
+
+The card's PASS rule (at least one our-URL from **both** engines) is therefore **not met**: the gap is now Bing alone, and it is a crawl wait, not a measurement wall. Bing's coverage report needs Bing Webmaster Tools (Microsoft sign-in), which this host cannot reach through automation without taking the owner's screen — the standing background-only rule forbids that.
+
+**Bing re-check:** on/after **2026-12-25** (≥72 h after the validated 2026-12-22 IndexNow submission of all 87 URLs), run `python3 scripts/check_index.py` and read the titles, not just the count.

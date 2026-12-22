@@ -43,6 +43,9 @@ catalogue fetch errors, returns zero active listings, or comes back short.
 ## Search-index check (Bing + Google)
 
 `scripts/check_index.py` measures whether the engines return our own URLs. Stdlib only, no keys, read-only.
+It fetches over HTTP first and retries a blocked page (Google's JS shell, a captcha) in the Camofox
+browser session on `:9377`, using a fresh session per run — a plain-HTTP or headless-only measurement
+reports a false zero for Google, which is why the route is printed per row.
 
 ```sh
 python3 scripts/check_index.py             # live run: one row per engine x query + the raw our-host URLs
