@@ -20,11 +20,11 @@ This repository contains static public site source only. It contains no credenti
 
 ## Discovery endpoints
 
-- [Sitemap](https://slapglif.github.io/jtnprintable-site/sitemap.xml)
-- [RSS collection feed](https://slapglif.github.io/jtnprintable-site/feed.xml)
-- [AI discovery map](https://slapglif.github.io/jtnprintable-site/llms.txt)
+- [Sitemap](https://jtnprintable.com/sitemap.xml)
+- [RSS collection feed](https://jtnprintable.com/feed.xml)
+- [AI discovery map](https://jtnprintable.com/llms.txt)
 
-- [Mahjong Game Room Wall Art Guide](https://slapglif.github.io/jtnprintable-site/mahjong-game-room-wall-art/?utm_source=github&utm_medium=repository_readme&utm_campaign=owned_discovery_2026q3)
+- [Mahjong Game Room Wall Art Guide](https://jtnprintable.com/mahjong-game-room-wall-art/?utm_source=github&utm_medium=repository_readme&utm_campaign=owned_discovery_2026q3)
 
 ## Generating the discovery files
 
@@ -56,4 +56,22 @@ measurement; `ERROR:<code>` = transport failure. A `calibration` line per engine
 unrelated results for a site it has nothing from, which would otherwise read as a real zero.
 Google answers plain HTTP with a JS-required shell, so its rows stay `BLOCKED` until fetched
 through a real browser session. Exit code is 0 whenever the run completed, blocked or not.
+
+## Redirect map and IndexNow URL list
+
+`scripts/build_redirects.py` derives both artefacts from the pages on disk and their
+`rel=canonical`, so they cannot drift from what the site serves:
+
+```sh
+python3 scripts/build_redirects.py
+```
+
+- `redirects.csv` — every retired `slapglif.github.io/jtnprintable-site/...` URL mapped to its
+  `jtnprintable.com` equivalent with `status=301`. The old host already blanket-301s to the owned
+  domain; this file is the reproducible record of the intended map.
+- `indexnow-urls.txt` — one line per unique canonical URL (87), the batch posted to IndexNow.
+
+It exits non-zero if any page lacks a canonical, canonicalises off the owned host, or if
+`sitemap.xml` names a URL that is not a page on disk. A second run is byte-identical.
+
 
