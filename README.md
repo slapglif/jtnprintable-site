@@ -25,3 +25,21 @@ This repository contains static public site source only. It contains no credenti
 - [AI discovery map](https://slapglif.github.io/jtnprintable-site/llms.txt)
 
 - [Mahjong Game Room Wall Art Guide](https://slapglif.github.io/jtnprintable-site/mahjong-game-room-wall-art/?utm_source=github&utm_medium=repository_readme&utm_campaign=owned_discovery_2026q3)
+
+## Search-index check (Bing + Google)
+
+`scripts/check_index.py` measures whether the engines return our own URLs. Stdlib only, no keys, read-only.
+
+```sh
+python3 scripts/check_index.py             # live run: one row per engine x query + the raw our-host URLs
+python3 scripts/check_index.py --selftest  # offline check of the parser and the BLOCKED path
+```
+
+`STATUS` values: `OK:unindexed` = the engine honoured the query and returned none of our URLs;
+`BLOCKED:<reason>` = consent/captcha/JS-required page or a decoy result set, so the zero is not a
+measurement; `ERROR:<code>` = transport failure. A `calibration` line per engine queries
+`site:github.com` first and only trusts zeros when that control returns github.com — Bing serves
+unrelated results for a site it has nothing from, which would otherwise read as a real zero.
+Google answers plain HTTP with a JS-required shell, so its rows stay `BLOCKED` until fetched
+through a real browser session. Exit code is 0 whenever the run completed, blocked or not.
+
