@@ -251,6 +251,14 @@ lines = [
     "## Canonical site",
     f"- Primary and canonical public URL: {BASE}",
     "",
+    # Dated by hand on purpose: TODAY would change the body every day and break
+    # the byte-identical-rerun invariant (and therefore every meaningful diff).
+    "## About ai.txt",
+    "- 2026-12-22 status: https://jtnprintable.com/ai.txt returns 404; no ai.txt is published, by the decision below.",
+    "- What it would add: Spawning's ai.txt (https://site.spawning.ai/spawning-ai-txt) is a root-level, robots.txt-style declaration of whether a site's text and images may be used to TRAIN AI models, read when media is downloaded rather than when the page is crawled. It is a training-permission file only: robots.txt (RFC 9309) governs crawl access and this file is a discovery map, so it would duplicate neither.",
+    "- Decision: DO NOT ADD. This shop wants AI assistants to find and cite it, and ai.txt expresses only training permission - the opposite. No reader is documented either: OpenAI's and Google's crawler docs and RFC 9309 mention robots.txt 86 times between them and ai.txt 0 (checked 2026-12-22), so publishing one would change no assistant's behaviour while adding a file that must itself be generated and kept in sync.",
+    "- If revisited: generate /ai.txt from scripts/update_discovery.py in the same run as llms.txt (never by hand), body 'User-Agent: *' plus 'Allow: /' with per-type Allow for *.jpg, *.png, *.txt and *.html, listed under Discovery endpoints below, with the same policy mirrored in robots.txt where documented crawlers actually look.",
+    "",
 ]
 lookup = {m["slug"]: m for m in pages}
 for heading, slugs in CATEGORY_MAP.items():
