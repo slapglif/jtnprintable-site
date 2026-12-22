@@ -26,6 +26,20 @@ This repository contains static public site source only. It contains no credenti
 
 - [Mahjong Game Room Wall Art Guide](https://slapglif.github.io/jtnprintable-site/mahjong-game-room-wall-art/?utm_source=github&utm_medium=repository_readme&utm_campaign=owned_discovery_2026q3)
 
+## Generating the discovery files
+
+`scripts/update_discovery.py` regenerates `sitemap.xml`, `image-sitemap.xml`, `llms.txt` and
+`robots.txt` from the pages on disk, and rebuilds the `llms.txt` catalogue from the shop's
+**active Etsy listings** (Etsy v3 API, app2 credential), so the file cannot go stale.
+
+```sh
+python scripts/update_discovery.py   # ETSY_APP2_DIR=<store-framework>/tools if not at the default path
+```
+
+Idempotent: a second consecutive run is byte-identical, and the `<!-- ... -->` stamp at the top of
+`llms.txt` only changes when the contents do. Exits non-zero, leaving `llms.txt` untouched, if the
+catalogue fetch errors, returns zero active listings, or comes back short.
+
 ## Search-index check (Bing + Google)
 
 `scripts/check_index.py` measures whether the engines return our own URLs. Stdlib only, no keys, read-only.
