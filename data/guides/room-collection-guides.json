@@ -1,0 +1,1138 @@
+{
+ "schema": "jtnprintable-room-collection-guides/v1",
+ "created": "2026-12-31",
+ "repo": "jtnprintable-site-marketing",
+ "source_of_truth": "collection_taxonomy is the site's own catalogue: one row per collection page directory at the repo root, name anchored to that page (every name token appears in its H1 or its slug).",
+ "rules": {
+  "style_notes": "3-6 sentences; unique per entry; must name the collection's subject and the room's own practical constraints",
+  "meta_description": "120-160 characters, unique",
+  "intro_paragraph": "40-80 words, unique",
+  "slug": "kebab-case <room>-<collection>"
+ },
+ "collection_taxonomy": [
+  {
+   "name": "Abstract Ocean Coastal",
+   "slug": "abstract-ocean-coastal-wall-art",
+   "page": "/abstract-ocean-coastal-wall-art/"
+  },
+  {
+   "name": "Art Deco Cocktail Bar",
+   "slug": "art-deco-cocktail-bar-wall-art",
+   "page": "/art-deco-cocktail-bar-wall-art/"
+  },
+  {
+   "name": "Beach House Bathroom",
+   "slug": "beach-house-bathroom-wall-art",
+   "page": "/beach-house-bathroom-wall-art/"
+  },
+  {
+   "name": "Blue Hydrangea Sailboat",
+   "slug": "blue-hydrangea-sailboat-wall-art",
+   "page": "/blue-hydrangea-sailboat-wall-art/"
+  },
+  {
+   "name": "Boho Desert",
+   "slug": "boho-desert-bedroom-wall-art",
+   "page": "/boho-desert-bedroom-wall-art/"
+  },
+  {
+   "name": "Brutalist Home Office",
+   "slug": "brutalist-home-office-wall-art",
+   "page": "/brutalist-home-office-wall-art/"
+  },
+  {
+   "name": "Celestial Moon Phase",
+   "slug": "celestial-moon-phase-bedroom-wall-art",
+   "page": "/celestial-moon-phase-bedroom-wall-art/"
+  },
+  {
+   "name": "Coastal Blue",
+   "slug": "coastal-blue-wall-art-bedroom",
+   "page": "/coastal-blue-wall-art-bedroom/"
+  },
+  {
+   "name": "Coastal Cottage",
+   "slug": "coastal-cottage-wall-art",
+   "page": "/coastal-cottage-wall-art/"
+  },
+  {
+   "name": "Coastal Grandmother",
+   "slug": "coastal-grandmother-bedroom-wall-art",
+   "page": "/coastal-grandmother-bedroom-wall-art/"
+  },
+  {
+   "name": "Cottagecore Botanical",
+   "slug": "cottagecore-botanical-wall-art",
+   "page": "/cottagecore-botanical-wall-art/"
+  },
+  {
+   "name": "Cozy Bakery Kitchen",
+   "slug": "cozy-bakery-kitchen-wall-art",
+   "page": "/cozy-bakery-kitchen-wall-art/"
+  },
+  {
+   "name": "Cyberpunk Japan Gaming Room",
+   "slug": "cyberpunk-japan-gaming-room-wall-art",
+   "page": "/cyberpunk-japan-gaming-room-wall-art/"
+  },
+  {
+   "name": "Dark Academia Library",
+   "slug": "dark-academia-library-wall-art",
+   "page": "/dark-academia-library-wall-art/"
+  },
+  {
+   "name": "Deep Sea Creatures",
+   "slug": "deep-sea-creatures-gallery-wall",
+   "page": "/deep-sea-creatures-gallery-wall/"
+  },
+  {
+   "name": "Deep Space Nebula",
+   "slug": "deep-space-nebula-wall-art",
+   "page": "/deep-space-nebula-wall-art/"
+  },
+  {
+   "name": "Desert Observatory",
+   "slug": "desert-observatory-wall-art",
+   "page": "/desert-observatory-wall-art/"
+  },
+  {
+   "name": "English Country Manor",
+   "slug": "english-country-manor-gallery-wall",
+   "page": "/english-country-manor-gallery-wall/"
+  },
+  {
+   "name": "Equestrian Tack Room",
+   "slug": "equestrian-tack-room-wall-art",
+   "page": "/equestrian-tack-room-wall-art/"
+  },
+  {
+   "name": "Folk Art Bird Prints",
+   "slug": "folk-art-bird-prints-gallery-wall",
+   "page": "/folk-art-bird-prints-gallery-wall/"
+  },
+  {
+   "name": "Fossil Paleontology",
+   "slug": "fossil-paleontology-wall-art",
+   "page": "/fossil-paleontology-wall-art/"
+  },
+  {
+   "name": "French Countryside",
+   "slug": "french-countryside-gallery-wall",
+   "page": "/french-countryside-gallery-wall/"
+  },
+  {
+   "name": "Gardening Potting Shed",
+   "slug": "gardening-potting-shed-wall-art",
+   "page": "/gardening-potting-shed-wall-art/"
+  },
+  {
+   "name": "Greenhouse Botanical",
+   "slug": "greenhouse-botanical-printable-wall-art",
+   "page": "/greenhouse-botanical-printable-wall-art/"
+  },
+  {
+   "name": "Heirloom Tomato Kitchen",
+   "slug": "heirloom-tomato-kitchen-wall-art",
+   "page": "/heirloom-tomato-kitchen-wall-art/"
+  },
+  {
+   "name": "Heritage Tennis Club",
+   "slug": "heritage-tennis-club-wall-art",
+   "page": "/heritage-tennis-club-wall-art/"
+  },
+  {
+   "name": "High Desert Wind Turbine",
+   "slug": "high-desert-wind-turbine-wall-art",
+   "page": "/high-desert-wind-turbine-wall-art/"
+  },
+  {
+   "name": "Horse Lover Home Office",
+   "slug": "horse-lover-home-office-decor",
+   "page": "/horse-lover-home-office-decor/"
+  },
+  {
+   "name": "Lake House Entryway",
+   "slug": "lake-house-entryway-wall-art",
+   "page": "/lake-house-entryway-wall-art/"
+  },
+  {
+   "name": "Lake House Guest Bedroom",
+   "slug": "lake-house-guest-bedroom-wall-art",
+   "page": "/lake-house-guest-bedroom-wall-art/"
+  },
+  {
+   "name": "Last-Minute Dorm Room",
+   "slug": "last-minute-dorm-room-wall-art",
+   "page": "/last-minute-dorm-room-wall-art/"
+  },
+  {
+   "name": "Mahjong Game Room",
+   "slug": "mahjong-game-room-wall-art",
+   "page": "/mahjong-game-room-wall-art/"
+  },
+  {
+   "name": "Maximalist Gallery Wall",
+   "slug": "maximalist-gallery-wall-art",
+   "page": "/maximalist-gallery-wall-art/"
+  },
+  {
+   "name": "Medieval Castle",
+   "slug": "medieval-castle-wall-art",
+   "page": "/medieval-castle-wall-art/"
+  },
+  {
+   "name": "Microscopic Botanical Cells",
+   "slug": "microscopic-botanical-cells-wall-art",
+   "page": "/microscopic-botanical-cells-wall-art/"
+  },
+  {
+   "name": "Mineral Crystal Geology",
+   "slug": "mineral-crystal-geology-wall-art",
+   "page": "/mineral-crystal-geology-wall-art/"
+  },
+  {
+   "name": "Minimalist Chess Game Room",
+   "slug": "minimalist-chess-game-room-wall-art",
+   "page": "/minimalist-chess-game-room-wall-art/"
+  },
+  {
+   "name": "Moody Billiards Game Room",
+   "slug": "moody-billiards-game-room-wall-art",
+   "page": "/moody-billiards-game-room-wall-art/"
+  },
+  {
+   "name": "Moody City",
+   "slug": "moody-city-bedroom-wall-art",
+   "page": "/moody-city-bedroom-wall-art/"
+  },
+  {
+   "name": "Moody Dining Room",
+   "slug": "moody-dining-room-wall-art",
+   "page": "/moody-dining-room-wall-art/"
+  },
+  {
+   "name": "Moody Sky",
+   "slug": "moody-weather-room-wall-art",
+   "page": "/moody-weather-room-wall-art/"
+  },
+  {
+   "name": "Nautical Studio",
+   "slug": "nautical-studio-wall-art",
+   "page": "/nautical-studio-wall-art/"
+  },
+  {
+   "name": "Neutral Mediterranean",
+   "slug": "neutral-mediterranean-wall-art",
+   "page": "/neutral-mediterranean-wall-art/"
+  },
+  {
+   "name": "Nordic Sauna",
+   "slug": "nordic-sauna-wall-art",
+   "page": "/nordic-sauna-wall-art/"
+  },
+  {
+   "name": "Nursery & Personalized",
+   "slug": "nursery-and-personalized-printable-art",
+   "page": "/nursery-and-personalized-printable-art/"
+  },
+  {
+   "name": "Pickleball Game Room",
+   "slug": "pickleball-game-room-wall-art",
+   "page": "/pickleball-game-room-wall-art/"
+  },
+  {
+   "name": "Preppy Croquet",
+   "slug": "preppy-croquet-game-room-wall-art",
+   "page": "/preppy-croquet-game-room-wall-art/"
+  },
+  {
+   "name": "Preppy Mahjong",
+   "slug": "preppy-mahjong-game-room-decor",
+   "page": "/preppy-mahjong-game-room-decor/"
+  },
+  {
+   "name": "Redwood Forest Fog",
+   "slug": "redwood-forest-fog-canopy-wall-art",
+   "page": "/redwood-forest-fog-canopy-wall-art/"
+  },
+  {
+   "name": "Retro Bowling",
+   "slug": "retro-bowling-game-room-wall-art",
+   "page": "/retro-bowling-game-room-wall-art/"
+  },
+  {
+   "name": "Retro Cherry Kitchen",
+   "slug": "retro-cherry-kitchen-wall-art",
+   "page": "/retro-cherry-kitchen-wall-art/"
+  },
+  {
+   "name": "River Species Cabin",
+   "slug": "river-species-cabin-wall-art",
+   "page": "/river-species-cabin-wall-art/"
+  },
+  {
+   "name": "Rowing Lake House",
+   "slug": "rowing-lake-house-wall-art",
+   "page": "/rowing-lake-house-wall-art/"
+  },
+  {
+   "name": "Sewing Room",
+   "slug": "sewing-room-wall-art-guide",
+   "page": "/sewing-room-wall-art-guide/"
+  },
+  {
+   "name": "Solarpunk City",
+   "slug": "solarpunk-city-wall-art",
+   "page": "/solarpunk-city-wall-art/"
+  },
+  {
+   "name": "Space Office",
+   "slug": "space-office-gallery-wall-ideas",
+   "page": "/space-office-gallery-wall-ideas/"
+  },
+  {
+   "name": "Storm Chaser Office",
+   "slug": "storm-chaser-office-decor",
+   "page": "/storm-chaser-office-decor/"
+  },
+  {
+   "name": "Storm Supercell Plains",
+   "slug": "storm-supercell-plains-wall-art",
+   "page": "/storm-supercell-plains-wall-art/"
+  },
+  {
+   "name": "Stratospheric Balloon",
+   "slug": "stratospheric-balloon-office-wall-art",
+   "page": "/stratospheric-balloon-office-wall-art/"
+  },
+  {
+   "name": "Tinned Sardine Kitchen",
+   "slug": "tinned-sardine-kitchen-wall-art",
+   "page": "/tinned-sardine-kitchen-wall-art/"
+  },
+  {
+   "name": "Tropical Aquarium",
+   "slug": "tropical-aquarium-wall-art",
+   "page": "/tropical-aquarium-wall-art/"
+  },
+  {
+   "name": "Tundra Reindeer",
+   "slug": "tundra-reindeer-wall-art",
+   "page": "/tundra-reindeer-wall-art/"
+  },
+  {
+   "name": "Up North Cottage",
+   "slug": "up-north-cottage-printable-wall-art",
+   "page": "/up-north-cottage-printable-wall-art/"
+  },
+  {
+   "name": "Vintage Mushroom Botanical",
+   "slug": "vintage-mushroom-botanical-wall-art",
+   "page": "/vintage-mushroom-botanical-wall-art/"
+  },
+  {
+   "name": "Volcano Glass Workshop",
+   "slug": "volcano-glass-workshop-wall-art",
+   "page": "/volcano-glass-workshop-wall-art/"
+  },
+  {
+   "name": "Woodland Nursery",
+   "slug": "woodland-nursery-gallery-wall",
+   "page": "/woodland-nursery-gallery-wall/"
+  }
+ ],
+ "entries": [
+  {
+   "slug": "living-room-abstract-ocean-coastal",
+   "room": "living room",
+   "collection": "Abstract Ocean Coastal",
+   "collection_slug": "abstract-ocean-coastal-wall-art",
+   "collection_url": "/abstract-ocean-coastal-wall-art/",
+   "title": "Abstract Ocean Prints for a Modern Coastal Living Room with Big Windows",
+   "style_notes": "Two large abstracts - 50x70 cm or bigger - stacked with a 12 cm gap, placed on the wall that faces the window so the daylight rakes across them instead of blowing them out. Modern coastal rooms are usually all cool grey and glass, so choose the warmer of the set's blues to keep the space from reading as a showroom. Do not add a third print; these pieces are designed to be read at scale and a third shrinks both. If the wall is plasterboard, use two fixings per frame and a French cleat, because a 50x70 cm framed print on a single hook drifts out of level within a season.",
+   "meta_description": "Abstract ocean wall art for a modern coastal living room: two 50x70 cm prints stacked on 12 cm gaps facing the window, warm blues, French cleat fixings.",
+   "intro_paragraph": "Modern coastal living rooms are glazed, cool and low on wall space, so abstract ocean prints have to be sized big and hung where the light hits them. This guide covers stack spacing, which blues to favour against grey furniture, and the fixing that keeps a large frame level."
+  },
+  {
+   "slug": "living-room-coastal-cottage",
+   "room": "living room",
+   "collection": "Coastal Cottage",
+   "collection_slug": "coastal-cottage-wall-art",
+   "collection_url": "/coastal-cottage-wall-art/",
+   "title": "A Coastal Cottage Gallery for a Living Room Used Year-Round",
+   "style_notes": "Keep the arrangement low and wide - five prints in one row or a shallow two-row grid - because cottage living rooms are usually under 2.4 m and a tall cluster makes the ceiling feel like it is pressing down. Bleached driftwood, warm white and soft navy already fill the set, so give it a sand-toned wall and let the only other colour in the room be the rug; adding sea-glass green on top of the prints is the single most common way this look tips into a rental. Hang 20 cm above the back of the sofa so the cluster belongs to the seating, not to the ceiling, and use plain wood frames with no mat.",
+   "meta_description": "Coastal cottage living room wall art: five prints in a low wide row 20 cm above the sofa, sand-toned walls, wood frames, and no sea-glass green additions.",
+   "intro_paragraph": "A year-round coastal cottage needs its wall art to survive winter grey as well as summer light, which means low, wide arrangements and a palette that does not depend on sunshine. This guide covers arrangement height under a low ceiling, frame choice, and the one extra colour a coastal room can carry."
+  },
+  {
+   "slug": "living-room-english-country-manor",
+   "room": "living room",
+   "collection": "English Country Manor",
+   "collection_slug": "english-country-manor-gallery-wall",
+   "collection_url": "/english-country-manor-gallery-wall/",
+   "title": "A Collected English Manor Wall for a Living Room with Real Furniture",
+   "style_notes": "Build this as an asymmetric cluster of six to eight pieces that deliberately includes one frame at a different size and one empty gap - the collected look comes from visible imperfection, not from a neat grid. Sit the cluster between the two lamps rather than centred on the sofa, because in a manor-style room the lighting is the axis and art hung dead-centre on furniture looks like a showhome. Gold or aged-brass frames over deep green or ink-blue walls; nothing bright white. Keep at least 25 cm between the bottom frame and the sofa back so the arrangement clears the head of anyone tall standing up.",
+   "meta_description": "English country manor living room art: an asymmetric cluster of six to eight mismatched frames, brass finishes, deep green walls, centred between lamps.",
+   "intro_paragraph": "An English country manor living room is furnished, not styled, so the art has to look acquired over time. The work is in asymmetry, frame character and lighting axes. This guide sets out cluster composition, where to centre it relative to lamps instead of sofas, and the frame and wall colours that carry the look."
+  },
+  {
+   "slug": "living-room-french-countryside",
+   "room": "living room",
+   "collection": "French Countryside",
+   "collection_slug": "french-countryside-gallery-wall",
+   "collection_url": "/french-countryside-gallery-wall/",
+   "title": "A Relaxed French Countryside Wall for a Living Room with Pale Furniture",
+   "style_notes": "Four prints in a loose two-by-two with generous 8-10 cm gaps, hung slightly lower than usual - centre 140 cm - because pale linen furniture and low slipper chairs already pull the eye down and the art should meet it. Stick to lavender grey, faded rose and soft ochre and let the frames be painted off-white or raw timber; black frames kill the softness instantly. If the room has a chimney breast, use its full width so the arrangement has an architectural job rather than floating. Skip the faux-provincial sign lettering that usually comes with this look - the prints carry it.",
+   "meta_description": "Relaxed French countryside living room art: four prints on 8-10 cm gaps, centre 140 cm, painted timber frames, lavender-grey and faded rose.",
+   "intro_paragraph": "French countryside rooms work on softness and air, which means wide gaps, lower hanging heights and painted frames rather than black lines. This guide covers the two-by-two spacing that suits pale furniture, the lavender-grey-ochre palette, and how to use a chimney breast so the art has a job."
+  },
+  {
+   "slug": "living-room-maximalist-gallery-wall",
+   "room": "living room",
+   "collection": "Maximalist Gallery Wall",
+   "collection_slug": "maximalist-gallery-wall-art",
+   "collection_url": "/maximalist-gallery-wall-art/",
+   "title": "Maximalist Gallery Wall for a Living Room That Has to Hold Its Own",
+   "style_notes": "Hang this as a true salon wall: nine to twelve prints on 4-5 cm gaps, running from 40 cm above the sofa back to just under the ceiling line so the whole cluster reads as one object rather than a row of pictures. Let the furniture go quiet underneath it - oatmeal linen, charcoal wool, a plain rug - because the set already carries six competing hues and a patterned sofa turns the corner into noise. Put the centre line at 145 cm measured to the middle of the cluster, then sit on the sofa and look: if the lowest frame is behind your head you hung it for a standing viewer. Mixed-size black frames at different depths beat a matched set here, which flattens maximalism into shop display.",
+   "meta_description": "Maximalist gallery wall for a living room: salon-hang nine to twelve prints on 4-5 cm gaps, keep the sofa plain, and centre the cluster at 145 cm.",
+   "intro_paragraph": "Maximalism fails when everything shouts at once. The trick is a dense, tight-gapped salon cluster treated as a single dark object, with a calm sofa and rug doing the listening. Here is how to scale it to a living room, choose frames that keep the depth, and keep the wall from swallowing the room."
+  },
+  {
+   "slug": "living-room-neutral-mediterranean",
+   "room": "living room",
+   "collection": "Neutral Mediterranean",
+   "collection_slug": "neutral-mediterranean-wall-art",
+   "collection_url": "/neutral-mediterranean-wall-art/",
+   "title": "A Neutral Mediterranean Wall for a Living Room with Arched Doorways",
+   "style_notes": "Three or four prints in a single calm row, hung so the bottom edge lines up with the springing line of any arch or door frame in the room - the eye reads the two horizontals together and the wall suddenly looks designed. Keep the palette to bone, olive and terracotta and resist adding a fourth colour; these prints are already low-contrast, and one saturated cushion will pull them into the background. Size them large: a single 50x70 cm print over a fireplace beats four 30x40 cm ones, because this style reads as architecture rather than decoration. Avoid white gallery frames on a warm white wall - go oak, brass or a thin black line.",
+   "meta_description": "Neutral Mediterranean living room art: align prints with arch and door heads, stay inside bone, olive and terracotta, one large piece beats four small.",
+   "intro_paragraph": "A neutral Mediterranean room is built on horizontals: arches, low sofas, stone floors. Wall art has to sit on those lines rather than float above them. This guide covers sizing against door and arch heights, the three-colour limit that keeps the set from going beige, and which frame finishes hold the palette."
+  },
+  {
+   "slug": "kitchen-cottagecore-botanical",
+   "room": "kitchen",
+   "collection": "Cottagecore Botanical",
+   "collection_slug": "cottagecore-botanical-wall-art",
+   "collection_url": "/cottagecore-botanical-wall-art/",
+   "title": "A Cottagecore Botanical Kitchen Wall That Stays on the Right Side of Busy",
+   "style_notes": "One large print or a tight pair, not a scatter - cottagecore kitchens are already full of hanging mugs, dried flowers and patterned crockery, and the art has to be the calm element. Use the wall at the end of the run or beside the window at 145 cm centre, with a plain painted frame in sage or cream. Keep the palette to two greens and a chalky white and remove one decorative object from the counter for every print you add, or the room tips from charming to cluttered. Nothing hangs over the sink where splashes bleach the ink.",
+   "meta_description": "Cottagecore botanical kitchen art: one large print or a tight pair in sage and chalk white at 145 cm, kept clear of the sink and balanced by a clear counter.",
+   "intro_paragraph": "Cottagecore fails in a kitchen when the wall art joins the clutter instead of settling it. The prints should be the calmest thing in the room. This guide covers one-large-print sizing, the sage and chalk palette, and the counter-clearing rule that keeps the look from tipping over."
+  },
+  {
+   "slug": "kitchen-cozy-bakery-kitchen",
+   "room": "kitchen",
+   "collection": "Cozy Bakery Kitchen",
+   "collection_slug": "cozy-bakery-kitchen-wall-art",
+   "collection_url": "/cozy-bakery-kitchen-wall-art/",
+   "title": "A Cozy Bakery Kitchen Corner Above the Counter, Not Above the Hob",
+   "style_notes": "Put the set where it will never see steam: the wall beside the pantry or the end of the run, not the splash zone around the hob or the kettle. Hang the bottom edge 20-25 cm above the counter so a stand mixer or a bread bin can sit underneath without hiding the lowest print, and keep the cluster to four pieces because a galley run gives you about 90 cm of usable height. Warm butter yellow, cocoa and enamel white will fight a grey kitchen, so let the cabinet colour win and treat the prints as the only warm note. Glass over a kitchen print collects a grease film; a matte print behind acrylic wipes clean in one pass.",
+   "meta_description": "Cozy bakery kitchen wall art: hang four prints 20-25 cm above the counter at the pantry end, away from steam, in a matte acrylic glaze that wipes clean.",
+   "intro_paragraph": "A bakery-themed kitchen set wants warmth and a wall that never meets steam. That rules out the hob run and pushes the prints to the pantry end of the counter. This guide covers the 20-25 cm counter clearance, the four-print limit on a galley wall, and why acrylic beats glass in a kitchen."
+  },
+  {
+   "slug": "kitchen-greenhouse-botanical",
+   "room": "kitchen",
+   "collection": "Greenhouse Botanical",
+   "collection_slug": "greenhouse-botanical-printable-wall-art",
+   "collection_url": "/greenhouse-botanical-printable-wall-art/",
+   "title": "A Greenhouse Botanical Wall for a Kitchen That Doubles as a Plant Room",
+   "style_notes": "Treat this as the plant wall's understudy: hang the prints at 150 cm centre on the one wall that gets indirect light, and keep them clear of the misting route to the shelf so foliage does not sit in front of the lowest frame. Greenhouse greens are cool and slightly grey, so pair with white tile or pale stone and let terracotta pots be the only warm element. Four prints in a 2x2 with 8 cm gaps reads best over a small bistro table; a single row of five works over a longer counter. Avoid hanging directly above a radiator or a humidifier vent.",
+   "meta_description": "Greenhouse botanical kitchen art: cool green prints on white tile or pale stone, 2x2 over a bistro table, hung clear of misting routes and radiator heat.",
+   "intro_paragraph": "A kitchen that has become a plant room needs wall art that survives humidity and still reads behind foliage. Cool greenhouse greens want white tile and terracotta, not more green. This guide covers indirect-light placement, the 2x2 over a bistro table, and keeping frames out of the misting path."
+  },
+  {
+   "slug": "kitchen-heirloom-tomato-kitchen",
+   "room": "kitchen",
+   "collection": "Heirloom Tomato Kitchen",
+   "collection_slug": "heirloom-tomato-kitchen-wall-art",
+   "collection_url": "/heirloom-tomato-kitchen-wall-art/",
+   "title": "An Heirloom Tomato Wall for a Mediterranean Kitchen with Open Shelving",
+   "style_notes": "Skip the wall above the shelves and use the plaster between them - two prints per gap, aligned to the shelf edges, so the art sits inside the architecture instead of competing with the crockery. The reds and greens here are warm and slightly dusty, which means they need a limewash or ochre-toned wall to sing; against cool white they read as faded. Keep frames thin and dark bronze, no mat, and make sure nothing hangs below the lowest shelf line where oil and flour actually land. If you only have one clear wall, take three prints at 45 cm centre-to-centre and stop.",
+   "meta_description": "Heirloom tomato kitchen art: small prints aligned to open-shelf edges on a limewash or ochre wall, thin bronze frames, kept above the flour and oil line.",
+   "intro_paragraph": "Open shelving leaves thin strips of wall, and that is exactly where an heirloom tomato set belongs. The palette is warm and dusty, so the wall behind it has to be too. This guide covers shelf-aligned placement, the bronze frame that suits it, and keeping art out of the flour zone."
+  },
+  {
+   "slug": "kitchen-retro-cherry-kitchen",
+   "room": "kitchen",
+   "collection": "Retro Cherry Kitchen",
+   "collection_slug": "retro-cherry-kitchen-wall-art",
+   "collection_url": "/retro-cherry-kitchen-wall-art/",
+   "title": "A Retro Cherry Kitchen Wall That Does Not Fight the Cabinets",
+   "style_notes": "Two prints only, hung as a horizontal pair over the breakfast bar or the sink, because retro cherry already puts a bold red repeat in the room and a third frame makes the wall look like a diner. Keep them at 150 cm centre so they read from the doorway, and match the frame to the cabinet hardware - chrome with chrome, brass with brass - rather than introducing a third metal. If your cabinets are the pale mint or cream this look usually comes with, hang on the cream wall and let cherry be the accent; on a red wall the set disappears. Avoid tea-towel bunting and enamel signs around them.",
+   "meta_description": "Retro cherry kitchen wall art: two prints at 150 cm centre over the sink or breakfast bar, frames matched to cabinet hardware, kept off red walls.",
+   "intro_paragraph": "Retro cherry kitchens already carry a strong red repeat, so the art has to add contrast rather than more of the same. Two prints, matched hardware and a cream wall do the work. This guide covers placement over the sink or breakfast bar and the third-metal mistake that muddles the look."
+  },
+  {
+   "slug": "kitchen-tinned-sardine-kitchen",
+   "room": "kitchen",
+   "collection": "Tinned Sardine Kitchen",
+   "collection_slug": "tinned-sardine-kitchen-wall-art",
+   "collection_url": "/tinned-sardine-kitchen-wall-art/",
+   "title": "Tinned Sardine Prints for a Narrow Kitchen with No Spare Wall",
+   "style_notes": "Use the strip above the door frame or the end panel of the cabinets - this set is small-format and works where a normal gallery cannot go, which is the whole point in a galley. Hang three in a vertical column at 5 cm gaps if the strip is tall and narrow, or a single row of four if it is wide, and measure the gap to the ceiling first because a column that stops short reads as unfinished. Cold tin, sage and cream want a white or putty wall; on a dark green kitchen the sardine tins lose their punch. Keep everything at eye height when standing at the counter, roughly 155-165 cm.",
+   "meta_description": "Tinned sardine kitchen prints: small-format art for narrow galley walls, hung as a vertical column above the door or a four-print row on a pale putty wall.",
+   "intro_paragraph": "A narrow kitchen has almost no continuous wall, so a small-format set is the only thing that fits. This guide covers using door heads and cabinet end panels, choosing a vertical column over a row, and the tin-sage-cream palette that needs a pale wall behind it."
+  },
+  {
+   "slug": "home-office-brutalist-home-office",
+   "room": "home office",
+   "collection": "Brutalist Home Office",
+   "collection_slug": "brutalist-home-office-wall-art",
+   "collection_url": "/brutalist-home-office-wall-art/",
+   "title": "Brutalist Concrete Prints for a Home Office Behind the Video Call",
+   "style_notes": "Put the cluster on the wall the camera sees, off to one side so it is in frame at the edge rather than dead centre, and keep it matte - a glass frame behind you throws a hard reflection into every call. Concrete greys and raw umber want one other texture in the room, a wool chair or a stone desk object, or the space reads as a server room. Three prints in a horizontal row at 145 cm centre, 2 cm gaps, thin black frames; this style rewards tight geometry and punishes softness. Do not hang above a monitor where the cluster will be cut off at the top of frame.",
+   "meta_description": "Brutalist home office wall art: three matte prints in a tight row at 145 cm to the side of the camera frame, thin black frames, one warm texture in the room.",
+   "intro_paragraph": "A brutalist print set works as a video-call backdrop only if it is matte, edge-placed and geometric. Concrete greys need one warm texture to keep the room from feeling like a server closet. This guide covers camera framing, the three-print row, and the glass-reflection problem behind every call."
+  },
+  {
+   "slug": "home-office-deep-space-nebula",
+   "room": "home office",
+   "collection": "Deep Space Nebula",
+   "collection_slug": "deep-space-nebula-wall-art",
+   "collection_url": "/deep-space-nebula-wall-art/",
+   "title": "A Nebula Wall for a Home Office Where the Screen Is the Light Source",
+   "style_notes": "Nebula prints are dark and high-contrast, which makes them the best backdrop in a room lit mostly by monitors - but only if you keep them off the wall the screen faces, where the glow flattens them to black rectangles. Hang on the side wall at 150 cm centre, two prints stacked with a 10 cm gap or three in a row, and pick the warmer magenta-leaning pieces so the cluster does not merge into the room's shadows. Backlit LED strips behind the frame are worth it here and nowhere else; keep them at 2700 K so they read as atmosphere rather than gaming. Avoid glossy paper, which mirrors the screen.",
+   "meta_description": "Deep space nebula home office art: two or three dark prints on a side wall at 150 cm, warm magenta tones, 2700 K backlighting, and a matte paper finish.",
+   "intro_paragraph": "Rooms lit mainly by monitors flatten dark artwork unless it is placed away from the screen's glare. A nebula set can carry that. This guide covers side-wall placement, warm-leaning print selection, the one room where LED backlighting earns its place, and paper finish."
+  },
+  {
+   "slug": "home-office-high-desert-wind-turbine",
+   "room": "home office",
+   "collection": "High Desert Wind Turbine",
+   "collection_slug": "high-desert-wind-turbine-wall-art",
+   "collection_url": "/high-desert-wind-turbine-wall-art/",
+   "title": "A High Desert Print for a Home Office That Has to Look Purposeful",
+   "style_notes": "Crisp horizons and pale desert sky make this the most professional-looking set in the catalogue, which is why it belongs on the wall a client sees - behind your chair or beside the door, not behind the monitor where nobody looks. Two prints at 50x70 cm, aligned on the horizon line rather than the frames, so the sky and the ground read continuously across the gap. Sand and bone want a charcoal or warm grey wall; on white the prints wash out under office lighting. Keep the frames black and thin to echo the turbine masts.",
+   "meta_description": "High desert wind turbine office art: two 50x70 cm prints aligned on the horizon, client-facing wall, charcoal or warm grey behind, thin black frames.",
+   "intro_paragraph": "Horizon-line alignment is what makes a high desert pair look considered instead of bought. Pale sand and bone need a darker wall to register under office lighting. This guide covers client-facing placement, aligning on the horizon, and the black frame that picks up the turbine masts."
+  },
+  {
+   "slug": "home-office-microscopic-botanical-cells",
+   "room": "home office",
+   "collection": "Microscopic Botanical Cells",
+   "collection_slug": "microscopic-botanical-cells-wall-art",
+   "collection_url": "/microscopic-botanical-cells-wall-art/",
+   "title": "A Microscopic Botanical Set for a Home Office Shared with a Study Desk",
+   "style_notes": "This set is quiet enough to hang behind a desk you actually think at: three prints in a row at 145 cm, 7 cm gaps, on the wall your eye lands on when you look away from work. The cells read as abstract pattern in muted olive and rust, so keep the room neutral and let the print be the only texture - a patterned blind or a busy rug will compete with it. Thin pale wood frames, no mat, and nothing larger than 40x50 cm or the fine detail gets lost. Clean the glass twice a year; the linework shows every speck.",
+   "meta_description": "Microscopic botanical cells office art: three prints in a row at 145 cm on a neutral wall, 40x50 cm max, pale wood frames, no competing pattern.",
+   "intro_paragraph": "Looking away from a screen lands on whatever is opposite, and a low-contrast cell print set is a good place to land. The palette is muted, so the room around it has to stay quiet. This guide covers the three-print row, the 40x50 cm ceiling on size, and keeping glass clean over fine linework."
+  },
+  {
+   "slug": "home-office-solarpunk-city",
+   "room": "home office",
+   "collection": "Solarpunk City",
+   "collection_slug": "solarpunk-city-wall-art",
+   "collection_url": "/solarpunk-city-wall-art/",
+   "title": "A Solarpunk City Print for a Home Office with Too Much Grey",
+   "style_notes": "Two prints, 50x70 cm, hung side by side with a 15 cm gap on the wall you face when you look up from the desk - solarpunk's greens and ochres are the fastest cure for an all-grey converted bedroom office, and they need floor-to-desk height to do it. Keep the frames pale oak or white so the greens stay the brightest thing in the room, and put the desk lamp on the same side as the window so the art is lit consistently. Do not add plants to the prints' wall; put the real ones on the other side of the room where they can actually grow.",
+   "meta_description": "Solarpunk city home office art: two 50x70 cm prints on the desk-facing wall, 15 cm gap, pale oak frames, real plants kept on the opposite side of the room.",
+   "intro_paragraph": "Grey rented-office walls are the reason a solarpunk set exists: greens and ochres at 50x70 cm change the mood of the room from the desk outward. This guide covers the facing-wall placement, pale frames, and where to put real plants so they do not crowd the art."
+  },
+  {
+   "slug": "home-office-stratospheric-balloon",
+   "room": "home office",
+   "collection": "Stratospheric Balloon",
+   "collection_slug": "stratospheric-balloon-office-wall-art",
+   "collection_url": "/stratospheric-balloon-office-wall-art/",
+   "title": "A Stratospheric Balloon Set for a Science-Minded Home Office",
+   "style_notes": "Four prints in a 2x2 with 6 cm gaps, centred at 150 cm on the wall beside the bookshelf, because this set works as an instrument board rather than a focal point. The pale sky and instrument greys are low-contrast, so put them on a mid-tone wall - putty, slate blue, deep grey - and never on white, where they vanish. Keep the frames identical and thin; a 2x2 only reads as a set when the frames repeat exactly. Avoid clustering them with unrelated maps or certificates, which turns a clean board into a cluttered study wall.",
+   "meta_description": "Stratospheric balloon office art: a 2x2 of four uniform frames at 150 cm on putty or slate, kept as one instrument board and not mixed with certificates.",
+   "intro_paragraph": "Instruments, balloons and pale sky read as a technical board, and a technical board needs matching frames and a mid-tone wall behind it. This guide covers the 2x2 geometry, putty and slate wall choices, and why mixing certificates into the cluster breaks it."
+  },
+  {
+   "slug": "nursery-celestial-moon-phase",
+   "room": "nursery",
+   "collection": "Celestial Moon Phase",
+   "collection_slug": "celestial-moon-phase-bedroom-wall-art",
+   "collection_url": "/celestial-moon-phase-bedroom-wall-art/",
+   "title": "A Moon Phase Set for a Nursery That Doubles as a Guest Room",
+   "style_notes": "Run the phases as a horizontal sequence at 140 cm centre so the eye reads them in order - this set is a story, and a 2x2 grid breaks it. Navy and gold on a warm white wall, six to eight prints on 4 cm gaps, all in identical thin gold frames; the sequence only works when the frames do not interrupt it. If the room is also a guest room, put the sequence on the long wall rather than above the bed, where a guest's head will block the middle phases. Keep gold to the frames only and let the prints be the single metallic note.",
+   "meta_description": "Celestial moon phase nursery art: the full sequence in one horizontal run at 140 cm centre, 4 cm gaps, identical thin gold frames, navy and gold on warm white.",
+   "intro_paragraph": "A moon phase set is a sequence, so it belongs in a single line rather than a grid. Gold frames repeat the sequence without interrupting it. This guide covers the horizontal run at 140 cm, ordering, and how to place the sequence in a room that doubles as a guest room."
+  },
+  {
+   "slug": "nursery-folk-art-bird-prints",
+   "room": "nursery",
+   "collection": "Folk Art Bird Prints",
+   "collection_slug": "folk-art-bird-prints-gallery-wall",
+   "collection_url": "/folk-art-bird-prints-gallery-wall/",
+   "title": "A Folk Art Bird Wall for a Nursery That Will Grow with the Child",
+   "style_notes": "Choose the two or three least-cartoonish birds and hang them at 130 cm centre so a small child can see them from the cot - this set reads well into a five-year-old's room if you keep the arrangement simple and skip the alphabet or name prints next to it. Cream, rust and sage want a plain warm wall; wallpaper behind folk art is one pattern too many. Three prints in a row at 12 cm gaps, or a single print at 40x50 cm over a dresser. Nothing hung low enough to be grabbed by a standing baby.",
+   "meta_description": "Folk art bird nursery wall: three prints at 130 cm centre on a plain warm wall, 12 cm gaps, nothing low enough to grab, ready to grow with the child.",
+   "intro_paragraph": "Folk art birds age well if the arrangement stays simple, so the same wall works from cot to school years. Low hanging heights and a plain wall do most of the work. This guide covers the 130 cm centre for a child's sightline, three-print spacing, and keeping the set clear of name prints."
+  },
+  {
+   "slug": "nursery-nursery-personalized",
+   "room": "nursery",
+   "collection": "Nursery & Personalized",
+   "collection_slug": "nursery-and-personalized-printable-art",
+   "collection_url": "/nursery-and-personalized-printable-art/",
+   "title": "A Personalized Nursery Set Where the Name Print Leads",
+   "style_notes": "The name or initial print is the anchor and everything else defers to it: hang it first at 135 cm centre, then place two supporting pieces at equal distance either side on the same centre line. Keep the supporting art quieter in colour than the name print or the wall becomes three competing focal points. If the name print is a gift, hang it with removable picture hooks rated well above the frame weight and check them monthly - these are the frames that fall. Use the same frame finish across all three.",
+   "meta_description": "Personalized nursery art: hang the name print first at 135 cm centre, two quieter prints either side on the same line, matched frames, rated hooks.",
+   "intro_paragraph": "A nursery set with a name print needs one clear hierarchy: the name leads and the supporting pieces defer. That is a placement and colour-weight problem, not a shopping problem. This guide covers anchor-first hanging at 135 cm, equal spacing either side, and the rated-hook check for gifting families."
+  },
+  {
+   "slug": "nursery-tundra-reindeer",
+   "room": "nursery",
+   "collection": "Tundra Reindeer",
+   "collection_slug": "tundra-reindeer-wall-art",
+   "collection_url": "/tundra-reindeer-wall-art/",
+   "title": "A Calm Nordic Reindeer Wall for a Nursery with Grey or White Furniture",
+   "style_notes": "Two prints only, 30x40 cm, side by side at 125 cm centre on the wall beside the cot - the low contrast of snow, lichen and reindeer grey is exactly what you want at bedtime, and a big cluster defeats it. Pale ash frames and a soft white or greige wall keep the room restful; any strong accent colour on the same wall will wake the palette up. Leave 15 cm between the pair and nothing else on that wall. This is a set to look at while settling a baby, not a gallery to show off.",
+   "meta_description": "Tundra reindeer nursery art: two 30x40 cm low-contrast prints at 125 cm beside the cot, pale ash frames, soft white or greige wall, nothing else on it.",
+   "intro_paragraph": "At bedtime the wall beside the cot is the last thing a baby sees, so low-contrast Nordic work beats a busy gallery. Two small prints at 125 cm do the job. This guide covers the pair spacing, pale ash frames, and keeping the wall free of accent colour."
+  },
+  {
+   "slug": "nursery-vintage-mushroom-botanical",
+   "room": "nursery",
+   "collection": "Vintage Mushroom Botanical",
+   "collection_slug": "vintage-mushroom-botanical-wall-art",
+   "collection_url": "/vintage-mushroom-botanical-wall-art/",
+   "title": "A Vintage Mushroom Wall for a Nursery with Woodland or Neutral Decor",
+   "style_notes": "Four prints in a 2x2 at 130 cm centre, hung on the wall the changing table faces so there is something to look at during a nappy change - this is the most practical wall in a nursery and the most often left blank. The muted fungi plates are detailed, so use 30x40 cm or larger and plain cream mounts; on a dark wall the detail disappears. Keep the palette to cream, ochre and olive and do not add a mushroom-shaped shelf or garland, which turns a botanical set into a novelty theme. Anchor every frame properly.",
+   "meta_description": "Vintage mushroom nursery art: a 2x2 of four 30x40 cm prints at 130 cm over the changing table, cream mounts, ochre and olive palette, no novelty props.",
+   "intro_paragraph": "The wall above a changing table is the one a baby stares at most, and a detailed botanical set earns that spot. Vintage fungi need size and a light mount to stay legible. This guide covers the 2x2 at 130 cm, cream mount choice, and avoiding novelty mushroom decor."
+  },
+  {
+   "slug": "nursery-woodland-nursery",
+   "room": "nursery",
+   "collection": "Woodland Nursery",
+   "collection_slug": "woodland-nursery-gallery-wall",
+   "collection_url": "/woodland-nursery-gallery-wall/",
+   "title": "A Woodland Nursery Gallery That Is Safe Above a Cot",
+   "style_notes": "Nothing heavy goes over the cot - full stop - so plan the gallery on the wall opposite or beside it, where an adult stands to change or feed, and keep the bottom edge above 90 cm so a toddler cannot reach it. Six prints in a loose 3x2 with 7 cm gaps, muted moss and clay on a warm white wall; the animals are already detailed, so plain frames in natural wood keep it from looking like a sticker sheet. Fix every frame into a stud or with a proper anchor - no adhesive strips on a nursery wall that gets bumped. Leave the cot wall for a single flat canvas at most.",
+   "meta_description": "Woodland nursery gallery: six muted prints in a 3x2 on the wall opposite the cot, above 90 cm, stud-fixed frames, natural wood, nothing heavy over the crib.",
+   "intro_paragraph": "Safety comes before styling in a nursery: heavy frames do not hang over a cot, and adhesive strips are not a fixing. The gallery goes on the wall an adult uses. This guide covers the 3x2 arrangement, the 90 cm reach line, and the stud-and-anchor rule that keeps a woodland set safe."
+  },
+  {
+   "slug": "bathroom-beach-house-bathroom",
+   "room": "bathroom",
+   "collection": "Beach House Bathroom",
+   "collection_slug": "beach-house-bathroom-wall-art",
+   "collection_url": "/beach-house-bathroom-wall-art/",
+   "title": "A Beach House Bathroom Set That Survives Steam",
+   "style_notes": "Nothing paper goes within 60 cm of the shower head: put the set on the wall opposite or on the door side, where the air moves, and seal every frame with a bead of clear silicone behind the acrylic or the print will cockle within a season. Four prints in a row at 150 cm centre, sand and soft coral on a white or pale blue wall, all in white frames so the room reads as one surface. Skip the shell-encrusted mirror and rope edging - the prints are doing the coastal work. If the room has no window, add a timer fan before you add art.",
+   "meta_description": "Beach house bathroom wall art: four prints in a row at 150 cm on the dry wall, white frames, silicone-sealed backs, nothing paper within 60 cm of the shower.",
+   "intro_paragraph": "A beach house bathroom needs the coastal mood without paper sitting in the splash zone. Position, sealing and an extractor fan matter more than which frames you pick. This guide covers the 60 cm shower rule, the 150 cm row, and why white frames keep a small bathroom from fragmenting."
+  },
+  {
+   "slug": "bathroom-blue-hydrangea-sailboat",
+   "room": "bathroom",
+   "collection": "Blue Hydrangea Sailboat",
+   "collection_slug": "blue-hydrangea-sailboat-wall-art",
+   "collection_url": "/blue-hydrangea-sailboat-wall-art/",
+   "title": "A Blue Hydrangea Sailboat Print for a Guest Bathroom",
+   "style_notes": "One print, 40x50 cm, hung at 150 cm centre on the wall the door opens onto so it is the first thing a guest sees - a guest bathroom has one moment and this soft blue floral is it. Pair with white towels and a plain soap dish and stop; the hydrangea is the colour event. Use a white or pale grey frame and acrylic glazing, and hang clear of the shower splash. If the room is very small, drop to 30x40 cm rather than crowding the wall.",
+   "meta_description": "Blue hydrangea sailboat bathroom art: one 40x50 cm print at 150 cm opposite the door, white frame, acrylic glazing, plain white towels, no other colour.",
+   "intro_paragraph": "Guest bathrooms get one visual moment, and a soft blue floral print is enough on its own. Size and the door sightline decide whether it lands. This guide covers the 150 cm door-facing placement, white frames with acrylic glazing, and the small-room downsizing rule."
+  },
+  {
+   "slug": "bathroom-deep-sea-creatures",
+   "room": "bathroom",
+   "collection": "Deep Sea Creatures",
+   "collection_slug": "deep-sea-creatures-gallery-wall",
+   "collection_url": "/deep-sea-creatures-gallery-wall/",
+   "title": "A Deep Sea Set for a Dark Bathroom or a Windowless Powder Room",
+   "style_notes": "Dark, high-contrast plates are the right choice for a room with no daylight, because they hold their shape where pale prints grey out - so lean into it: a deep teal or near-black wall and five prints in a loose cascade between 140 and 160 cm. Keep glazing acrylic, seal the frame backs, and choose the plates with visible bioluminescence so the set has its own light. Avoid a white ceiling-height cluster in here; the room needs the dark band to feel intentional.",
+   "meta_description": "Deep sea creatures bathroom art: five dark plates in a loose cascade on deep teal, 140-160 cm band, acrylic glazing, sealed backs, no white cluster.",
+   "intro_paragraph": "A windowless powder room greys out pale art, so a dark deep sea set is the better tool. Five plates in a loose cascade on a deep teal wall give the room its own depth. This guide covers cascade spacing, picking the bioluminescent plates, and sealing frames in a wet room."
+  },
+  {
+   "slug": "bathroom-nautical-studio",
+   "room": "bathroom",
+   "collection": "Nautical Studio",
+   "collection_slug": "nautical-studio-wall-art",
+   "collection_url": "/nautical-studio-wall-art/",
+   "title": "A Maritime Set for a Bathroom That Also Works as a Utility Space",
+   "style_notes": "Three prints in a row at 150 cm centre over the towel rail wall, in navy frames that pick up the tapware - this set suits a bathroom that has to be practical as well as themed. Keep the bottom edge 25 cm above the towel rail so towels never brush the frames, and choose acrylic glazing for the steam. Do not add a ship's wheel, a porthole mirror or netting; the plates are the reference and the props make it a rental. Wipe the frames with a dry cloth only.",
+   "meta_description": "Nautical bathroom art: three prints in a row at 150 cm, 25 cm above the towel rail, navy frames matched to the tapware, acrylic glazing, no portholes.",
+   "intro_paragraph": "A maritime set reads as practical rather than themed when it sits above the towel rail in tapware colours. Props are what tip it into rental territory. This guide covers the 25 cm rail clearance, navy frames, acrylic glazing for steam, and the no-props rule."
+  },
+  {
+   "slug": "bathroom-nordic-sauna",
+   "room": "bathroom",
+   "collection": "Nordic Sauna",
+   "collection_slug": "nordic-sauna-wall-art",
+   "collection_url": "/nordic-sauna-wall-art/",
+   "title": "A Nordic Sauna Print for a Spa Bathroom Where Timber Does the Talking",
+   "style_notes": "One or two pieces only - a spa bathroom is already rich in cedar, slate and steam, and a cluster fights the timber. Hang at 150 cm centre on the plaster wall away from the shower, in a pale ash frame that echoes the bench wood, and keep the print's own palette to charcoal, birch white and a single warm ochre. Do not put art inside or directly above a working sauna: sustained heat above 60 degrees will warp frames and dry out the print. Treat it as the cool-down wall, and keep the towels plain.",
+   "meta_description": "Nordic sauna bathroom art: one or two prints at 150 cm on the cool plaster wall, pale ash frames, charcoal and birch palette, nothing inside a heated sauna.",
+   "intro_paragraph": "A spa bathroom is finished in timber and stone, so the art has to be singular and quiet. One print on the cool-down wall does more than a gallery. This guide covers the 150 cm placement, ash frames that match bench wood, and why nothing hangs inside or above a working sauna."
+  },
+  {
+   "slug": "bathroom-tropical-aquarium",
+   "room": "bathroom",
+   "collection": "Tropical Aquarium",
+   "collection_slug": "tropical-aquarium-wall-art",
+   "collection_url": "/tropical-aquarium-wall-art/",
+   "title": "A Tropical Aquarium Set for a Bathroom with No Natural Light",
+   "style_notes": "Without a window the room stays dim, so hang six prints in a 3x2 at 145 cm centre and pick the brighter of the fish plates - deep navy backgrounds disappear in a bathroom lit by one bulb. Teal, coral and warm yellow want a white tile or pale aqua wall; on dark tile the set turns muddy. Frame in white or pale timber with acrylic glazing rather than glass, and expect to wipe condensation off the acrylic monthly. Do not hang above the bath where a slipped hand reaches.",
+   "meta_description": "Tropical aquarium bathroom art: six bright prints in a 3x2 at 145 cm on white or pale aqua tile, acrylic glazing, kept off the wall above the bath.",
+   "intro_paragraph": "A windowless bathroom suppresses the brightest colours in any print set, so plate choice matters as much as placement. A 3x2 at 145 cm on white tile keeps a tropical aquarium set legible. This guide covers bright-plate selection, acrylic glazing, and the monthly condensation wipe."
+  },
+  {
+   "slug": "entryway-coastal-cottage",
+   "room": "entryway",
+   "collection": "Coastal Cottage",
+   "collection_slug": "coastal-cottage-wall-art",
+   "collection_url": "/coastal-cottage-wall-art/",
+   "title": "A Coastal Cottage Entry Hall with One Narrow Wall",
+   "style_notes": "Narrow halls have one usable wall, so measure the gap to the door frame before choosing sizes: four 30x40 cm prints in a row, 10 cm gaps, centred at 155 cm, will usually fit a 120 cm strip that nothing larger can occupy. Warm white, soft navy and bleached sand want a white or pale stone wall, and a wood frame keeps the transition to the rest of the cottage seamless. Hang flush - a deep frame in a hallway is a shoulder magnet. Leave the coat hooks at the other end.",
+   "meta_description": "Coastal cottage entryway art: four 30x40 cm prints in a row at 155 cm to fit a 120 cm strip, 10 cm gaps, flush wood frames, warm white and soft navy.",
+   "intro_paragraph": "A cottage hall is usually one narrow strip of wall between a door and a coat rail, so the art has to be sized to the gap rather than to the wall's full height. Four small prints in a row at 155 cm is the usual fit. This guide covers measuring the strip, flush frames, and the palette that carries through the house."
+  },
+  {
+   "slug": "entryway-english-country-manor",
+   "room": "entryway",
+   "collection": "English Country Manor",
+   "collection_slug": "english-country-manor-gallery-wall",
+   "collection_url": "/english-country-manor-gallery-wall/",
+   "title": "An English Manor Hall Wall with a Console Underneath",
+   "style_notes": "If there is a console table, the art is what makes it a console: put a single large piece at 155 cm centre directly above it, sized to two thirds of the table width, and the whole hall settles. Two smaller prints either side at the same centre line only if the table is over 1.2 m wide. Deep green or oxblood wall, aged brass frame, warm lamp on the console - and nothing else on that wall. Hang the bottom edge 25 cm above the table so a vase of stems never covers the frame.",
+   "meta_description": "English country manor entryway art: one large print at 155 cm above the console, sized to two thirds of the table, 25 cm clearance, brass frame on oxblood.",
+   "intro_paragraph": "A console table plus one correctly sized print is the fastest way to make a manor-style hall look furnished. Sizing to two thirds of the table width is the rule that makes it work. This guide covers the 155 cm centre line, the 25 cm table clearance, and the brass-and-oxblood palette."
+  },
+  {
+   "slug": "entryway-equestrian-tack-room",
+   "room": "entryway",
+   "collection": "Equestrian Tack Room",
+   "collection_slug": "equestrian-tack-room-wall-art",
+   "collection_url": "/equestrian-tack-room-wall-art/",
+   "title": "Equestrian Prints for a Mudroom Entry Where Gear Lives",
+   "style_notes": "The mudroom version of this set works only if the art sits above the gear line: hang at 165 cm centre, well above the highest hook, so helmets and bridles never hang in front of a frame. Three prints in a row, 8 cm gaps, in dark wood or leather-toned frames, on a warm white or stone wall. Keep it to three and resist adding rosettes or horseshoes - the plates are the reference. In a genuinely damp boot room, use acrylic glazing and seal the frame backs.",
+   "meta_description": "Equestrian mudroom wall art: three prints in a row at 165 cm above the hook line, 8 cm gaps, dark wood frames, acrylic glazing, no rosettes or horseshoes.",
+   "intro_paragraph": "A mudroom is where a themed set gets ruined by wet gear, so the art lives above the hook line. Three prints at 165 cm keep the reference without the props. This guide covers the above-the-hooks height, leather-toned frames, and sealing frames in a damp boot room."
+  },
+  {
+   "slug": "entryway-french-countryside",
+   "room": "entryway",
+   "collection": "French Countryside",
+   "collection_slug": "french-countryside-gallery-wall",
+   "collection_url": "/french-countryside-gallery-wall/",
+   "title": "A French Countryside Hall That Has to Work by Lamplight",
+   "style_notes": "Entry halls are dark for half the year, so hang where the hall light actually falls - usually the wall opposite the fitting, not under it - and check with the lamp on before you commit to the layout. Three prints in a row at 150 cm centre, lavender grey, faded rose and ochre in painted off-white frames; this palette goes muddy in shadow and needs at least a warm bulb. Keep gaps at 8 cm and the row width under about 100 cm so it does not run past the light pool. No black frames here.",
+   "meta_description": "French countryside entryway art: three prints at 150 cm inside the hall light pool, 8 cm gaps under 100 cm wide, off-white frames, lavender grey and ochre.",
+   "intro_paragraph": "Most hallways are lit by one fitting and shadowed everywhere else, which turns a soft palette grey. Placing the row inside the light pool is the whole job. This guide covers checking the layout with the lamp on, the three-print row at 150 cm, and warm bulb temperature."
+  },
+  {
+   "slug": "entryway-lake-house-entryway",
+   "room": "entryway",
+   "collection": "Lake House Entryway",
+   "collection_slug": "lake-house-entryway-wall-art",
+   "collection_url": "/lake-house-entryway-wall-art/",
+   "title": "A Lake House Entryway Wall That Survives Coats and Bags",
+   "style_notes": "Assume the wall gets bumped: keep the lowest frame above 120 cm so a shoulder bag cannot swing into it, and use two fixings per frame rather than the single nail most people reach for in a hallway. Three prints in a horizontal row at 155 cm centre on the wall you face coming in, sand, driftwood grey and soft blue, in pale wood frames. An entryway is a passing glance, so keep the cluster to one row - a tall grid is never read at walking speed. Put the boot tray and hook rail somewhere else entirely.",
+   "meta_description": "Lake house entryway wall art: three prints in one row at 155 cm, above the 120 cm shoulder-bag line, double-fixed frames, pale wood, sand and driftwood grey.",
+   "intro_paragraph": "Entryways take more physical abuse than any other wall, so height and fixings come before styling. One horizontal row reads at walking pace; anything taller is never seen. This guide covers the 120 cm bump line, double fixings, and the sand-and-driftwood palette for a lake house hall."
+  },
+  {
+   "slug": "entryway-up-north-cottage",
+   "room": "entryway",
+   "collection": "Up North Cottage",
+   "collection_slug": "up-north-cottage-printable-wall-art",
+   "collection_url": "/up-north-cottage-printable-wall-art/",
+   "title": "An Up North Cottage Entry for a Cabin with Log Walls",
+   "style_notes": "Log walls are never flat, so skip the frame and use a canvas-wrapped or unframed panel - a rigid frame will rock on the ridges and never sit true. Hang two panels on the flattest run at 150 cm centre with 12 cm between them, in pine white, charcoal and lake blue, and accept that the wall's own texture is part of the composition. Keep the pieces wide rather than tall. Nothing hangs on a log ridge unless you have pre-drilled and shimmed it.",
+   "meta_description": "Up north cottage entryway: unframed panels instead of frames on log walls, two pieces at 150 cm centre, pine white and lake blue, wide not tall.",
+   "intro_paragraph": "Round log walls and rigid frames are a bad pair: the frame rocks, the glass stresses and the layout looks wrong from every angle. Unframed panels solve it. This guide covers finding the flattest run, two-panel spacing at 150 cm, and the pine-white and lake-blue palette for a cabin hall."
+  },
+  {
+   "slug": "bedroom-boho-desert",
+   "room": "bedroom",
+   "collection": "Boho Desert",
+   "collection_slug": "boho-desert-bedroom-wall-art",
+   "collection_url": "/boho-desert-bedroom-wall-art/",
+   "title": "A Terracotta Desert Wall Above a Bed with a Timber Headboard",
+   "style_notes": "Size the group to two thirds of the headboard width and hang the bottom edge 20 cm above it - too small and the bed looks unmade, too high and it floats. Three prints in a row at 115 to 120 cm centre for a standard double, terracotta, sand and dusty pink in plain timber frames, with the largest piece in the middle. Warm walls only; this palette dies on cool grey. Nothing glass directly over pillows, and nothing on the wall the headboard already crowds.",
+   "meta_description": "Boho desert bedroom art: three prints sized to two thirds of the headboard, 20 cm above it, centre 115-120 cm, terracotta and sand on a warm wall.",
+   "intro_paragraph": "The headboard sets the ruler for a bedroom wall. Two thirds of its width, 20 cm above it, and the arrangement is decided before you choose frames. This guide covers the 115-120 cm centre for a double bed, the terracotta and sand palette, and why warm walls are non-negotiable here."
+  },
+  {
+   "slug": "bedroom-celestial-moon-phase",
+   "room": "bedroom",
+   "collection": "Celestial Moon Phase",
+   "collection_slug": "celestial-moon-phase-bedroom-wall-art",
+   "collection_url": "/celestial-moon-phase-bedroom-wall-art/",
+   "title": "A Navy and Gold Moon Phase Sequence Above a Bed",
+   "style_notes": "Run all the phases in one horizontal line above the headboard, sized so the full sequence spans about two thirds of the bed width, and keep every frame identical gold and thin - the moment one differs the sequence reads as a mistake. Navy walls make this set glow; cream walls make it ordinary, so paint the wall first. Keep the group matte and glazed with acrylic over a bed, and let the centre of the line sit at 120 cm. No fairy lights threaded through the frames.",
+   "meta_description": "Celestial moon phase bedroom art: the full sequence in one line above the bed, two thirds of the bed width, 120 cm centre, identical thin gold frames on navy.",
+   "intro_paragraph": "A moon phase sequence over a bed only works when it spans the headboard properly and every frame repeats exactly. Navy behind it is what makes the gold read. This guide covers sequence width against bed size, the 120 cm centre, acrylic glazing over a bed, and the cream-wall problem."
+  },
+  {
+   "slug": "bedroom-coastal-blue",
+   "room": "bedroom",
+   "collection": "Coastal Blue",
+   "collection_slug": "coastal-blue-wall-art-bedroom",
+   "collection_url": "/coastal-blue-wall-art-bedroom/",
+   "title": "Coastal Blue Prints for a Calm Bedroom That Has to Stay Restful",
+   "style_notes": "Choose the quietest two or three plates in the set and hang them at 115 cm centre above a bedside table, not above the bed - offsetting the art off the bed axis is what stops a small bedroom feeling symmetrical and staged. Pale blue, chalk white and driftwood grey on a white or greige wall; anything warmer turns the room yellow at night. Thin white frames, no mat, and nothing bigger than 40x50 cm in a room under 3 m wide. Keep the wall around the bed clear of pattern.",
+   "meta_description": "Coastal blue bedroom art: two or three quiet prints at 115 cm over the bedside table, off the bed axis, white frames, nothing over 40x50 cm in a narrow room.",
+   "intro_paragraph": "Small bedrooms gain from art placed off the bed axis, because symmetry is what makes them feel staged. The quietest plates in a coastal blue set belong beside the bed, not over it. This guide covers the 115 cm offset placement, white frames, and size limits in a narrow room."
+  },
+  {
+   "slug": "bedroom-coastal-grandmother",
+   "room": "bedroom",
+   "collection": "Coastal Grandmother",
+   "collection_slug": "coastal-grandmother-bedroom-wall-art",
+   "collection_url": "/coastal-grandmother-bedroom-wall-art/",
+   "title": "A Collected Coastal Grandmother Bedroom Without the Chintz",
+   "style_notes": "This set earns its name by being layered, not matched: three or four pieces at different sizes, framed in faded gold and pale wood, clustered asymmetrically above a dresser rather than the bed. Keep the palette to seafoam, cream and warm pink, add one blue-and-white ceramic on the dresser, and stop - the look collapses the moment a floral duvet joins in. Centre the cluster at 140 cm on the dresser wall and leave 15 cm of bare wall between pieces so it reads as collected over years.",
+   "meta_description": "Coastal grandmother bedroom art: three or four mismatched frames clustered asymmetrically above a dresser at 140 cm, seafoam and cream, 15 cm bare gaps.",
+   "intro_paragraph": "Collected is the keyword: mismatched frames, different sizes, one surface to anchor it. Above a dresser beats above a bed for this look. This guide covers asymmetric clustering at 140 cm, mixed gold and pale-wood frames, and the floral-duvet line that ruins the palette."
+  },
+  {
+   "slug": "bedroom-dark-academia-library",
+   "room": "bedroom",
+   "collection": "Dark Academia Library",
+   "collection_slug": "dark-academia-library-wall-art",
+   "collection_url": "/dark-academia-library-wall-art/",
+   "title": "A Dark Academia Wall for a Bedroom Full of Books",
+   "style_notes": "Treat the wall as an extension of the shelves: three prints at 140 cm centre, hung between or beside the bookcase rather than above the bed, in antique gold or dark wood frames with visible mats. Deep brown, ink green and aged cream want a wall that is already warm, so an off-white with a lot of brown furniture beats a freshly painted white. Keep the mats wide and the frames narrow, and do not mix in modern white frames. This is the one bedroom style where more art, crowded closer, looks correct.",
+   "meta_description": "Dark academia bedroom art: three framed prints clustered beside the bookcase at 140 cm, wide mats, antique gold or dark wood, warm off-white walls.",
+   "intro_paragraph": "Dark academia works as density, so prints belong tight against the books rather than isolated over a bed. Wide mats and narrow antique frames do the period work. This guide covers clustering beside shelving at 140 cm, warm wall choice, and why white frames break the room."
+  },
+  {
+   "slug": "bedroom-moody-city",
+   "room": "bedroom",
+   "collection": "Moody City",
+   "collection_slug": "moody-city-bedroom-wall-art",
+   "collection_url": "/moody-city-bedroom-wall-art/",
+   "title": "A Cinematic City Print for a Bedroom That Doubles as an Office",
+   "style_notes": "One large piece, 50x70 cm or 60x80 cm, on the wall at the foot of the bed so it is the last thing seen at night and the backdrop for a desk during the day - cinematic night-city plates need scale and a dark wall to keep their depth. Frame in black and go matte; a glossy city print reflects every lamp in the room. Hang at 145 cm centre rather than bed height, because this wall is working double duty. Keep the other walls empty and let the room stay dark.",
+   "meta_description": "Moody city bedroom art: one 50x70 cm or larger matte print at the foot of the bed, 145 cm centre, black frame, dark wall, other walls left empty.",
+   "intro_paragraph": "A cinematic night print is the rare piece that works for both a bed and a desk, but only at scale and on the right wall. The foot of the bed is the natural spot. This guide covers 50x70 cm and up, matte framing to kill reflections, and the 145 cm centre that suits a dual-use room."
+  },
+  {
+   "slug": "dining-room-art-deco-cocktail-bar",
+   "room": "dining room",
+   "collection": "Art Deco Cocktail Bar",
+   "collection_slug": "art-deco-cocktail-bar-wall-art",
+   "collection_url": "/art-deco-cocktail-bar-wall-art/",
+   "title": "Art Deco Prints Above a Home Bar Cabinet",
+   "style_notes": "This is a two-piece set at most: one panel either side of the bar cabinet's symmetry line, at 150 cm centre, because art deco detail is precise and a third frame muddies the geometry. Gold, jade and near-black want a lacquered or deep-toned wall; on white the whole thing looks like a hotel lobby poster. Use slim brass frames and align the bottom edges to the cabinet top plus 25 cm. Put the glassware on the cabinet and nothing on the wall between the pair.",
+   "meta_description": "Art deco cocktail bar wall art: two panels either side the cabinet's symmetry line at 150 cm, 25 cm above it, slim brass frames on a lacquered wall.",
+   "intro_paragraph": "Art deco is a symmetry style, so the bar cabinet's own centre line is the layout. Two panels either side of it read as one composition. This guide covers the 150 cm centre, aligning to the cabinet top, why deep or lacquered walls matter, and the brass frame that finishes it."
+  },
+  {
+   "slug": "dining-room-english-country-manor",
+   "room": "dining room",
+   "collection": "English Country Manor",
+   "collection_slug": "english-country-manor-gallery-wall",
+   "collection_url": "/english-country-manor-gallery-wall/",
+   "title": "A Manor Dining Room Grouping with Plates and Portraits",
+   "style_notes": "Two large pieces, one above the sideboard and one opposite, so the room has a matched axis when guests look across the table - this is the one space where two separate arrangements beat one cluster. Gold frames, deep green or oxblood, and a visible mat on each; hang both at 155 cm centre so they converse. If the wall is long, add a pair of narrow prints either side of the sideboard piece at the same centre line. Do not hang anything above the serving area where steam rises.",
+   "meta_description": "English manor dining art: one large piece over the sideboard and one opposite, both at 155 cm centre, gold frames and matched mats on oxblood.",
+   "intro_paragraph": "A manor dining room reads best with a matched axis: one piece above the sideboard, one opposite, both at the same height. Two arrangements beat one cluster here. This guide covers the 155 cm axis, gold frames on oxblood, and keeping art out of the steam above the serving area."
+  },
+  {
+   "slug": "dining-room-french-countryside",
+   "room": "dining room",
+   "collection": "French Countryside",
+   "collection_slug": "french-countryside-gallery-wall",
+   "collection_url": "/french-countryside-gallery-wall/",
+   "title": "A Relaxed French Dining Room Wall for a Long Table",
+   "style_notes": "Four prints in a single row over the table, 10 cm gaps, spanning about two thirds of the table length - a long table needs a long line, and a 2x2 over an eight-seater always looks small. Faded rose, lavender grey and ochre in painted off-white frames, on a warm white or pale grey wall. Hang at 150 cm centre so guests seated opposite look straight at them. Keep it to one row; the room's charm is in restraint.",
+   "meta_description": "French countryside dining room art: four prints in one row spanning two thirds of the table length at 150 cm, 10 cm gaps, painted off-white frames.",
+   "intro_paragraph": "A long table needs a long line of art, and a 2x2 over eight seats reads as undersized. Spacing to two thirds of the table length fixes the proportion. This guide covers the single-row four-print layout, 150 cm centre at seated eye level, and the painted-frame palette."
+  },
+  {
+   "slug": "dining-room-heirloom-tomato-kitchen",
+   "room": "dining room",
+   "collection": "Heirloom Tomato Kitchen",
+   "collection_slug": "heirloom-tomato-kitchen-wall-art",
+   "collection_url": "/heirloom-tomato-kitchen-wall-art/",
+   "title": "Heirloom Tomato Prints for a Dining Room That Opens to the Kitchen",
+   "style_notes": "Three prints at 145 cm centre on the wall that separates dining from kitchen, in thin bronze frames with no mat, so the art reads as an extension of the cooking space rather than a separate scheme. Reds, greens and dusty orange want a limewash or warm white wall; on cool grey they go brown. Keep gaps tight at 6 cm and the cluster low - this is a working wall, not a feature wall. If the two rooms have different paint, hang it on the kitchen side.",
+   "meta_description": "Heirloom tomato dining room art: three prints at 145 cm on the kitchen-side divider wall, tight 6 cm gaps, thin bronze frames on limewash or warm white.",
+   "intro_paragraph": "Where dining opens to kitchen, the divider wall carries both schemes. Three prints in a tight low row do that job without making the dining room look like a pantry. This guide covers the 145 cm centre, 6 cm gaps, bronze frames on limewash, and which side of the wall to hang on."
+  },
+  {
+   "slug": "dining-room-medieval-castle",
+   "room": "dining room",
+   "collection": "Medieval Castle",
+   "collection_slug": "medieval-castle-wall-art",
+   "collection_url": "/medieval-castle-wall-art/",
+   "title": "A Medieval Castle Set for a Dining Room with Heavy Furniture",
+   "style_notes": "Four prints in a 2x2 at 150 cm centre over the table, sized to the table's width rather than the wall's, in dark wood frames with generous cream mats so the cluster has weight without going murky. Stone grey, moss and iron want a deep wall and low warm light; a bright white dining room flattens the stonework. Leave 10 cm between frames and align the mats, not the outer frames. Skip the tapestry, the candelabra and the sword - the plates carry the reference alone.",
+   "meta_description": "Medieval castle dining room art: four prints in a 2x2 over the table at 150 cm, cream mats aligned, dark wood frames, deep walls and warm low light.",
+   "intro_paragraph": "Stone and moss need low warm light and a deep wall, or the set reads as a poster. Over the table, sized to the table, is the right anchor. This guide covers the 2x2 at 150 cm, mat alignment, dark wood frames, and the no-candelabra rule for a medieval dining room."
+  },
+  {
+   "slug": "dining-room-moody-dining-room",
+   "room": "dining room",
+   "collection": "Moody Dining Room",
+   "collection_slug": "moody-dining-room-wall-art",
+   "collection_url": "/moody-dining-room-wall-art/",
+   "title": "A Dark Moody Dining Wall Above the Sideboard",
+   "style_notes": "Center the arrangement on the sideboard, not the table - the sideboard is the wall's anchor and a cluster centred over seating always looks misaligned from the doorway. Three prints at 150 cm centre, sized so the group is slightly narrower than the sideboard, in black or bronze frames, on a deep green or charcoal wall. Candle smoke dulls glass and mats, so use acrylic and wipe the surface monthly. Keep the lowest frame 25 cm above the sideboard so the tallest vase clears it.",
+   "meta_description": "Moody dining room art: three prints centred on the sideboard at 150 cm, narrower than the sideboard, 25 cm above it, bronze frames, acrylic glazing.",
+   "intro_paragraph": "Dining rooms are viewed from a doorway most of the time, so the art has to align with what is actually against the wall. The sideboard is that anchor. This guide covers centring on the sideboard at 150 cm, the 25 cm vase clearance, bronze frames, and acrylic glazing against candle smoke."
+  },
+  {
+   "slug": "outdoor-patio-gardening-potting-shed",
+   "room": "outdoor patio",
+   "collection": "Gardening Potting Shed",
+   "collection_slug": "gardening-potting-shed-wall-art",
+   "collection_url": "/gardening-potting-shed-wall-art/",
+   "title": "Gardening Prints for a Covered Porch Wall That Takes Afternoon Sun",
+   "style_notes": "Only a covered, north- or east-facing wall survives outdoors: direct afternoon sun bleaches ink within two summers no matter what the paper claims, and humidity warps timber frames. Hang three prints at 150 cm centre under the porch roof, in a sealed acrylic frame with a gasket back, on a white or sage wall, and expect to replace them eventually - treat them as seasonal decor, not permanent. Never hang paper prints on an uncovered wall, and never behind a sprinkler.",
+   "meta_description": "Gardening art for a covered porch: three prints on a shaded, roofed wall at 150 cm, gasket-sealed acrylic frames, sage and white, never on an open wall.",
+   "intro_paragraph": "Sun and humidity, not taste, decide whether outdoor art survives. A covered north wall under a porch roof is the only reliable spot. This guide covers the sun-direction test, gasket-sealed acrylic frames, the 150 cm row, and the honest lifespan of a print that lives outside."
+  },
+  {
+   "slug": "outdoor-patio-greenhouse-botanical",
+   "room": "outdoor patio",
+   "collection": "Greenhouse Botanical",
+   "collection_slug": "greenhouse-botanical-printable-wall-art",
+   "collection_url": "/greenhouse-botanical-printable-wall-art/",
+   "title": "Greenhouse Prints for a Sunroom Wall Behind Real Plants",
+   "style_notes": "A sunroom is the one place these belong at full size: two 50x70 cm prints at 150 cm centre on the wall that does not face the glass, so the real plants are backlit and the prints stay readable. Cool greens, white and terracotta; frame in pale timber with acrylic and seal the backs, because a sunroom swings between humid and dry daily. Keep the bottom edge above the tallest pot so foliage does not obscure the print. Avoid hanging on a wall with a radiator or a hose reel.",
+   "meta_description": "Greenhouse botanical sunroom art: two 50x70 cm prints at 150 cm on the wall away from the glass, pale timber frames, sealed backs, above the pot line.",
+   "intro_paragraph": "A sunroom has more wall than a kitchen plant corner, so the greenhouse set finally gets full size. Backlighting from the glass is the constraint that picks the wall. This guide covers two 50x70 cm prints at 150 cm, sealing for a room that swings humid, and clearing the pot line."
+  },
+  {
+   "slug": "outdoor-patio-high-desert-wind-turbine",
+   "room": "outdoor patio",
+   "collection": "High Desert Wind Turbine",
+   "collection_slug": "high-desert-wind-turbine-wall-art",
+   "collection_url": "/high-desert-wind-turbine-wall-art/",
+   "title": "A High Desert Print for a Modern Patio Wall with Hard Landscaping",
+   "style_notes": "Concrete, gravel and steel furniture make a patio feel industrial, and this set leans into it rather than softening it: two wide prints at 150 cm centre on the rendered wall, black slim frames, sand and bone against a warm grey render. Keep them narrow and horizontal so they echo the horizon and the paving line. Seal the frame backs, use acrylic, and mount on a wall with a roof overhang. Do not hang facing the low western sun, where the glare will erase the pale sky.",
+   "meta_description": "High desert patio art: two wide prints at 150 cm on a rendered wall under an overhang, slim black frames, sand and bone against warm grey, sealed backs.",
+   "intro_paragraph": "Hard landscaping and a pale desert palette are a coherent pair, and this set is built for it. Wide horizontal pieces echo the horizon. This guide covers the 150 cm pair on render, black slim frames, west-facing glare, and sealing for outdoor humidity."
+  },
+  {
+   "slug": "outdoor-patio-rowing-lake-house",
+   "room": "outdoor patio",
+   "collection": "Rowing Lake House",
+   "collection_slug": "rowing-lake-house-wall-art",
+   "collection_url": "/rowing-lake-house-wall-art/",
+   "title": "A Rowing Print for a Covered Deck Overlooking Water",
+   "style_notes": "Hung on a covered deck, this set wants to be seen from the water side: place two prints at 150 cm centre on the wall beside the door, so they catch the eye on the walk up from the dock. Navy, cream and varnished-wood tones in a dark frame that echoes the railing. Use gasket-sealed acrylic and hang under the roof overhang only, and keep the bottom edge clear of the railing cap so nobody leans on a frame. Nothing on the lake-facing wall where spray reaches.",
+   "meta_description": "Rowing lake house deck art: two prints at 150 cm beside the door facing the dock, dark timber frames, navy and cream, gasket-sealed acrylic under a roof.",
+   "intro_paragraph": "On a waterside deck the art is read on the walk up from the dock, which makes the wall beside the door the best spot. Railing colour can supply the frame. This guide covers the 150 cm pair, dark frames echoing the timber, sealing, and keeping frames off the spray wall."
+  },
+  {
+   "slug": "outdoor-patio-tropical-aquarium",
+   "room": "outdoor patio",
+   "collection": "Tropical Aquarium",
+   "collection_slug": "tropical-aquarium-wall-art",
+   "collection_url": "/tropical-aquarium-wall-art/",
+   "title": "A Tropical Aquarium Set for a Covered Patio That Reads at Distance",
+   "style_notes": "Outdoors, subtle fish plates disappear, so take the boldest six and hang them in a 3x2 at 150 cm centre on a shaded wall, spacing at 10 cm because the extra gap keeps each plate readable from across a patio. White frames against pale render, teal and coral as the only strong colour. Seal the frame backs and use acrylic - a patio wall sees condensation every morning. Keep them under a roof overhang and off any wall that catches sprinkler overspray.",
+   "meta_description": "Tropical aquarium patio art: the six boldest plates in a 3x2 at 150 cm on shaded render, 10 cm gaps, white sealed acrylic frames, under a roof overhang.",
+   "intro_paragraph": "Distance changes everything outdoors: delicate plates vanish, so the boldest six go up in a wider-spaced grid. Morning condensation is why the frames get sealed. This guide covers the 3x2 at 150 cm with 10 cm gaps, white frames on render, and the roof-overhang and sprinkler rules."
+  },
+  {
+   "slug": "outdoor-patio-volcano-glass-workshop",
+   "room": "outdoor patio",
+   "collection": "Volcano Glass Workshop",
+   "collection_slug": "volcano-glass-workshop-wall-art",
+   "collection_url": "/volcano-glass-workshop-wall-art/",
+   "title": "A Volcano Glass Print for a Creative Studio That Opens to a Patio",
+   "style_notes": "On the studio wall that faces the patio door, two prints at 150 cm centre, in warm black frames, ember orange and obsidian against a dark or raw-plaster wall - this is the one outdoor-adjacent set that wants to look hot rather than airy. Use acrylic with sealed backs and keep them out of direct sun, because ember tones are the first to fade. Space them 12 cm apart and keep the pair deliberately low so they are seen at sitting height from a patio chair.",
+   "meta_description": "Volcano glass workshop patio art: two prints at 150 cm to the studio wall, 12 cm gaps at sitting height, warm black frames on raw plaster, out of direct sun.",
+   "intro_paragraph": "Ember tones fade faster than any other palette, which makes placement outdoors a sun question before a style one. Two prints at sitting height suit a studio that opens to a patio. This guide covers the 150 cm pair, 12 cm spacing, warm black frames on raw plaster, and the fade risk."
+  },
+  {
+   "slug": "laundry-beach-house-bathroom",
+   "room": "laundry",
+   "collection": "Beach House Bathroom",
+   "collection_slug": "beach-house-bathroom-wall-art",
+   "collection_url": "/beach-house-bathroom-wall-art/",
+   "title": "Coastal Prints for a Laundry Room with a Stacked Washer and Dryer",
+   "style_notes": "Stacks leave a narrow strip above the machines, so go small and horizontal: three 20x25 cm prints in a row at 190 cm, above the top-loading door swing, in white frames on a pale blue or white wall. Keep the bottom edge at least 15 cm above the appliance top so you can still pull the lint filter. Sand and soft coral are the only warm notes this room needs - a utility space already looks busy. Use acrylic glazing and wipe it when you clean the lint trap.",
+   "meta_description": "Beach house laundry room art: three 20x25 cm prints in a row at 190 cm above a stacked washer, 15 cm clear of the appliance, white frames on pale blue.",
+   "intro_paragraph": "A stacked laundry makes one thin strip of wall above the machines, and that strip sets the size. Three small prints at 190 cm clear the filter and the door swing. This guide covers that clearance, white frames on pale blue, and why acrylic beats glass in a damp utility room."
+  },
+  {
+   "slug": "laundry-coastal-cottage",
+   "room": "laundry",
+   "collection": "Coastal Cottage",
+   "collection_slug": "coastal-cottage-wall-art",
+   "collection_url": "/coastal-cottage-wall-art/",
+   "title": "A Coastal Cottage Touch in a Small Laundry Room",
+   "style_notes": "One print only, 30x40 cm, at 155 cm centre directly above the ironing board's folded position - a small laundry has no wall to spare and a single piece makes the room feel considered instead of half-finished. Warm white, soft navy and bleached sand in a wood frame, on a white or pale stone wall. Choose acrylic over glass because the room breathes moisture, and mount with two fixings. Do not add a hanging rail above the art; laundry multiplies upward and will bury it.",
+   "meta_description": "Coastal cottage laundry art: one 30x40 cm print at 155 cm above the ironing board, wood frame, warm white and soft navy, acrylic glazing, no rail above.",
+   "intro_paragraph": "Small laundry rooms are wall-starved, so one well-placed print does more than a set. The ironing-board wall is the one that is seen. This guide covers a single 30x40 cm at 155 cm, wood frames on white, acrylic glazing, and the hanging-rail trap that buries the art."
+  },
+  {
+   "slug": "laundry-greenhouse-botanical",
+   "room": "laundry",
+   "collection": "Greenhouse Botanical",
+   "collection_slug": "greenhouse-botanical-printable-wall-art",
+   "collection_url": "/greenhouse-botanical-printable-wall-art/",
+   "title": "A Greenhouse Botanical Wall for a Laundry Room with a Window",
+   "style_notes": "A laundry room with a window is a rare gift, and these prints should meet it: four in a 2x2 at 155 cm centre on the wall opposite the glass, so the daylight falls across them rather than behind. Cool greens and white want pale walls and a terracotta or wicker basket as the only other texture. Keep the bottom frame above the laundry basket so damp washing never touches it, and seal the frame backs - a laundry is the second-most humid room in the house.",
+   "meta_description": "Greenhouse botanical laundry art: four prints in a 2x2 at 155 cm opposite the window, pale walls, sealed acrylic frames above the basket.",
+   "intro_paragraph": "Daylight in a laundry room is worth designing around, and a 2x2 opposite the window catches it. Moisture protection still governs the frame choice. This guide covers the 155 cm grid, daylight direction, sealed backs, and clearing the laundry basket line."
+  },
+  {
+   "slug": "laundry-nordic-sauna",
+   "room": "laundry",
+   "collection": "Nordic Sauna",
+   "collection_slug": "nordic-sauna-wall-art",
+   "collection_url": "/nordic-sauna-wall-art/",
+   "title": "A Calm Nordic Wall for a Laundry Room That Doubles as a Utility Space",
+   "style_notes": "Two prints, 30x40 cm, at 160 cm centre on the wall opposite the machines, charcoal and birch white in pale ash frames - a utility room that also holds the drying rack needs one calm surface, and this low-contrast set is it. Keep the frames narrow and flush; a deep frame behind a drying rack gets knocked. Choose acrylic glazing and a plain wall colour, because the steam and lint mean nothing patterned will look clean for long. Nothing on the wall above the tumble dryer vent.",
+   "meta_description": "Nordic laundry room art: two 30x40 cm prints at 160 cm opposite the machines, flush pale ash frames, charcoal and birch white, acrylic glazing.",
+   "intro_paragraph": "Utility rooms fight back: steam, lint and a drying rack in the way. Two low-contrast prints on the opposite wall give the room one calm surface. This guide covers the 160 cm pair, flush ash frames, acrylic glazing, and keeping art off the dryer vent wall."
+  },
+  {
+   "slug": "laundry-sewing-room",
+   "room": "laundry",
+   "collection": "Sewing Room",
+   "collection_slug": "sewing-room-wall-art-guide",
+   "collection_url": "/sewing-room-wall-art-guide/",
+   "title": "A Sewing Room Print in a Laundry That Also Does Repairs",
+   "style_notes": "Put a single print at 160 cm centre above the ironing and mending surface, in a pale timber frame with a visible thread-colour mat, so the repair corner has a focal point instead of a pile of mending. Cream, sage and a single rust accent want a white or warm grey wall. Keep it above the worktop so a puddle of spilled water never reaches the frame, and hang with two fixings. Do not use a magnetic strip or pegboard on the same wall; the print will be buried in a week.",
+   "meta_description": "Sewing room print in a laundry mending corner: one framed print at 160 cm above the worktop, thread-colour mat, pale timber frame, no pegboard on the same wall.",
+   "intro_paragraph": "Where a laundry doubles as a mending corner, the art marks the work zone. A thread-colour mat ties it to the task without a pegboard. This guide covers the 160 cm placement over the worktop, water-clearance, two-fixing mounting, and why pegboard on the same wall hides the art."
+  },
+  {
+   "slug": "laundry-up-north-cottage",
+   "room": "laundry",
+   "collection": "Up North Cottage",
+   "collection_slug": "up-north-cottage-printable-wall-art",
+   "collection_url": "/up-north-cottage-printable-wall-art/",
+   "title": "An Up North Cabin Laundry Wall for a Basement Utility Room",
+   "style_notes": "Basement utility rooms are dim, so this set has to be hung where the bulb reaches: two prints at 160 cm centre on the block wall beside the tub, in pine frames with acrylic, charcoal and lake blue against a whitewashed or pale grey wall. Skip the third print - the room is a corridor and a pair reads better than a row that runs into the corner. Use masonry fixings, not adhesive, and keep clear of the tub splash zone. Nothing hangs on a wall that holds the plumbing access panel.",
+   "meta_description": "Up north cottage laundry art: two prints at 160 cm beside the tub, pine frames, charcoal and lake blue, masonry fixings on whitewashed block.",
+   "intro_paragraph": "Basement laundry rooms have one bulb and one dry wall, and both decide the layout. A pair beside the tub beats a row that disappears into a corner. This guide covers the 160 cm placement, pine frames on whitewashed block, masonry fixings, and the access-panel rule."
+  },
+  {
+   "slug": "game-room-mahjong-game-room",
+   "room": "game room",
+   "collection": "Mahjong Game Room",
+   "collection_slug": "mahjong-game-room-wall-art",
+   "collection_url": "/mahjong-game-room-wall-art/",
+   "title": "A Mahjong Print Set for a Game Room with a Dedicated Table",
+   "style_notes": "Hang above and behind the table's long side, at 155 cm centre, so players look at the art when they lift their heads and it stays out of the lamp's glare - the one thing that ruins a game-room wall is a glass reflection across the tiles. Four prints in a row, 8 cm gaps, jade, cream and vermilion in slim black frames, on a deep green or warm neutral wall. Keep the bottom edge 30 cm above the table surface so a reaching hand never clips a frame. Avoid a busy wallpaper behind them.",
+   "meta_description": "Mahjong game room art: four prints behind the table's long side at 155 cm, 30 cm above the surface, slim black frames, jade and vermilion.",
+   "intro_paragraph": "A mahjong table has a sightline, and the art belongs at the end of it rather than under the pendant light. Glare is the practical enemy. This guide covers hanging behind the long side at 155 cm, the 30 cm table clearance, slim black frames, and the jade and vermilion palette."
+  },
+  {
+   "slug": "game-room-minimalist-chess-game-room",
+   "room": "game room",
+   "collection": "Minimalist Chess Game Room",
+   "collection_slug": "minimalist-chess-game-room-wall-art",
+   "collection_url": "/minimalist-chess-game-room-wall-art/",
+   "title": "A Minimalist Chess Wall for a Game Room That Has to Stay Calm",
+   "style_notes": "Two prints only, 50x70 cm, one above the board and one on the adjacent wall at the same 150 cm centre line - minimalism in a game room is about restraint, and a third print breaks it. Black, bone and a single grey in thin black frames with no mat, on a white or warm grey wall. Keep the space around each frame completely clear, at least 25 cm on all sides, or the emptiness that makes the set work disappears. Do not hang a chessboard or a clock beside them.",
+   "meta_description": "Minimalist chess game room art: two 50x70 cm prints on one 150 cm centre line across two walls, thin black frames, 25 cm clear space, no mat.",
+   "intro_paragraph": "Two prints and a lot of empty wall is the whole idea, and empty wall is what most game rooms refuse to give. Matching centre lines tie the pair together across two walls. This guide covers the 50x70 cm pair, 25 cm of clear space, no-mat black frames, and the chessboard-prop mistake."
+  },
+  {
+   "slug": "game-room-moody-billiards-game-room",
+   "room": "game room",
+   "collection": "Moody Billiards Game Room",
+   "collection_slug": "moody-billiards-game-room-wall-art",
+   "collection_url": "/moody-billiards-game-room-wall-art/",
+   "title": "A Billiards Wall for a Pool Room with a Low Pendant Light",
+   "style_notes": "Hang on the wall opposite the table's long axis at 160 cm centre so the art is not competing with the pendant, and keep every frame matte - a glass front under a low lamp mirrors the shade and reads as a bright rectangle. Three prints in a row, 10 cm gaps, deep green, oxblood and brass in bronze frames. Leave 35 cm between the bottom frame and the cushion line: players lean, and a cue butt reaches higher than you think. Nothing above the table itself.",
+   "meta_description": "Moody billiards game room art: three matte prints on the wall opposite the table at 160 cm, 35 cm above the cushion line, 10 cm gaps, bronze frames.",
+   "intro_paragraph": "A pool room already has one strong light source, and art placed under it becomes a mirror. The far wall and a matte surface solve it. This guide covers the 160 cm opposite-wall placement, 35 cm above the cushion line, matte glazing, and the brass and oxblood palette."
+  },
+  {
+   "slug": "game-room-preppy-croquet",
+   "room": "game room",
+   "collection": "Preppy Croquet",
+   "collection_slug": "preppy-croquet-game-room-wall-art",
+   "collection_url": "/preppy-croquet-game-room-wall-art/",
+   "title": "A Croquet Print for a Sunroom Game Corner",
+   "style_notes": "Croquet belongs in the sunroom end of a game room, so hang three prints at 150 cm centre on the wall that faces the garden door, in white frames with a grass-green and cream palette that echoes the lawn outside. Keep them slightly higher than the seating eyeline, about 155 cm, so a low sunroom chair does not block the bottom third. Use acrylic glazing because sunrooms swing in temperature and glass stresses. Nothing hangs where a mallet can swing.",
+   "meta_description": "Preppy croquet sunroom art: three prints at 155 cm facing the garden door, white frames, grass green and cream, acrylic glazing, clear of mallet swing.",
+   "intro_paragraph": "Sunroom game corners get light, heat and mallets, and the art has to survive all three. Facing the garden door gives the croquet set its context. This guide covers the 155 cm row, acrylic glazing for a temperature-swinging room, and keeping the wall clear of mallet arcs."
+  },
+  {
+   "slug": "game-room-preppy-mahjong",
+   "room": "game room",
+   "collection": "Preppy Mahjong",
+   "collection_slug": "preppy-mahjong-game-room-decor",
+   "collection_url": "/preppy-mahjong-game-room-decor/",
+   "title": "A Preppy Mahjong Wall for a Bright, Social Game Room",
+   "style_notes": "Six prints in a 3x2 at 150 cm centre on the wall the door opens toward, so the colour hits as people walk in - preppy is a greeting, not a quiet backdrop. Pink, kelly green and navy in white frames, all the same size, 6 cm gaps, on a white or pale blue wall. Keep the cluster clear of the scorepad shelf and at least 25 cm above any chair back. Skip the monogram decals and cocktail napkin art that usually accompany this look.",
+   "meta_description": "Preppy mahjong game room art: six prints in a 3x2 at 150 cm facing the doorway, 6 cm gaps, white frames, pink and kelly green on a pale wall.",
+   "intro_paragraph": "Preppy mahjong is about arrival colour, so the wall wants to be seen from the doorway rather than from the table. Uniform white frames keep six prints from fragmenting. This guide covers the 3x2 at 150 cm, 6 cm gaps, chair-back clearance, and the monogram trap."
+  },
+  {
+   "slug": "game-room-retro-bowling",
+   "room": "game room",
+   "collection": "Retro Bowling",
+   "collection_slug": "retro-bowling-game-room-wall-art",
+   "collection_url": "/retro-bowling-game-room-wall-art/",
+   "title": "A Retro Bowling Set for a Basement Game Room with a Bar",
+   "style_notes": "Four prints in a 2x2 at 150 cm centre behind the bar, in cream frames with a visible mat, mustard and teal on a dark or wood-panelled wall - retro works when the room already has a bit of a bar about it. Keep the cluster narrower than the bar top so it does not overhang, and hang 25 cm above it so bottles never block a frame. Matte acrylic, because a basement gets humid. Resist the neon sign on the same wall.",
+   "meta_description": "Retro bowling basement art: a 2x2 of four prints behind the bar at 150 cm, 25 cm above the bar top, cream frames with mats, mustard and teal on dark panelling.",
+   "intro_paragraph": "Retro bowling reads as a bar backwall, not a hallway set, and the bar top sets the width. Bottles and humidity are the practical constraints. This guide covers the 2x2 at 150 cm behind the bar, 25 cm clearance, cream frames with mats, and keeping the neon sign off that wall."
+  },
+  {
+   "slug": "craft-room-cottagecore-botanical",
+   "room": "craft room",
+   "collection": "Cottagecore Botanical",
+   "collection_slug": "cottagecore-botanical-wall-art",
+   "collection_url": "/cottagecore-botanical-wall-art/",
+   "title": "A Cottagecore Botanical Corner in a Craft Room Full of Supplies",
+   "style_notes": "One print, 40x50 cm, at 150 cm centre on the wall you look at while you work - a craft room already holds a hundred colours in fabric and thread, so the art has to be the single calm thing. Two greens and a chalky white in a plain cream frame, hung clear of the pegboard and away from the window that lights the machine. Keep the wall around it bare for 25 cm. Skip the dried-flower garland; it will shed onto the fabric.",
+   "meta_description": "Cottagecore craft room art: one 40x50 cm print at 150 cm on the working wall, two greens and chalk white, plain cream frame, 25 cm clear of supplies.",
+   "intro_paragraph": "Every colour in a craft room competes, so one calm botanical print has to be the visual rest stop. A 40x50 cm at 150 cm on the working wall does it. This guide covers the 25 cm clear zone around it, the two-green limit, and keeping dried flowers off the fabric table."
+  },
+  {
+   "slug": "craft-room-equestrian-tack-room",
+   "room": "craft room",
+   "collection": "Equestrian Tack Room",
+   "collection_slug": "equestrian-tack-room-wall-art",
+   "collection_url": "/equestrian-tack-room-wall-art/",
+   "title": "Equestrian Prints for a Workshop Where Leather Work Happens",
+   "style_notes": "Three prints in a row at 160 cm centre above the leather bench, in dark wood frames with a cream mat, oxblood, tan and navy against a warm white or stone wall - this set earns its place in a workshop because it is about the work, not about a hobby. Keep the bottom edge 25 cm above the bench so offcuts and tools never touch a frame, and hang on the wall opposite the clamp rack so the light is even. Wipe with a dry cloth; leather dust clings.",
+   "meta_description": "Equestrian workshop art: three prints at 160 cm above the leather bench, 25 cm clearance, dark wood frames with cream mats, oxblood and tan on warm white.",
+   "intro_paragraph": "A leather workshop is the honest home for an equestrian set, because the subject matches the task. Bench clearance and clamp-rack glare are the two practical constraints. This guide covers the 160 cm row, dark wood frames with cream mats, the oxblood and tan palette, and dust care."
+  },
+  {
+   "slug": "craft-room-gardening-potting-shed",
+   "room": "craft room",
+   "collection": "Gardening Potting Shed",
+   "collection_slug": "gardening-potting-shed-wall-art",
+   "collection_url": "/gardening-potting-shed-wall-art/",
+   "title": "Gardening Prints for a Potting Bench Wall with Real Dirt",
+   "style_notes": "A potting shed is not a styling exercise, so hang where nothing gets knocked: three prints at 165 cm centre above the bench, in frames you can wipe, on the wall away from the watering can and the hose. Sage, terracotta and chalk white in pale timber, with acrylic glazing and sealed backs - this room is wet half the year. Keep the bottom edge 30 cm above the bench so a bag of compost never leans on a frame. No fabric, no paper garlands.",
+   "meta_description": "Gardening potting shed art: three prints at 165 cm above the bench, 30 cm clear of it, sealed acrylic frames in pale timber, sage and terracotta on chalk white.",
+   "intro_paragraph": "Potting sheds are wet, dirty and narrow, so the art needs height, sealed frames and no soft materials. Above the bench is the only wall that stays clear. This guide covers the 165 cm row, sealed acrylic in pale timber, the 30 cm bench clearance, and why nothing fabric belongs there."
+  },
+  {
+   "slug": "craft-room-greenhouse-botanical",
+   "room": "craft room",
+   "collection": "Greenhouse Botanical",
+   "collection_slug": "greenhouse-botanical-printable-wall-art",
+   "collection_url": "/greenhouse-botanical-printable-wall-art/",
+   "title": "A Greenhouse Wall for a Craft Room That Started as a Conservatory",
+   "style_notes": "Use the conservatory glazing you already have: two prints at 150 cm centre on the solid wall between the windows, in pale timber frames, so the plant greens carry from the prints into the garden outside. Keep them out of direct sun - a conservatory bleaches ink fast - and hang below the transom line so the light does not blow out the top of each print. Acrylic glazing, sealed backs, and nothing on the glass itself. Leave the sill free for real plants.",
+   "meta_description": "Greenhouse botanical craft room art: two prints at 150 cm on the solid wall between conservatory windows, below the transom line, pale timber frames.",
+   "intro_paragraph": "A conservatory craft room gives daylight from several sides, which means the art needs the solid wall between windows and a transom line to stay under. Fade protection matters more than frame style. This guide covers the 150 cm pair, below-transom hanging, and keeping the sill for real plants."
+  },
+  {
+   "slug": "craft-room-sewing-room",
+   "room": "craft room",
+   "collection": "Sewing Room",
+   "collection_slug": "sewing-room-wall-art-guide",
+   "collection_url": "/sewing-room-wall-art-guide/",
+   "title": "A Sewing Room Gallery That Keeps the Wall Usable",
+   "style_notes": "Put the art where it will not be covered by the thread rack: three prints in a row at 160 cm centre on the wall above the cutting table, well above the tallest stack of fabric bolts. Cream, sage and rust in pale timber frames with a wide white mat, on a white or warm grey wall. Keep the bottom edge 30 cm above the table so a rotary cutter never touches a frame. This is task lighting territory, so matte glazing matters more than the print finish.",
+   "meta_description": "Sewing room wall art: three prints at 160 cm above the cutting table, 30 cm clear of the surface, wide white mats in pale timber frames, matte glazing.",
+   "intro_paragraph": "Thread racks and fabric stacks claim most craft-room walls, so the art needs the one strip above the cutting table. Matte glazing and 30 cm of clearance keep it usable. This guide covers the 160 cm row, wide mats in pale timber frames, and keeping the wall clear of the thread rack."
+  },
+  {
+   "slug": "craft-room-vintage-mushroom-botanical",
+   "room": "craft room",
+   "collection": "Vintage Mushroom Botanical",
+   "collection_slug": "vintage-mushroom-botanical-wall-art",
+   "collection_url": "/vintage-mushroom-botanical-wall-art/",
+   "title": "Vintage Fungi Prints for a Craft Room with Shelves of Jars",
+   "style_notes": "Three prints in a row at 160 cm centre above the jar shelf, spaced at 8 cm, in cream mounts and pale wood frames - the muted ochre palettes read as specimen labels and suit a room already organised by jar and drawer. Hang them above the shelf rather than behind it so nothing shadows the plates, and keep the bottom edge 20 cm above the tallest jar. Acrylic glazing for a room where you work with glue and dye. Nothing on the wall behind the ironing mat.",
+   "meta_description": "Vintage mushroom craft room art: three prints at 160 cm above the jar shelf, 8 cm gaps, cream mounts in pale wood frames, acrylic glazing, 20 cm jar clearance.",
+   "intro_paragraph": "Specimen plates and a room organised in jars belong together, and the shelf is the anchor. Shadow-free placement above it is the only real constraint. This guide covers the 160 cm row, cream mounts, acrylic glazing for glue and dye, and clearing the ironing wall."
+  }
+ ]
+}
