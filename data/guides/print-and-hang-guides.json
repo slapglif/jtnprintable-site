@@ -1,0 +1,748 @@
+{
+  "schema": "print-and-hang-guides/v1",
+  "created": "2026-12-31",
+  "repo": "jtnprintable-site-marketing",
+  "rules": [
+    "Every entry is one page at /guides/<slug>/ rendered by scripts/build_guide_pages.py.",
+    "Body copy lives here only; the generator never invents a sentence.",
+    "products[] are real collection page slugs from data/guides/room-collection-guides.json collection_taxonomy; the generator de-duplicates by Etsy listing id and refuses fewer than 3.",
+    "No entry repeats another entry's title or intro paragraph."
+  ],
+  "entries": [
+    {
+      "slug": "hanging-height",
+      "title": "How High to Hang Wall Art: The 57-Inch Rule",
+      "meta_description": "Hang wall art so the centre of the picture sits 57 to 60 inches off the floor, and learn what changes that number over furniture, in stairwells and in rooms with high ceilings.",
+      "intro_paragraph": "Almost every hanging mistake is a height mistake: art creeps upward over time because people hang it by eye from a standing position, which reads high. Work from a fixed number instead, then adjust once for what sits below the frame.",
+      "sections": [
+        {
+          "h2": "Measure from the floor to the centre of the frame",
+          "paragraphs": [
+            "The museum standard is 57 inches to the centre of the artwork, which places the middle of the print at average eye level. In a room with standard eight-foot ceilings and no furniture beneath the wall, 57 to 60 inches is right and you can stop there.",
+            "Measure the frame's outside height, halve it, and add your centre height. A 24-inch-tall frame on a 58-inch centre gets its hanging point at 58 minus 12, so 46 inches from the floor to the top edge. That is the number you mark on the wall, not the centre."
+          ]
+        },
+        {
+          "h2": "Then let the furniture reset it",
+          "paragraphs": [
+            "Above a sofa, a sideboard or a bed, the frame should clear the furniture by 6 to 8 inches of bare wall, and the group's centre should sit around 60 inches. A low sofa pulls the art down; a tall headboard pushes it up to about two-thirds the height of the headboard-plus-wall gap.",
+            "In a stairwell or a hallway you view the art while moving, so lift the centre to 60 to 63 inches and keep the group tight enough to read as one object rather than a trail of frames."
+          ]
+        }
+      ],
+      "products": ["abstract-ocean-coastal-wall-art", "maximalist-gallery-wall-art", "neutral-mediterranean-wall-art", "english-country-manor-gallery-wall"]
+    },
+    {
+      "slug": "gallery-wall-spacing",
+      "title": "How Far Apart Should Frames Be in a Gallery Wall?",
+      "meta_description": "Frame spacing for a gallery wall: 2 to 3 inches between frames, 3 inches or more to furniture, how to keep the gap even on a mixed-size wall, and when to tighten it.",
+      "intro_paragraph": "A gallery wall fails for one of two reasons: the gaps are uneven, or the gap is wrong for the sizes in the group. Pick the gap first, then lay the whole wall out on the floor to that measurement before a single nail goes in.",
+      "sections": [
+        {
+          "h2": "The working gap is 2 to 3 inches",
+          "paragraphs": [
+            "Two inches between frames reads as one composition; three inches reads as a collection of pieces. Above 3 inches the group starts to look like separate pictures hung on the same wall by accident.",
+            "Keep it consistent and count the gap once, not twice: the space between frame A's right edge and frame B's left edge is a single 2-inch gap, not a 2-inch margin on each frame."
+          ]
+        },
+        {
+          "h2": "Lay it out flat before you hang anything",
+          "paragraphs": [
+            "Cut paper templates for every frame and tape them to the wall at the planned positions, using a spirit level across the top row. A mixed-size wall looks deliberate only when the outside boundary forms a rectangle and the gaps stay constant.",
+            "Where the group sits above furniture, add 3 inches or more to the furniture line so the frames are not visually sitting on the sofa back. If the wall is narrow, close the gaps to 1.5 inches rather than dropping frames."
+          ]
+        }
+      ],
+      "products": ["maximalist-gallery-wall-art", "english-country-manor-gallery-wall", "french-countryside-gallery-wall", "deep-sea-creatures-gallery-wall"]
+    },
+    {
+      "slug": "grid-layouts",
+      "title": "2x3, 3x3 and 4x2 Grid Layouts for Six-Print Sets",
+      "meta_description": "Plan a six-print gallery wall as a 2x3, 3x2 or 3-plus-3 grid: which orientation suits your wall width, how the grid changes above furniture, and how to keep rows level.",
+      "intro_paragraph": "A six-print set is easiest to hang as a grid, and the grid you choose should follow the wall, not the order the prints came in. Two rows of three is wide and calm; three rows of two is tall and works in narrow rooms.",
+      "sections": [
+        {
+          "h2": "Match the grid to the wall, not the sofa",
+          "paragraphs": [
+            "A 2x3 grid at 16x20 inch frames and 2-inch gaps is roughly 54 inches wide and 36 inches tall, so it wants 5 to 6 feet of clear wall. A 3x2 grid is 36 inches wide and 54 inches tall and suits a narrow wall between windows or beside a door.",
+            "Keep the outer boundary rectangular and align the top of every frame in a row. Uneven top edges are what make a tidy set look like a rushed job."
+          ]
+        },
+        {
+          "h2": "Reading order and centre of gravity",
+          "paragraphs": [
+            "Six prints from one collection are designed to travel together, so hang them in the set's own sequence: left to right, top to bottom. If one print is clearly the loudest, put it in the lower centre row rather than a corner so the group does not tip.",
+            "When the wall is wider than the grid needs, increase the gap to 3 inches before you increase frame size. Scaling the frames up is the more expensive mistake."
+          ]
+        }
+      ],
+      "products": ["boho-desert-bedroom-wall-art", "celestial-moon-phase-bedroom-wall-art", "abstract-ocean-coastal-wall-art", "retro-cherry-kitchen-wall-art"]
+    },
+    {
+      "slug": "salon-wall",
+      "title": "How to Plan a Salon-Style Wall Without the Chaos",
+      "meta_description": "A salon wall works when the frames share a centre line and the gaps stay constant. Here is how to plan an asymmetric mixed-size group on the floor before it goes on the wall.",
+      "intro_paragraph": "The salon wall is the dense, floor-to-ceiling arrangement that looks collected rather than decorated. It reads as chaos only when the outside edge is ragged or the gaps drift, and both are avoidable with a floor layout.",
+      "sections": [
+        {
+          "h2": "Build outward from a centre line",
+          "paragraphs": [
+            "Mark the horizontal centre of the wall. Put the largest frame just off that line, then add pieces alternately left and right so the mass stays balanced. Keep every vertical gap at 2 inches and let the horizontal gaps vary only by whole frame widths.",
+            "Aim for the group to fill the wall's width to within 6 to 12 inches of the furniture below. A salon wall that stops short of the furniture looks like it ran out of steam."
+          ]
+        },
+        {
+          "h2": "Where the eye should land",
+          "paragraphs": [
+            "Give the arrangement one anchor: the largest frame, a bold piece, or a strong colour. Everything else supports it. Two anchors of equal weight fight, and the wall reads as two groups.",
+            "Leave 8 to 12 inches below ceiling coving and 6 inches above the furniture so the density has an edge to breathe against."
+          ]
+        }
+      ],
+      "products": ["maximalist-gallery-wall-art", "dark-academia-library-wall-art", "english-country-manor-gallery-wall", "art-deco-cocktail-bar-wall-art"]
+    },
+    {
+      "slug": "above-the-sofa",
+      "title": "Sizing Art Above a Sofa: One Big Print or a Group?",
+      "meta_description": "How wide art should be above a sofa (about two-thirds of the sofa), when one large print beats a gallery group, and how much bare wall to leave above and below the frames.",
+      "intro_paragraph": "Art above a sofa looks wrong when it is too small, not when it is the wrong style. The usable rule is proportion: the arrangement should span roughly two-thirds of the sofa's width, and never less than half.",
+      "sections": [
+        {
+          "h2": "Work from the sofa's width",
+          "paragraphs": [
+            "A 84-inch sofa wants a group about 56 inches wide. Three 16x20 frames with 2-inch gaps land at roughly 54 inches, which is why that combination is so common. Two 24x36 frames side by side reach about 50 inches and suit a 72 to 78-inch sofa.",
+            "Leave 6 to 8 inches between the sofa back and the bottom edge of the frames. More than 10 inches and the art floats away from the furniture it is supposed to anchor."
+          ]
+        },
+        {
+          "h2": "One piece or several",
+          "paragraphs": [
+            "One large print is the safer choice in a small room or over a low sofa: a 24x36 single frame holds a wall without adding density. A group of four to six suits a wide wall and a room that already has pattern elsewhere.",
+            "If the ceiling is high, raise the top edge, not the number of frames. A group that grows taller than about 40 inches starts to compete with the room's height instead of sitting in it."
+          ]
+        }
+      ],
+      "products": ["neutral-mediterranean-wall-art", "abstract-ocean-coastal-wall-art", "moody-weather-room-wall-art", "redwood-forest-fog-canopy-wall-art"]
+    },
+    {
+      "slug": "above-the-bed",
+      "title": "Hanging Art Above a Bed: Height, Width and Safety",
+      "meta_description": "How high and how wide to hang art above a bed, why a headboard changes the measurement, and how to keep frames secure above a bed you sit up in.",
+      "intro_paragraph": "Above a bed the eye expects the art to belong to the headboard, so the measurement starts at the headboard's top edge rather than at the sofa line. Get that relationship right and the rest is proportion.",
+      "sections": [
+        {
+          "h2": "Start at the headboard, not the floor",
+          "paragraphs": [
+            "Leave 6 to 10 inches between the top of the headboard and the bottom of the frame. With a tall upholstered headboard, that usually puts the centre of the art around 60 to 66 inches off the floor, which is higher than a sofa wall and correct for the room.",
+            "Span roughly two-thirds of the bed's width: a queen bed at 60 inches wants 40 inches of art. Two 16x20 frames reach about 34 inches and read as a pair; three reach 54 inches and read as a group."
+          ]
+        },
+        {
+          "h2": "Hang for a bed you sit up in",
+          "paragraphs": [
+            "Anything above a bed gets knocked, so use two hooks per frame rather than one and rated hardware for the wall type. A framed print with glass over a bed is a real hazard; a print hung in a lightweight frame or a poster hanger is the safer choice in a kids' room or a guest bed that gets used heavily.",
+            "Keep the bottom edge at least 6 inches above the pillows when they are stacked at the headboard, or the arrangement looks like it is falling into the bed."
+          ]
+        }
+      ],
+      "products": ["boho-desert-bedroom-wall-art", "moody-city-bedroom-wall-art", "celestial-moon-phase-bedroom-wall-art", "tundra-reindeer-wall-art"]
+    },
+    {
+      "slug": "staircase-wall",
+      "title": "Planning an Ascending Staircase Gallery Wall",
+      "meta_description": "How to hang a staircase gallery: keep the frames parallel to the stair rake, hold a constant gap from the stringer, and space pieces so the wall reads while you climb.",
+      "intro_paragraph": "A staircase wall is seen at an angle and in motion, which changes every rule: the group should rise with the stairs, keep a constant offset from the stringer, and use fewer, larger frames than the same wall would take flat.",
+      "sections": [
+        {
+          "h2": "Follow the rake, not the floor",
+          "paragraphs": [
+            "Draw a line parallel to the stair stringer, offset 8 to 10 inches above it, and hang the frames so their centres sit on that line. Frames hung level with the floor on a stair wall look like they are sliding downhill.",
+            "Keep the diagonal gaps constant at 2 to 3 inches measured along the rake. Because you see the wall obliquely, a gap that measures even on the tape can read uneven; check it by standing at the bottom of the stairs and looking up."
+          ]
+        },
+        {
+          "h2": "How many frames a flight takes",
+          "paragraphs": [
+            "A typical 12-step rise gives about 9 to 10 feet of diagonal wall, which holds five to seven 16x20 frames comfortably. Larger 24x36 frames crowd it: four is usually the maximum before the wall becomes a queue.",
+            "Put the heaviest visual weight low, near the bottom of the flight, so the arrangement is anchored where it is first seen."
+          ]
+        }
+      ],
+      "products": ["english-country-manor-gallery-wall", "french-countryside-gallery-wall", "folk-art-bird-prints-gallery-wall", "nautical-studio-wall-art"]
+    },
+    {
+      "slug": "desk-wall",
+      "title": "Art Behind a Desk: Layouts That Survive a Workday",
+      "meta_description": "Hang art behind a desk so it is visible on video calls and does not crowd the monitor: centre height, width over a desk, and layouts for one, three or six prints.",
+      "intro_paragraph": "The wall behind a desk has two audiences: you, when you turn around, and a camera, most days. Both want the art lower than a gallery wall and tighter to the desk than you would hang it in a living room.",
+      "sections": [
+        {
+          "h2": "Camera framing first",
+          "paragraphs": [
+            "A laptop camera sees roughly the middle third of the wall behind you. Keep the centre of the arrangement at 48 to 56 inches so the art appears behind your shoulders rather than cropped at the top of the frame.",
+            "Leave the area directly behind the monitor clear. Art centred exactly where the screen sits is hidden all day and only appears in calls as a sliver above the bezel."
+          ]
+        },
+        {
+          "h2": "Width and density",
+          "paragraphs": [
+            "Span about two-thirds of the desk width. A 60-inch desk wants 40 inches of art: two 16x20 frames with a 2-inch gap, or a single 24x36.",
+            "In a study with shelving, hang the group so its bottom edge clears the tallest item on the desk surface by at least 6 inches, or the wall reads as shelf extension rather than art."
+          ]
+        }
+      ],
+      "products": ["brutalist-home-office-wall-art", "deep-space-nebula-wall-art", "microscopic-botanical-cells-wall-art", "solarpunk-city-wall-art"]
+    },
+    {
+      "slug": "dining-sideboard",
+      "title": "Art Above a Sideboard or Buffet: Sizing and Height",
+      "meta_description": "Sizing art above a dining sideboard: two-thirds of the sideboard width, 6 to 10 inches of clearance, and layouts that leave room for lamps and serving pieces.",
+      "intro_paragraph": "A sideboard is usually dressed with lamps, a bowl and whatever the season brought in, so the art above it has to work around what is already there. Measure the sideboard, not the wall.",
+      "sections": [
+        {
+          "h2": "Two-thirds of the sideboard, centred",
+          "paragraphs": [
+            "A 72-inch sideboard wants about 48 inches of art. Three 16x20 frames with 2-inch gaps land at 54 inches, slightly wide but fine; two 18x24 frames reach about 40 inches and leave breathing room for a lamp at each end.",
+            "Centre on the sideboard, not on the wall, unless the two are the same. A group centred on the wall while the sideboard sits off-centre reads as a mistake from the doorway."
+          ]
+        },
+        {
+          "h2": "Clear the lamp and the serving line",
+          "paragraphs": [
+            "Leave 6 to 10 inches between the sideboard top and the frame bottoms. If there are lamps, keep the art width clear of the lamp shades so the arrangement is not visually squeezed between two bright objects.",
+            "In a dining room the art is viewed seated, so the centre can drop to 54 to 58 inches. Lower is better here than in a hallway, where you are standing."
+          ]
+        }
+      ],
+      "products": ["moody-dining-room-wall-art", "art-deco-cocktail-bar-wall-art", "heirloom-tomato-kitchen-wall-art", "cozy-bakery-kitchen-wall-art"]
+    },
+    {
+      "slug": "entryway-column",
+      "title": "A Vertical Column of Prints for a Narrow Entry",
+      "meta_description": "A single vertical column of prints suits narrow entryways: how wide the column should be, how many frames fit above a console, and how to keep the stack level.",
+      "intro_paragraph": "In a narrow hallway a horizontal gallery cannot fit without crowding the walkway, so the arrangement stacks instead. One column, one centre line, and the whole wall stops feeling tight.",
+      "sections": [
+        {
+          "h2": "One column, centred on the console",
+          "paragraphs": [
+            "A column of three to five 16x20 frames, hung with 2-inch gaps, occupies about 20 inches of width and 5 to 7 feet of height. Centre it on the console or on the door's sightline, whichever is more visible from the entrance.",
+            "Keep the column's centre line vertical to within a quarter inch over its full height. Small errors compound: a column that drifts half an inch looks like it is leaning."
+          ]
+        },
+        {
+          "h2": "Stop before the ceiling",
+          "paragraphs": [
+            "End the column 12 to 18 inches below the ceiling so it has a visible top. In a low hallway, use four frames rather than five: a column that touches the coving reads as a strip of decoration instead of a picture.",
+            "If the console has a lamp, start the column 6 inches above the shade so the first frame is not hidden by light."
+          ]
+        }
+      ],
+      "products": ["blue-hydrangea-sailboat-wall-art", "rowing-lake-house-wall-art", "english-country-manor-gallery-wall", "neutral-mediterranean-wall-art"]
+    },
+    {
+      "slug": "oversized-statement",
+      "title": "One Large Print vs a Gallery Wall: Choosing by Wall",
+      "meta_description": "When a single large print beats a gallery group: wall width thresholds, the sizes that hold a room, and how to keep one piece from looking undersized above furniture.",
+      "intro_paragraph": "A gallery wall is a way of filling space with many small objects. When the wall is wide, the room is quiet, or the budget should go into one good frame, a single large print does the job with less visual noise.",
+      "sections": [
+        {
+          "h2": "The size a single piece needs to be",
+          "paragraphs": [
+            "A lone print should span at least half the furniture beneath it and never less than 30 inches wide. Above a 72-inch sideboard that means 36 inches or more, which is a 24x36 or a 30x40 in a mount.",
+            "Under 24 inches wide on a large wall, a single print reads as a postcard. That is the failure mode people mean when they say a room looks unfinished."
+          ]
+        },
+        {
+          "h2": "Where one piece wins",
+          "paragraphs": [
+            "Choose one piece in small rooms, on dark or strongly patterned walls, and where the artwork is graphic enough to carry the space alone. Choose a group where the wall is wide, the ceiling is high, or the room is otherwise bare.",
+            "Either way, hang to the same 57 to 60 inch centre line. Scale changes the frame, not the height."
+          ]
+        }
+      ],
+      "products": ["maximalist-gallery-wall-art", "storm-chaser-office-decor", "redwood-forest-fog-canopy-wall-art", "volcano-glass-workshop-wall-art"]
+    },
+    {
+      "slug": "pairs-and-diptychs",
+      "title": "Hanging Prints in Pairs and Diptychs",
+      "meta_description": "How to hang two prints as a pair: gap size, whether to align tops or centres, matching frames, and why a pair over furniture wants to sit lower than a single print.",
+      "intro_paragraph": "Two prints hung together are read as one object, which makes the gap and the alignment more important than either frame. Treated as a pair, they hold a wall that a single print leaves empty.",
+      "sections": [
+        {
+          "h2": "Treat the pair as one frame",
+          "paragraphs": [
+            "Measure the combined width including the gap, then centre that combined width on the wall or furniture. A 2-inch gap is standard for side-by-side pairs; 3 inches if the frames are large.",
+            "Align the tops if the frames are the same height, and align the centres if they are not. Mixing the two rules is what makes a pair look out of step."
+          ]
+        },
+        {
+          "h2": "Side-by-side or stacked",
+          "paragraphs": [
+            "Side by side suits a wide wall above a sofa or sideboard. Stacked suits a narrow wall, a door frame or the space beside a window, and wants the same 2-inch gap vertically.",
+            "A diptych that continues across two frames should have the gap narrow enough to read the join: 1 to 1.5 inches, with the artwork's own line continuing across it."
+          ]
+        }
+      ],
+      "products": ["abstract-ocean-coastal-wall-art", "tinned-sardine-kitchen-wall-art", "mineral-crystal-geology-wall-art", "celestial-moon-phase-bedroom-wall-art"]
+    },
+    {
+      "slug": "print-ratios",
+      "title": "2:3, 3:4, 4:5 and 5:7: Printable Ratios Explained",
+      "meta_description": "The printable ratio behind each common frame size: 2:3 for 24x36, 3:4 for 18x24, 4:5 for 16x20 and 5:7 for 5x7, and how to pick one ratio for a whole gallery wall.",
+      "intro_paragraph": "A printable file only fits a frame whose ratio it matches. Most printable sets are cut at one or two ratios, so choosing the ratio first is what stops a reprint when the frame arrives.",
+      "sections": [
+        {
+          "h2": "The four ratios and the sizes they fill",
+          "paragraphs": [
+            "2:3 covers 4x6, 8x12, 12x18, 16x24, 20x30 and 24x36 inches and the matching ISO-ish metric pair 50x70 cm. 3:4 covers 6x8, 9x12, 12x16, 15x20 and 18x24. 4:5 covers 4x5, 8x10, 16x20 and 20x25. 5:7 covers 5x7 and 10x14.",
+            "A 2:3 file printed into an 18x24 frame will either crop the artwork or leave white bands. That is a ratio mismatch, not a printing fault."
+          ]
+        },
+        {
+          "h2": "One ratio per wall",
+          "paragraphs": [
+            "Keep a gallery wall to a single ratio, or to two at most with the smaller size nested inside the larger. Mixed ratios in one group are what make a set look like leftovers from different orders.",
+            "If you are buying frames first, buy for the ratio the file is cut at and check the listing's size list before checkout."
+          ]
+        }
+      ],
+      "products": ["abstract-ocean-coastal-wall-art", "boho-desert-bedroom-wall-art", "heirloom-tomato-kitchen-wall-art", "equestrian-tack-room-wall-art"]
+    },
+    {
+      "slug": "iso-a-sizes",
+      "title": "A4, A3 and A2 vs US Frame Sizes",
+      "meta_description": "ISO A-series paper does not match US frame sizes: A4 is close to 8x12 but not equal, A3 sits between 12x16 and 12x18, and A2 is nearest 16x24. Print to the frame, not the paper.",
+      "intro_paragraph": "A-series paper is set by area, not by inches, so it never lines up exactly with a US frame. The mismatch is small enough to look like a printing error and large enough to leave a white sliver.",
+      "sections": [
+        {
+          "h2": "The near-misses",
+          "paragraphs": [
+            "A4 is 210x297 mm, about 8.3x11.7 inches, against a nominal 8x12 frame. A3 is 297x420 mm, about 11.7x16.5 inches, which falls between 12x16 and 12x18. A2 is 420x594 mm, about 16.5x23.4 inches, nearest 16x24.",
+            "Printing an A4 file for an 8x10 frame crops it; printing it for an 8x12 frame leaves a white band along one edge. Neither is a defect in the file."
+          ]
+        },
+        {
+          "h2": "Pick one system per room",
+          "paragraphs": [
+            "If your frames are US sizes, print to the inch size and let the file's ratio decide the crop. If your frames are A-series, print at A-series and expect a metric frame to be slightly different from its US neighbour.",
+            "For a mixed wall, size everything from the frame list rather than from the paper you happen to have: the frame is the fixed object."
+          ]
+        }
+      ],
+      "products": ["nordic-sauna-wall-art", "sewing-room-wall-art-guide", "microscopic-botanical-cells-wall-art", "minimalist-chess-game-room-wall-art"]
+    },
+    {
+      "slug": "resolution-at-size",
+      "title": "What 300 DPI Actually Means at Each Print Size",
+      "meta_description": "300 DPI at 24x36 needs 7200 by 10800 pixels. Here is the pixel count each common print size demands, what 150 DPI looks like at arm's length, and why viewing distance changes the rule.",
+      "intro_paragraph": "DPI is a ratio between pixels and inches, so the same file is sharp at one size and soft at another. Know the pixel count your frame needs before you send anything to a printer.",
+      "sections": [
+        {
+          "h2": "The pixel counts that matter",
+          "paragraphs": [
+            "300 DPI means 300 pixels per printed inch. An 8x10 wants 2400x3000, a 16x20 wants 4800x6000, and a 24x36 wants 7200x10800. At 150 DPI those halve.",
+            "A large print is normally viewed from further away, so 150 to 200 DPI at 24x36 is often indistinguishable on a wall. A small print held in the hand at 150 DPI usually is not."
+          ]
+        },
+        {
+          "h2": "Check the file, not the listing",
+          "paragraphs": [
+            "Open the file's properties and compare its pixel dimensions to the frame you intend to fill. Upscaling software can push a file past its native size, but it invents detail rather than recovering it.",
+            "If a print is going behind glass at 24x36 and the file falls short, print smaller and add a mount rather than stretching the artwork."
+          ]
+        }
+      ],
+      "products": ["deep-space-nebula-wall-art", "fossil-paleontology-wall-art", "storm-chaser-office-decor", "celestial-moon-phase-bedroom-wall-art"]
+    },
+    {
+      "slug": "frame-finishes",
+      "title": "Black, Oak, Brass or White: Choosing Frame Finishes",
+      "meta_description": "How frame finish changes a print: thin black frames recede, oak warms, brass suits dark walls and white disappears. Plus how many finishes to mix in one gallery wall.",
+      "intro_paragraph": "The frame is the loudest decision after the artwork, and the wrong finish can flatten a print that looked strong on screen. Finish should follow the room's metals and wood, not the print's colours.",
+      "sections": [
+        {
+          "h2": "What each finish does",
+          "paragraphs": [
+            "A thin black frame disappears against dark art and contains bright art. Oak and walnut warm a cool print and tie to flooring. Brass and gold suit deep walls and traditional rooms but can look busy beside chrome. White frames vanish on pale walls and make the print itself the object.",
+            "Frame width matters as much as colour: 0.75 inch on a 16x20 reads minimal, 1.5 inch reads traditional, and a wide mount plus a thin frame is the most forgiving combination."
+          ]
+        },
+        {
+          "h2": "How many finishes on one wall",
+          "paragraphs": [
+            "One finish for a matched set; two at most for a collected salon wall, and then keep one of them dominant. Every frame a different finish reads as an accident.",
+            "Match the frame metal to the room's hardware: brass handles want brass frames, black fixtures want black, and a room with both wants whichever appears more often."
+          ]
+        }
+      ],
+      "products": ["english-country-manor-gallery-wall", "dark-academia-library-wall-art", "maximalist-gallery-wall-art", "brutalist-home-office-wall-art"]
+    },
+    {
+      "slug": "matting-and-mounts",
+      "title": "Mat Borders and Mount Board: How Much White Space",
+      "meta_description": "A mat adds white space and lifts a print off the glass: 2 to 4 inches is the working range, bottom-weighted mats read traditional, and a mount lets a small print fill a large frame.",
+      "intro_paragraph": "A mat does two jobs: it keeps the print off the glass and it lets a smaller print sit in a larger frame without looking lost. It is the cheapest way to make a set look considered.",
+      "sections": [
+        {
+          "h2": "How wide the border should be",
+          "paragraphs": [
+            "Two inches of mat around a 16x20 print is the common gallery look; three to four inches reads more formal. Below 1.5 inches the mat looks like a printing margin rather than a choice.",
+            "A bottom-weighted mat, where the lower border is slightly deeper than the top and sides, is the traditional framing proportion and helps a landscape print sit properly in a portrait frame."
+          ]
+        },
+        {
+          "h2": "The frame-size trick",
+          "paragraphs": [
+            "An 11x14 print in a 16x20 frame with a 3-inch mat fills the same wall space as a 16x20 print, at a lower print cost. For a gallery wall that is how you keep six frames affordable without shrinking the arrangement.",
+            "Keep the mat off the artwork: the print sits behind the mat's bevelled opening, not glued to it, so it can be swapped later."
+          ]
+        }
+      ],
+      "products": ["folk-art-bird-prints-gallery-wall", "french-countryside-gallery-wall", "english-country-manor-gallery-wall", "nautical-studio-wall-art"]
+    },
+    {
+      "slug": "no-frame-options",
+      "title": "Frameless Hanging: Poster Hangers, Clips and Tape",
+      "meta_description": "Frameless ways to hang a print: magnetic poster hangers for lightweight paper, clips for a casual look, and why tape and putty mark printable paper. What each option costs in flatness.",
+      "intro_paragraph": "Not every print needs a frame, and in a rental, a dorm or a room that changes often, frameless hanging is the better answer. Each method has a paper weight it works with and a way it fails.",
+      "sections": [
+        {
+          "h2": "Poster hangers and clips",
+          "paragraphs": [
+            "A magnetic poster hanger grips the top and bottom edge and pulls the sheet flat under its own weight, which suits lightweight matte paper up to about 24 inches wide. Wider than that, the middle sags.",
+            "Bulldog or binder clips along the top edge are the cheapest option and read deliberately casual. They leave small dents in the paper, so they are a poor choice for a print you may frame later."
+          ]
+        },
+        {
+          "h2": "What not to use on printable paper",
+          "paragraphs": [
+            "Adhesive putty and tape leave an oil mark that shows through matte paper and cannot be removed. Blue tape pulls the coating off. If the wall cannot take a nail, hang a slim rail or a hook-and-loop strip instead and clip the print to it.",
+            "Frameless prints also curl at the edges in humid rooms, so keep them out of bathrooms unless the paper is heavier than 200 gsm."
+          ]
+        }
+      ],
+      "products": ["beach-house-bathroom-wall-art", "redwood-forest-fog-canopy-wall-art", "cozy-bakery-kitchen-wall-art", "tundra-reindeer-wall-art"]
+    },
+    {
+      "slug": "rental-hanging",
+      "title": "Damage-Free Hanging in a Rental",
+      "meta_description": "Hang a gallery wall in a rental without losing the deposit: rated adhesive strips per frame weight, hook-and-loop rails for tiles, and how to patch a nail hole properly.",
+      "intro_paragraph": "Rental walls are usually the thinnest in the building and the least forgiving of mistakes. The choice is not nail versus no nail, it is what weight each method actually holds.",
+      "sections": [
+        {
+          "h2": "Match the hardware to the weight",
+          "paragraphs": [
+            "Adhesive strips are rated per pair, and a glass-and-frame 16x20 can weigh 4 to 6 pounds. Use two pairs rated above the frame weight, on a clean dry wall, and let them cure for an hour before loading.",
+            "On plaster, tile or painted brick, adhesive strips fail. Use a hook-and-loop rail fixed to the grout line or a slim picture ledge that rests on the floor of a shelf, neither of which penetrates the surface."
+          ]
+        },
+        {
+          "h2": "If you do use a nail",
+          "paragraphs": [
+            "A single 1-inch brad hole in painted plasterboard patches invisibly with filler and a dab of the same paint. Ten holes in a gallery wall take an afternoon to patch and are a genuine deposit risk.",
+            "Photograph the wall before and after you hang, so the condition at move-out is not a matter of memory."
+          ]
+        }
+      ],
+      "products": ["boho-desert-bedroom-wall-art", "solarpunk-city-wall-art", "moody-city-bedroom-wall-art", "microscopic-botanical-cells-wall-art"]
+    },
+    {
+      "slug": "level-and-measure",
+      "title": "Measuring, Marking and Levelling a Gallery Wall",
+      "meta_description": "The measuring routine for a gallery wall: mark the centre line, use paper templates, drill once per frame, and check level across the top row rather than per frame.",
+      "intro_paragraph": "Most wall-hanging tools are optional; a tape measure, a pencil and a spirit level are not. The routine below is the one that avoids filling and repainting a wall of holes.",
+      "sections": [
+        {
+          "h2": "Mark once, drill once",
+          "paragraphs": [
+            "Find the wall's centre and mark a vertical line in pencil. Cut paper templates to each frame's outside size, tape them up, and adjust until the gaps are even. Measure the drop from the frame's top edge to its hanging point and write it on the template.",
+            "Transfer that number to the wall from the template's top edge, then drill. Doing this frame by frame, rather than by eye, keeps every hook at the right height."
+          ]
+        },
+        {
+          "h2": "Level across, not per frame",
+          "paragraphs": [
+            "A spirit level on each frame will still leave a row that drifts, because frames and hooks have tolerances. Set the level across the tops of the first row and treat that line as the datum for the rest.",
+            "Check the finished wall from the doorway and again from three feet away: the second view finds gaps that look even only from directly in front."
+          ]
+        }
+      ],
+      "products": ["maximalist-gallery-wall-art", "english-country-manor-gallery-wall", "deep-sea-creatures-gallery-wall", "abstract-ocean-coastal-wall-art"]
+    },
+    {
+      "slug": "lighting-and-glare",
+      "title": "Hanging Art Away From Glare and Direct Light",
+      "meta_description": "Glare and daylight fade prints. Here is how to place art away from window reflections, which wall in a room gets even light, and why matte paper beats gloss under a window.",
+      "intro_paragraph": "Light decides whether a print is readable. The same artwork looks flat on a wall facing a bright window and rich on the wall beside it, and the difference is placement rather than print quality.",
+      "sections": [
+        {
+          "h2": "Read the reflections before you hang",
+          "paragraphs": [
+            "Stand where you will normally view the wall and look for a reflection of the window on the glass. If the reflection lands in the middle of the print, move the art to the adjacent wall, which usually gets even side light.",
+            "Rooms with a single window give the wall opposite the window the most direct light and the wall beside it the softest. The soft wall is the better home for a full gallery."
+          ]
+        },
+        {
+          "h2": "Fading and finish",
+          "paragraphs": [
+            "Direct sun fades pigment over months. Matte papers diffuse light and hide glare but give up some depth; gloss and metallic papers are sharper but act like a mirror under a window.",
+            "If a print must hang in strong light, add a UV-filtering glazing or move it a few feet along the wall rather than accepting the fade."
+          ]
+        }
+      ],
+      "products": ["moody-weather-room-wall-art", "deep-space-nebula-wall-art", "greenhouse-botanical-printable-wall-art", "redwood-forest-fog-canopy-wall-art"]
+    },
+    {
+      "slug": "colour-match",
+      "title": "Matching Wall Art to a Room's Colour Palette",
+      "meta_description": "Choosing art by palette: pull the room's dominant colour into the artwork rather than matching it exactly, use one accent for a focal print, and keep neutrals for large walls.",
+      "intro_paragraph": "Art that repeats a room's paint colour exactly tends to disappear into it. The reliable approach is to pull one colour from the room into the artwork and let the rest of the print introduce something new.",
+      "sections": [
+        {
+          "h2": "Pick the pull, not the match",
+          "paragraphs": [
+            "Name the room's three dominant colours: wall, largest furniture, strongest accent. Choose artwork that shares the accent at about 20 per cent of its area, and let the remaining 80 per cent sit near the wall's own value.",
+            "Prints with a large light field read calm and enlarge a small room. Prints with a large dark field absorb light and make a room feel enclosed, which is useful in a bedroom and wrong in a narrow hallway."
+          ]
+        },
+        {
+          "h2": "One accent piece per wall",
+          "paragraphs": [
+            "In a set of six, let one print carry the strongest colour and keep the other five tonally close. A group where every print is equally saturated competes with the furniture instead of settling it.",
+            "If the room already has a busy rug or wallpaper, pull the artwork toward neutrals and let the frame colour do the work."
+          ]
+        }
+      ],
+      "products": ["neutral-mediterranean-wall-art", "boho-desert-bedroom-wall-art", "cottagecore-botanical-wall-art", "art-deco-cocktail-bar-wall-art"]
+    },
+    {
+      "slug": "dark-walls",
+      "title": "Hanging Prints on Dark or Painted Walls",
+      "meta_description": "Art on dark walls needs a lighter border: how a mount, a pale frame or a bright print stops a picture vanishing into navy, green or charcoal paint, and how hanging changes.",
+      "intro_paragraph": "On a dark wall the artwork's edges disappear first. What makes a print visible there is contrast at the boundary, which can come from the frame, a mount, or the print's own light edge.",
+      "sections": [
+        {
+          "h2": "Create an edge",
+          "paragraphs": [
+            "A thin pale frame or a 2-inch white mat gives a dark print a visible boundary against navy or charcoal paint. A black frame on a black wall only works when the print itself is bright to the very edge.",
+            "Prints with a white or cream margin built into the artwork do the same job for free, which is why botanical and etched sets survive dark walls better than full-bleed photographic prints."
+          ]
+        },
+        {
+          "h2": "Hang lower and use fewer pieces",
+          "paragraphs": [
+            "Dark walls compress the space visually, so the same 57-inch centre line can look high. Drop the group's centre by 2 inches and reduce the count: four frames on a dark wall read as a composition where six read as clutter.",
+            "Check the wall at night under its actual lighting as well as by day; a dark wall with one warm lamp can swallow artwork that looked fine in daylight."
+          ]
+        }
+      ],
+      "products": ["moody-dining-room-wall-art", "dark-academia-library-wall-art", "art-deco-cocktail-bar-wall-art", "cyberpunk-japan-gaming-room-wall-art"]
+    },
+    {
+      "slug": "small-room-walls",
+      "title": "Wall Art in Small Rooms and Short Walls",
+      "meta_description": "Small rooms want fewer, larger prints and a lower centre line: how to size art for a bathroom or box room, why one piece beats six, and where a vertical stack fits.",
+      "intro_paragraph": "A small room punishes small art. Six little frames on a 6-foot wall read as clutter, while one or two larger prints make the wall look bigger than it is.",
+      "sections": [
+        {
+          "h2": "Fewer, larger, lower",
+          "paragraphs": [
+            "Use one or two prints at half the furniture width, hung with the centre at 54 to 58 inches. In a bathroom or a box room you are often seated or close to the wall, so the viewing height drops.",
+            "A single 16x20 or 18x24 is enough for a wall under 5 feet wide. Below that, a 12x16 with a mount fills the space without crowding it."
+          ]
+        },
+        {
+          "h2": "Use the vertical",
+          "paragraphs": [
+            "Where wall width is the constraint, stack two or three prints in one column and keep the gaps at 2 inches. A column adds height without eating the room's usable width.",
+            "Avoid art directly beside a mirror in a small room: two framed edges compete and both look smaller. Put the art on the opposite wall instead."
+          ]
+        }
+      ],
+      "products": ["beach-house-bathroom-wall-art", "nordic-sauna-wall-art", "microscopic-botanical-cells-wall-art", "sewing-room-wall-art-guide"]
+    },
+    {
+      "slug": "kids-room-safety",
+      "title": "Framing and Hanging Art in a Kids' Room",
+      "meta_description": "Safe art in a kids' room: no glass over a cot or bed, lightweight frames or poster hangers, two hooks per frame, and why nursery prints belong above the reach line.",
+      "intro_paragraph": "In a nursery or a child's room the art is above a bed, a cot or a changing table, which makes the hanging method a safety decision rather than a decorating one.",
+      "sections": [
+        {
+          "h2": "Skip the glass",
+          "paragraphs": [
+            "Framed prints with glass are the part that breaks. Use a lightweight frame with acrylic or no glazing at all, a poster hanger, or a canvas-style print, and keep anything heavy off the wall directly above a cot.",
+            "If a frame does hang over a bed, use two hooks per frame and rated fixings, and keep the bottom edge at least 12 inches above the tallest point a child can reach while standing on the bed."
+          ]
+        },
+        {
+          "h2": "Height that grows with the room",
+          "paragraphs": [
+            "Nursery art is normally hung lower than adult eye level, around 48 to 54 inches to centre, because it is viewed from a cot or by a seated adult. That height stays right until the child is standing.",
+            "Choose a group you can add to: three frames now, a fourth and fifth at the sides later, with the same 2-inch gap and the same centre line."
+          ]
+        }
+      ],
+      "products": ["nursery-and-personalized-printable-art", "folk-art-bird-prints-gallery-wall", "tundra-reindeer-wall-art", "celestial-moon-phase-bedroom-wall-art"]
+    },
+    {
+      "slug": "seasonal-rotation",
+      "title": "Rotating Prints Seasonally Without Redrilling",
+      "meta_description": "Swap prints with the seasons using one fixed hook line: keep the same frame sizes, store flat with interleaving, and rotate the artwork rather than the layout.",
+      "intro_paragraph": "Rotating art is the cheapest way to make a room feel new, and the trick is to rotate the prints inside a layout that never moves. Fixed hooks, fixed frames, new artwork.",
+      "sections": [
+        {
+          "h2": "Fix the grid, swap the paper",
+          "paragraphs": [
+            "Choose one frame size for the whole group, hang it once, and change only the print inside. A six-frame 16x20 grid takes about ten minutes to re-paper and needs no new holes.",
+            "Keep the seasons tonally distinct: warm terracotta and amber for autumn, cool blue and white for winter, green and blossom for spring. The layout stays identical, so the room reads as curated rather than as a change of mind."
+          ]
+        },
+        {
+          "h2": "Store the rest flat",
+          "paragraphs": [
+            "Prints stored rolled take weeks to flatten and often never do. Store them flat between sheets of acid-free tissue or in a shallow portfolio box, away from damp, and never stacked face to face without interleaving.",
+            "Label the back of each print with its collection and size in pencil so next season's swap does not become a sorting job."
+          ]
+        }
+      ],
+      "products": ["vintage-mushroom-botanical-wall-art", "heirloom-tomato-kitchen-wall-art", "storm-chaser-office-decor", "celestial-moon-phase-bedroom-wall-art"]
+    },
+    {
+      "slug": "mixing-art-and-type",
+      "title": "Mixing Artwork With Typography on One Wall",
+      "meta_description": "Mixing quote prints with artwork: give type its own column, keep one typeface and one colour, and match type weight to the artwork's density rather than to the room.",
+      "intro_paragraph": "Type and artwork hang together badly when they are alternated. Give the text its own zone in the arrangement and the wall reads as a designed composition rather than a mixture.",
+      "sections": [
+        {
+          "h2": "Separate the voices",
+          "paragraphs": [
+            "Put the type prints in one column or one row at the edge of the group and keep the artwork together in the middle. Alternating text and image frame by frame is what makes a wall look like a mood board.",
+            "One typeface and one colour for all the text pieces. Two typefaces in a gallery wall is almost always one too many."
+          ]
+        },
+        {
+          "h2": "Match the weight",
+          "paragraphs": [
+            "Bold condensed type carries a heavy, graphic print; light serif type disappears next to it. If the artwork is dense, choose a heavier type weight so the text holds its edge at a distance.",
+            "Keep the same frame and gap as the artwork so the type reads as part of the group, not as a label attached to it."
+          ]
+        }
+      ],
+      "products": ["maximalist-gallery-wall-art", "heirloom-tomato-kitchen-wall-art", "mahjong-game-room-wall-art", "cozy-bakery-kitchen-wall-art"]
+    },
+    {
+      "slug": "paper-and-ink",
+      "title": "Choosing Paper and Ink for Printable Wall Art",
+      "meta_description": "Matte photo paper, fine-art cotton rag and everyday copy paper compared for printables: weight in gsm, why dye ink fades and pigment ink lasts, and what suits a framed print.",
+      "intro_paragraph": "The file is only half the print. Paper weight, finish and the ink type in your printer decide whether a printable looks like artwork or like a document.",
+      "sections": [
+        {
+          "h2": "Paper weight and finish",
+          "paragraphs": [
+            "Everyday copy paper is 80 to 90 gsm and shows through under dark ink. Matte photo paper at 170 to 200 gsm is the practical minimum for a framed print, and fine-art cotton rag at 300 gsm or more is what gives a print its texture and weight in the hand.",
+            "Matte and textured finishes suit illustrated and botanical work; satin or lustre keeps more depth in photographs but reflects more under glass."
+          ]
+        },
+        {
+          "h2": "Dye versus pigment ink",
+          "paragraphs": [
+            "Dye inks are vivid and cheap but fade within a year or two in daylight. Pigment inks cost more per page and last decades, which matters for anything hung near a window.",
+            "Whichever you use, let the print dry for a few minutes before framing and handle it by the edges: wet ink transfers to mat board and cannot be cleaned off."
+          ]
+        }
+      ],
+      "products": ["fossil-paleontology-wall-art", "deep-space-nebula-wall-art", "mineral-crystal-geology-wall-art", "redwood-forest-fog-canopy-wall-art"]
+    },
+    {
+      "slug": "trimming-and-bleed",
+      "title": "Trimming Prints: Bleed, Margins and Clean Edges",
+      "meta_description": "How to trim a printable to fit a frame: leave the file's bleed intact, cut to the frame's exact opening with a guillotine, and why a 1 mm oversize beats an exact cut.",
+      "intro_paragraph": "A print cut a millimetre short leaves a white sliver at the frame edge that no mat can hide. Cutting slightly oversize and letting the frame's rebate take the difference is the forgiving approach.",
+      "sections": [
+        {
+          "h2": "Cut to the frame's opening, not the paper size",
+          "paragraphs": [
+            "Measure the frame's rebate opening, not the outside dimensions. Cut 1 mm larger than the opening on each side and the frame's lip will hold it flat with no visible gap.",
+            "Use a guillotine or a steel rule and a fresh blade. Scissors curve the edge over a 24-inch cut, and a dull blade tears the coating and leaves a white line along the cut."
+          ]
+        },
+        {
+          "h2": "Mind the artwork's own margin",
+          "paragraphs": [
+            "Prints often carry a deliberate white border as part of the design. Trimming it off to fit a frame changes the composition, so check the file's margin before the blade goes down.",
+            "If the artwork runs to the edge, trim only from one pair of opposite sides so the image stays centred, then rotate the offcut to the back."
+          ]
+        }
+      ],
+      "products": ["abstract-ocean-coastal-wall-art", "english-country-manor-gallery-wall", "heirloom-tomato-kitchen-wall-art", "blue-hydrangea-sailboat-wall-art"]
+    },
+    {
+      "slug": "storage-and-care",
+      "title": "Storing and Caring for Unframed Prints",
+      "meta_description": "Keep unframed prints flat, dry and out of sunlight: acid-free interleaving, portfolio boxes over tubes, and how to clean a framed print without touching the artwork.",
+      "intro_paragraph": "Prints spend most of their life waiting to be framed, and that is where they pick up the dents, curls and yellowing that show later. Storage is a few simple rules.",
+      "sections": [
+        {
+          "h2": "Flat, dry and interleaved",
+          "paragraphs": [
+            "Store prints flat in a shallow box or portfolio, with acid-free tissue between sheets. Rolled prints take on a memory curl that can persist for weeks and never fully flattens under glass.",
+            "Keep the box off concrete floors and away from external walls, which are the dampest places in a house. Above 60 per cent relative humidity, paper cockles and mould starts in the coating."
+          ]
+        },
+        {
+          "h2": "Cleaning without damage",
+          "paragraphs": [
+            "Dust a framed print with a dry microfibre cloth on the glass only. Never spray cleaner onto glass over an artwork: liquid migrates under the rebate and stains the paper.",
+            "If a print must be moved, hold it by opposite corners with clean hands or cotton gloves; skin oils show through matte coatings as permanent darker fingerprints."
+          ]
+        }
+      ],
+      "products": ["maximalist-gallery-wall-art", "dark-academia-library-wall-art", "vintage-mushroom-botanical-wall-art", "nautical-studio-wall-art"]
+    },
+    {
+      "slug": "print-shop-files",
+      "title": "Sending Printable Files to a Local Print Shop",
+      "meta_description": "What to send a print shop: the right size file for the frame, PDF or high-resolution JPEG, matte paper stock, and the questions to ask before they run the job.",
+      "intro_paragraph": "A local print shop will produce a better print than a home printer for anything larger than 16x20, provided the file arrives in the right shape. Most reprints come from a size or colour-space mismatch, not a bad press.",
+      "sections": [
+        {
+          "h2": "Send the size you want to hang",
+          "paragraphs": [
+            "Send the file at the exact print size, not the largest size with instructions to scale. Scaling at the shop is where ratio drift and unwanted crops creep in.",
+            "A high-resolution JPEG at 300 DPI is enough for most shops; PDF is safer if the file has fine text. Ask for sRGB unless they request CMYK, because a converted file can shift the blues and greens in artwork."
+          ]
+        },
+        {
+          "h2": "Ask three questions",
+          "paragraphs": [
+            "Ask what paper stock is in the machine, what the finished size tolerance is, and whether they print borderless. A 24x36 that comes back 1 mm narrow will not sit flat in a frame bought for the nominal size.",
+            "Ask for matte stock for artwork. Gloss under a bright shop light is where buyers first notice a print looks like a poster rather than a piece."
+          ]
+        }
+      ],
+      "products": ["deep-space-nebula-wall-art", "storm-chaser-office-decor", "brutalist-home-office-wall-art", "solarpunk-city-wall-art"]
+    },
+    {
+      "slug": "gallery-wall-mistakes",
+      "title": "Seven Gallery Wall Mistakes and How to Avoid Them",
+      "meta_description": "The gallery-wall mistakes that show up most: hanging too high, too small, uneven gaps, mixed ratios, too many finishes, no anchor piece, and drilling before templating.",
+      "intro_paragraph": "Gallery walls fail in predictable ways. Every one of the seven below is cheaper to fix on paper than on the wall, and most are a measurement rather than a taste problem.",
+      "sections": [
+        {
+          "h2": "The first four",
+          "paragraphs": [
+            "Hanging too high: the group's centre belongs at 57 to 60 inches, which is lower than most people hang by eye. Hanging too small: the group should span about two-thirds of the furniture below it. Uneven gaps: pick 2 or 3 inches and hold it everywhere. Mixed ratios: keep to one ratio, or nest a smaller size inside a larger one."
+          ]
+        },
+        {
+          "h2": "The next three",
+          "paragraphs": [
+            "Too many finishes: one frame finish for a matched set, two at most with one dominant. No anchor piece: give the arrangement one larger or louder frame for the eye to land on. Drilling before templating: paper templates and a single marked top line prevent a wall of redundant holes.",
+            "Fix these and the remaining decisions, artwork and frames, are the easy part."
+          ]
+        }
+      ],
+      "products": ["maximalist-gallery-wall-art", "english-country-manor-gallery-wall", "boho-desert-bedroom-wall-art", "moody-city-bedroom-wall-art"]
+    }
+  ]
+}

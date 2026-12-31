@@ -24,6 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://jtnprintable.com"
 DATA = os.path.join(ROOT, "data", "guides", "room-collection-guides.json")
 PRODUCT_MAP = os.path.join(ROOT, "data", "guides", "room-collection-product-map.json")
+ARTICLES = os.path.join(ROOT, "data", "guides", "print-and-hang-guides.json")
 CATALOGUE = os.path.join(ROOT, "llms.txt")
 UTM = {"utm_source": "jtnprintable_site", "utm_medium": "organic",
        "utm_campaign": "100k_etsy_visitors"}
@@ -75,7 +76,7 @@ def load_catalogue():
 
 
 def load_product_pages(data):
-    """page slug -> facts read off that product page's own HTML (listing id, og:image)."""
+    """page slug -> facts read off that product page's own HTML (listing id, og:image, H1)."""
     out = {}
     for t in data["collection_taxonomy"]:
         p = os.path.join(ROOT, t["slug"], "index.html")
@@ -85,10 +86,32 @@ def load_product_pages(data):
         ids = re.findall(r"etsy\.com/listing/(\d+)", h)
         img = re.search(r'<meta property="og:image" content="([^"]+)"', h)
         alt = re.search(r'<meta property="og:image:alt" content="([^"]+)"', h)
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", h, re.S)
         out[t["slug"]] = {"listing_id": ids[0] if ids else None,
                           "image": img.group(1) if img else None,
-                          "image_alt": alt.group(1) if alt else None}
+                          "image_alt": alt.group(1) if alt else None,
+                          "name": t["name"],
+                          "title": (h1.group(1).strip() if h1 else t["name"])}
     return out
+
+
+def make_products(page_slugs, coll):
+    """Product rows for a derived page: de-duplicated by Etsy listing id, in the given order.
+
+    Two collection pages backed by one listing are the same product, so linking both would
+    be a fake second link (the product map's rule, applied here too).
+    """
+    rows, seen = [], set()
+    for slug in page_slugs:
+        facts = coll.get(slug)
+        if not facts or facts["listing_id"] in seen:
+            continue
+        seen.add(facts["listing_id"])
+        rows.append({"page_slug": slug, "listing_id": facts["listing_id"],
+                     "title": facts["name"],
+                     "caption": "%s printable wall-art set." % facts["name"]})
+    return rows
+
 
 
 def etsy_link(url, content):
@@ -165,12 +188,12 @@ def render_guide(entry, coll, catalogue, room_guides, products):
     body = ("<main><article class=\"prose\">%s<p class=\"eyebrow\">%s &middot; %s</p><h1>%s</h1>"
             "<p class=\"lede\">%s</p><p>%s</p><h2>Style notes</h2>%s"
             "<h2>Pieces from this collection</h2><div class=\"grid\">%s</div>"
-            "<h2>More %s guides</h2><ul class=\"link-list\">%s</ul>%s</article></main>"
+            "<h2><a href=\"../%s/\">More %s guides</a></h2><ul class=\"link-list\">%s</ul>%s</article></main>"
             % (trail(trail_items), esc(entry["room"]), esc(entry["collection"]),
                esc(entry["title"]), esc(entry["meta_description"]),
                esc(entry["intro_paragraph"]),
                "".join("<p>%s</p>" % esc(p) for p in paragraphs(entry["style_notes"])),
-               cards, esc(entry["room"]), siblings, NOTICE))
+               cards, room_slug(entry["room"]), esc(entry["room"]), siblings, NOTICE))
     own = coll[entry["collection_slug"]]
     head = (HEAD + "<title>%s | JTN Printable</title>"
             "<meta name=\"description\" content=\"%s\">"
@@ -191,7 +214,76 @@ def render_guide(entry, coll, catalogue, room_guides, products):
     return head + "<body>" + header(prefix) + body + FOOT
 
 
-def render_hub(room_guides):
+def page_shell(title, meta, page_url, prefix, trail_items, ld_items, body, og_type):
+    head = (HEAD + "<title>%s | JTN Printable</title>"
+            "<meta name=\"description\" content=\"%s\">"
+            "<link rel=\"canonical\" href=\"%s\">"
+            "<meta property=\"og:type\" content=\"%s\">"
+            "<meta property=\"og:title\" content=\"%s\">"
+            "<meta property=\"og:description\" content=\"%s\">"
+            "<meta property=\"og:url\" content=\"%s\">"
+            % (esc(title), esc(meta), page_url, og_type, esc(title), esc(meta), page_url))
+    head += '<link rel="stylesheet" href="%sstyles.css">%s</head>' % (prefix, crumbs_ld(ld_items))
+    return head + "<body>" + header(prefix) + body + FOOT
+
+
+def render_room(room, entries, coll, catalogue, products, all_rooms):
+    """One page per room: its layout guides plus the collections authored for that room."""
+    slug = room_slug(room)
+    prefix = rel_prefix(2)
+    page_url = "%s/guides/%s/" % (SITE, slug)
+    label = room.capitalize()
+    title = "%s wall art: collections and layout guides" % label
+    meta = ("Printable wall art for the %s: %d JTNPrintableCo collections, what suits the room, "
+            "and a layout guide for each." % (room, len(entries)))
+    intro = ("%d collections are authored for the %s. Each one has its own layout brief below: "
+             "where the frames go, which pieces to choose, and how to hang them. Read the guide "
+             "first, then open the set it is about."
+             % (len(entries), room))
+    cards = "".join(product_card(p, coll, catalogue, prefix) for p in products)
+    guides = "".join('<li><a href="../%s/">%s</a></li>' % (g["slug"], esc(g["title"]))
+                     for g in entries)
+    others = "".join('<li><a href="../%s/">%s</a></li>' % (room_slug(r), esc(r.capitalize()))
+                     for r in all_rooms if r != room)
+    body = ("<main><article class=\"prose\">%s<p class=\"eyebrow\">Room guide</p><h1>%s</h1>"
+            "<p class=\"lede\">%s</p><p>%s</p>"
+            "<h2>%s layout guides</h2><ul class=\"link-list\">%s</ul>"
+            "<h2>Pieces for the %s</h2><div class=\"grid\">%s</div>"
+            "<h2>Other rooms</h2><ul class=\"link-list\">%s</ul>%s</article></main>"
+            % (trail([("Home", prefix), ("Guides", prefix + "guides/"), (label, None)]),
+               esc(title), esc(meta), esc(intro), esc(label), guides, esc(room), cards,
+               others, NOTICE))
+    return page_shell(title, meta, page_url, prefix,
+                      [("Home", prefix), ("Guides", prefix + "guides/"), (label, None)],
+                      [("Home", SITE + "/"), ("Guides", SITE + "/guides/"), (label, page_url)],
+                      body, "article")
+
+
+def render_article(entry, coll, catalogue, products, siblings):
+    """One page per print-and-hang guide, rendered from data/guides/print-and-hang-guides.json."""
+    slug, prefix = entry["slug"], rel_prefix(2)
+    page_url = "%s/guides/%s/" % (SITE, slug)
+    cards = "".join(product_card(p, coll, catalogue, prefix) for p in products)
+    sections = "".join("<h2>%s</h2>%s" % (esc(s["h2"]),
+                                         "".join("<p>%s</p>" % esc(p) for p in s["paragraphs"]))
+                       for s in entry["sections"])
+    more = "".join('<li><a href="../%s/">%s</a></li>' % (o["slug"], esc(o["title"]))
+                   for o in siblings if o["slug"] != slug)
+    body = ("<main><article class=\"prose\">%s<p class=\"eyebrow\">Print, hang and frame</p>"
+            "<h1>%s</h1><p class=\"lede\">%s</p><p>%s</p>%s"
+            "<h2>Pieces that suit this wall</h2><div class=\"grid\">%s</div>"
+            "<h2>More print and hang guides</h2><ul class=\"link-list\">%s</ul>%s</article></main>"
+            % (trail([("Home", prefix), ("Guides", prefix + "guides/"), (entry["title"], None)]),
+               esc(entry["title"]), esc(entry["meta_description"]),
+               esc(entry["intro_paragraph"]), sections, cards, more, NOTICE))
+    return page_shell(entry["title"], entry["meta_description"], page_url, prefix,
+                      [("Home", prefix), ("Guides", prefix + "guides/"), (entry["title"], None)],
+                      [("Home", SITE + "/"), ("Guides", SITE + "/guides/"),
+                       (entry["title"], page_url)],
+                      body, "article")
+
+
+def render_hub(room_guides, articles):
     prefix = rel_prefix(1)
     page_url = SITE + "/guides/"
     rooms = list(room_guides)
@@ -203,13 +295,20 @@ def render_hub(room_guides):
            "".join('<li><a href="%s/">%s</a></li>' % (g["slug"], esc(g["title"]))
                    for g in room_guides[r]))
         for r in rooms)
+    room_nav = "".join('<li><a href="%s/">%s wall art</a></li>' % (room_slug(r), esc(r.capitalize()))
+                       for r in rooms)
+    article_nav = "".join('<li><a href="%s/">%s</a></li>' % (a["slug"], esc(a["title"]))
+                          for a in articles)
     body = ("<main><article class=\"prose\">%s<p class=\"eyebrow\">Buyer guides</p>"
             "<h1>Room and collection wall-art guides</h1>"
             "<p>Every room below pairs a layout brief with the JTNPrintableCo collection it "
             "suits: where the frames go, which pieces to choose, how to hang them, and the "
             "listing each guide is about. Pick the room first, then the collection.</p>"
-            "<nav aria-label=\"Rooms\"><ul class=\"term-grid\">%s</ul></nav>%s%s</article></main>"
-            % (trail([("Home", prefix), ("Guides", None)]), index, sections, NOTICE))
+            "<h2>Rooms</h2><nav aria-label=\"Rooms\"><ul class=\"term-grid\">%s</ul></nav>"
+            "<nav aria-label=\"Rooms anchors\"><ul class=\"term-grid\">%s</ul></nav>%s"
+            "<h2>Print, hang and frame</h2><ul class=\"link-list\">%s</ul>%s</article></main>"
+            % (trail([("Home", prefix), ("Guides", None)]), room_nav, index, sections,
+               article_nav, NOTICE))
     head = (HEAD + "<title>Room and collection wall-art guides | JTN Printable</title>"
             "<meta name=\"description\" content=\"Printable wall-art guides by room: layout, "
             "palette and hanging advice for every JTNPrintableCo collection.\">"
@@ -225,6 +324,7 @@ def render_hub(room_guides):
 def render_all():
     data = json.loads(read(DATA))
     pmap = {e["slug"]: e for e in json.loads(read(PRODUCT_MAP))["entries"]}
+    articles = json.loads(read(ARTICLES))["entries"]
     catalogue = load_catalogue()
     coll = load_product_pages(data)
     by_room = {}
@@ -239,7 +339,22 @@ def render_all():
                          % (e["slug"], len(products), MIN_PRODUCTS, MAX_PRODUCTS))
             files[os.path.join("guides", e["slug"], "index.html")] = render_guide(
                 e, coll, catalogue, entries, products)
-    files[os.path.join("guides", "index.html")] = render_hub(by_room)
+        room_products = make_products([e["collection_slug"] for e in entries], coll)
+        if not MIN_PRODUCTS <= len(room_products) <= MAX_PRODUCTS:
+            sys.exit("room %s resolves %d products (need %d-%d)"
+                     % (room, len(room_products), MIN_PRODUCTS, MAX_PRODUCTS))
+        files[os.path.join("guides", room_slug(room), "index.html")] = render_room(
+            room, entries, coll, catalogue, room_products, list(by_room))
+    for a in articles:
+        products = make_products(a["products"], coll)
+        if not MIN_PRODUCTS <= len(products) <= MAX_PRODUCTS:
+            sys.exit("article %s resolves %d products (need %d-%d); fix its products[] in "
+                     "print-and-hang-guides.json" % (a["slug"], len(products),
+                                                     MIN_PRODUCTS, MAX_PRODUCTS))
+        files[os.path.join("guides", a["slug"], "index.html")] = render_article(
+            a, coll, catalogue, products, articles)
+    files[os.path.join("guides", "index.html")] = render_hub(by_room, articles)
+    data["_articles"] = articles
     return data, files
 
 
@@ -259,7 +374,13 @@ def check(data, files):
             if target in rendered or os.path.isfile(os.path.join(ROOT, target)):
                 continue
             bad.append("%s -> %s" % (rel, url))
-    guides = [r for r in files if r.replace(os.sep, "/").count("/") == 2]
+    guide_slugs = {e["slug"] for e in data["entries"]}
+    room_slugs = {room_slug(r) for r in {e["room"] for e in data["entries"]}}
+    article_slugs = {a["slug"] for a in data["_articles"]}
+    if guide_slugs & room_slugs or guide_slugs & article_slugs or room_slugs & article_slugs:
+        bad.append("slug collision between page families")
+    guides = [r for r in files if r.replace(os.sep, "/").count("/") == 2
+              and r.replace(os.sep, "/").split("/")[1] in guide_slugs]
     hub = files[os.path.join("guides", "index.html")]
     anchors = set(re.findall(r'<section id="([^"]+)"', hub))
     for rel, body in files.items():
@@ -268,8 +389,13 @@ def check(data, files):
                 bad.append("%s: anchor #%s not on the hub" % (rel, a))
     if len(guides) != len(data["entries"]):
         bad.append("guide page count %d != %d entries" % (len(guides), len(data["entries"])))
-    if len(re.findall(r'<li><a href="[a-z0-9-]+/">', hub)) != len(data["entries"]):
-        bad.append("hub does not link every entry")
+    hub_hrefs = set(re.findall(r'<li><a href="([a-z0-9-]+)/"', hub))
+    for family, slugs in (("guide", guide_slugs), ("room", room_slugs),
+                          ("article", article_slugs)):
+        missing = sorted(slugs - hub_hrefs)
+        if missing:
+            bad.append("hub does not link %d %s pages: %s"
+                       % (len(missing), family, ", ".join(missing[:5])))
     bodies = [re.search(r"<h2>Style notes</h2>((?:<p>.*?</p>)+)", files[r], re.S) for r in guides]
     texts = [b.group(1) for b in bodies if b]
     if len(texts) != len(bodies):
@@ -281,6 +407,24 @@ def check(data, files):
         for field in ("title", "meta_description", "intro_paragraph"):
             if esc(e[field]) not in page:
                 bad.append("%s: %s not rendered" % (e["slug"], field))
+    # Every page: unique meta description, one H1, 3-6 real product cards.
+    metas = {}
+    for rel, body in files.items():
+        m = re.search(r'<meta name="description" content="([^"]*)"', body)
+        if not m:
+            bad.append("%s: no meta description" % rel)
+            continue
+        metas.setdefault(m.group(1), []).append(rel)
+        if len(re.findall(r"<h1[^>]*>", body)) != 1:
+            bad.append("%s: expected exactly one <h1>" % rel)
+        if rel.replace(os.sep, "/") != "guides/index.html":
+            cards = len(re.findall(r'<div class="card">', body))
+            if not MIN_PRODUCTS <= cards <= MAX_PRODUCTS:
+                bad.append("%s: %d product cards (need %d-%d)"
+                           % (rel, cards, MIN_PRODUCTS, MAX_PRODUCTS))
+    for meta, where in metas.items():
+        if len(where) > 1:
+            bad.append("duplicate meta description on %s" % ", ".join(where[:3]))
     for rel, body in files.items():
         for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', body, re.S):
             for item in re.findall(r'"item":"([^"]+)"', block):
