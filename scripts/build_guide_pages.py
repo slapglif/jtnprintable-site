@@ -281,6 +281,11 @@ def check(data, files):
         for field in ("title", "meta_description", "intro_paragraph"):
             if esc(e[field]) not in page:
                 bad.append("%s: %s not rendered" % (e["slug"], field))
+    for rel, body in files.items():
+        for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', body, re.S):
+            for item in re.findall(r'"item":"([^"]+)"', block):
+                if not item.startswith(SITE + "/"):
+                    bad.append("%s: JSON-LD item is not an absolute site URL: %s" % (rel, item))
     return bad
 
 
