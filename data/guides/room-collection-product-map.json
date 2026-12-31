@@ -1,0 +1,3542 @@
+{
+  "schema": 1,
+  "base_url": "https://jtnprintable.com",
+  "source": "data/guides/room-collection-guides.json",
+  "rules": {
+    "url_type": "own-host product page (one Etsy listing per page), never a hub or category page",
+    "first_product": "the entry's own collection page, relation=collection",
+    "filler": "other collections authored for the same room, relation=same-room",
+    "dedupe": "by Etsy listing id - one listing yields one link",
+    "count": "3-6 per entry"
+  },
+  "entries": [
+    {
+      "slug": "living-room-abstract-ocean-coastal",
+      "room": "living room",
+      "collection_slug": "abstract-ocean-coastal-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/abstract-ocean-coastal-wall-art/",
+          "page_slug": "abstract-ocean-coastal-wall-art",
+          "title": "Abstract Ocean Wall Art for a Modern Coastal Room",
+          "listing_id": "4537321812",
+          "relation": "collection",
+          "caption": "Abstract Ocean Wall Art for a Modern Coastal Room - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/coastal-cottage-wall-art/",
+          "page_slug": "coastal-cottage-wall-art",
+          "title": "Coastal Cottage Wall Art for Beach Homes and Lake Houses",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Coastal Cottage Wall Art for Beach Homes and Lake Houses - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/english-country-manor-gallery-wall/",
+          "page_slug": "english-country-manor-gallery-wall",
+          "title": "English Country Manor Gallery Wall: A Collected Cottage Display",
+          "listing_id": "4537309523",
+          "relation": "same-room",
+          "caption": "English Country Manor Gallery Wall: A Collected Cottage Display - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/french-countryside-gallery-wall/",
+          "page_slug": "french-countryside-gallery-wall",
+          "title": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display",
+          "listing_id": "4537309221",
+          "relation": "same-room",
+          "caption": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/maximalist-gallery-wall-art/",
+          "page_slug": "maximalist-gallery-wall-art",
+          "title": "Maximalist Gallery Wall Art: A Room of Wonders",
+          "listing_id": "4537107738",
+          "relation": "same-room",
+          "caption": "Maximalist Gallery Wall Art: A Room of Wonders - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/neutral-mediterranean-wall-art/",
+          "page_slug": "neutral-mediterranean-wall-art",
+          "title": "Neutral Mediterranean Wall Art: Build a Calm Coastal Gallery",
+          "listing_id": "4537107810",
+          "relation": "same-room",
+          "caption": "Neutral Mediterranean Wall Art: Build a Calm Coastal Gallery - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "living-room-coastal-cottage",
+      "room": "living room",
+      "collection_slug": "coastal-cottage-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/coastal-cottage-wall-art/",
+          "page_slug": "coastal-cottage-wall-art",
+          "title": "Coastal Cottage Wall Art for Beach Homes and Lake Houses",
+          "listing_id": "4537307161",
+          "relation": "collection",
+          "caption": "Coastal Cottage Wall Art for Beach Homes and Lake Houses - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/english-country-manor-gallery-wall/",
+          "page_slug": "english-country-manor-gallery-wall",
+          "title": "English Country Manor Gallery Wall: A Collected Cottage Display",
+          "listing_id": "4537309523",
+          "relation": "same-room",
+          "caption": "English Country Manor Gallery Wall: A Collected Cottage Display - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/french-countryside-gallery-wall/",
+          "page_slug": "french-countryside-gallery-wall",
+          "title": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display",
+          "listing_id": "4537309221",
+          "relation": "same-room",
+          "caption": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/maximalist-gallery-wall-art/",
+          "page_slug": "maximalist-gallery-wall-art",
+          "title": "Maximalist Gallery Wall Art: A Room of Wonders",
+          "listing_id": "4537107738",
+          "relation": "same-room",
+          "caption": "Maximalist Gallery Wall Art: A Room of Wonders - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/neutral-mediterranean-wall-art/",
+          "page_slug": "neutral-mediterranean-wall-art",
+          "title": "Neutral Mediterranean Wall Art: Build a Calm Coastal Gallery",
+          "listing_id": "4537107810",
+          "relation": "same-room",
+          "caption": "Neutral Mediterranean Wall Art: Build a Calm Coastal Gallery - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/abstract-ocean-coastal-wall-art/",
+          "page_slug": "abstract-ocean-coastal-wall-art",
+          "title": "Abstract Ocean Wall Art for a Modern Coastal Room",
+          "listing_id": "4537321812",
+          "relation": "same-room",
+          "caption": "Abstract Ocean Wall Art for a Modern Coastal Room - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "living-room-english-country-manor",
+      "room": "living room",
+      "collection_slug": "english-country-manor-gallery-wall",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/english-country-manor-gallery-wall/",
+          "page_slug": "english-country-manor-gallery-wall",
+          "title": "English Country Manor Gallery Wall: A Collected Cottage Display",
+          "listing_id": "4537309523",
+          "relation": "collection",
+          "caption": "English Country Manor Gallery Wall: A Collected Cottage Display - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/french-countryside-gallery-wall/",
+          "page_slug": "french-countryside-gallery-wall",
+          "title": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display",
+          "listing_id": "4537309221",
+          "relation": "same-room",
+          "caption": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/maximalist-gallery-wall-art/",
+          "page_slug": "maximalist-gallery-wall-art",
+          "title": "Maximalist Gallery Wall Art: A Room of Wonders",
+          "listing_id": "4537107738",
+          "relation": "same-room",
+          "caption": "Maximalist Gallery Wall Art: A Room of Wonders - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/neutral-mediterranean-wall-art/",
+          "page_slug": "neutral-mediterranean-wall-art",
+          "title": "Neutral Mediterranean Wall Art: Build a Calm Coastal Gallery",
+          "listing_id": "4537107810",
+          "relation": "same-room",
+          "caption": "Neutral Mediterranean Wall Art: Build a Calm Coastal Gallery - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/abstract-ocean-coastal-wall-art/",
+          "page_slug": "abstract-ocean-coastal-wall-art",
+          "title": "Abstract Ocean Wall Art for a Modern Coastal Room",
+          "listing_id": "4537321812",
+          "relation": "same-room",
+          "caption": "Abstract Ocean Wall Art for a Modern Coastal Room - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/coastal-cottage-wall-art/",
+          "page_slug": "coastal-cottage-wall-art",
+          "title": "Coastal Cottage Wall Art for Beach Homes and Lake Houses",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Coastal Cottage Wall Art for Beach Homes and Lake Houses - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "living-room-french-countryside",
+      "room": "living room",
+      "collection_slug": "french-countryside-gallery-wall",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/french-countryside-gallery-wall/",
+          "page_slug": "french-countryside-gallery-wall",
+          "title": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display",
+          "listing_id": "4537309221",
+          "relation": "collection",
+          "caption": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/maximalist-gallery-wall-art/",
+          "page_slug": "maximalist-gallery-wall-art",
+          "title": "Maximalist Gallery Wall Art: A Room of Wonders",
+          "listing_id": "4537107738",
+          "relation": "same-room",
+          "caption": "Maximalist Gallery Wall Art: A Room of Wonders - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/neutral-mediterranean-wall-art/",
+          "page_slug": "neutral-mediterranean-wall-art",
+          "title": "Neutral Mediterranean Wall Art: Build a Calm Coastal Gallery",
+          "listing_id": "4537107810",
+          "relation": "same-room",
+          "caption": "Neutral Mediterranean Wall Art: Build a Calm Coastal Gallery - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/abstract-ocean-coastal-wall-art/",
+          "page_slug": "abstract-ocean-coastal-wall-art",
+          "title": "Abstract Ocean Wall Art for a Modern Coastal Room",
+          "listing_id": "4537321812",
+          "relation": "same-room",
+          "caption": "Abstract Ocean Wall Art for a Modern Coastal Room - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/coastal-cottage-wall-art/",
+          "page_slug": "coastal-cottage-wall-art",
+          "title": "Coastal Cottage Wall Art for Beach Homes and Lake Houses",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Coastal Cottage Wall Art for Beach Homes and Lake Houses - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/english-country-manor-gallery-wall/",
+          "page_slug": "english-country-manor-gallery-wall",
+          "title": "English Country Manor Gallery Wall: A Collected Cottage Display",
+          "listing_id": "4537309523",
+          "relation": "same-room",
+          "caption": "English Country Manor Gallery Wall: A Collected Cottage Display - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "living-room-maximalist-gallery-wall",
+      "room": "living room",
+      "collection_slug": "maximalist-gallery-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/maximalist-gallery-wall-art/",
+          "page_slug": "maximalist-gallery-wall-art",
+          "title": "Maximalist Gallery Wall Art: A Room of Wonders",
+          "listing_id": "4537107738",
+          "relation": "collection",
+          "caption": "Maximalist Gallery Wall Art: A Room of Wonders - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/neutral-mediterranean-wall-art/",
+          "page_slug": "neutral-mediterranean-wall-art",
+          "title": "Neutral Mediterranean Wall Art: Build a Calm Coastal Gallery",
+          "listing_id": "4537107810",
+          "relation": "same-room",
+          "caption": "Neutral Mediterranean Wall Art: Build a Calm Coastal Gallery - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/abstract-ocean-coastal-wall-art/",
+          "page_slug": "abstract-ocean-coastal-wall-art",
+          "title": "Abstract Ocean Wall Art for a Modern Coastal Room",
+          "listing_id": "4537321812",
+          "relation": "same-room",
+          "caption": "Abstract Ocean Wall Art for a Modern Coastal Room - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/coastal-cottage-wall-art/",
+          "page_slug": "coastal-cottage-wall-art",
+          "title": "Coastal Cottage Wall Art for Beach Homes and Lake Houses",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Coastal Cottage Wall Art for Beach Homes and Lake Houses - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/english-country-manor-gallery-wall/",
+          "page_slug": "english-country-manor-gallery-wall",
+          "title": "English Country Manor Gallery Wall: A Collected Cottage Display",
+          "listing_id": "4537309523",
+          "relation": "same-room",
+          "caption": "English Country Manor Gallery Wall: A Collected Cottage Display - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/french-countryside-gallery-wall/",
+          "page_slug": "french-countryside-gallery-wall",
+          "title": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display",
+          "listing_id": "4537309221",
+          "relation": "same-room",
+          "caption": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "living-room-neutral-mediterranean",
+      "room": "living room",
+      "collection_slug": "neutral-mediterranean-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/neutral-mediterranean-wall-art/",
+          "page_slug": "neutral-mediterranean-wall-art",
+          "title": "Neutral Mediterranean Wall Art: Build a Calm Coastal Gallery",
+          "listing_id": "4537107810",
+          "relation": "collection",
+          "caption": "Neutral Mediterranean Wall Art: Build a Calm Coastal Gallery - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/abstract-ocean-coastal-wall-art/",
+          "page_slug": "abstract-ocean-coastal-wall-art",
+          "title": "Abstract Ocean Wall Art for a Modern Coastal Room",
+          "listing_id": "4537321812",
+          "relation": "same-room",
+          "caption": "Abstract Ocean Wall Art for a Modern Coastal Room - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/coastal-cottage-wall-art/",
+          "page_slug": "coastal-cottage-wall-art",
+          "title": "Coastal Cottage Wall Art for Beach Homes and Lake Houses",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Coastal Cottage Wall Art for Beach Homes and Lake Houses - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/english-country-manor-gallery-wall/",
+          "page_slug": "english-country-manor-gallery-wall",
+          "title": "English Country Manor Gallery Wall: A Collected Cottage Display",
+          "listing_id": "4537309523",
+          "relation": "same-room",
+          "caption": "English Country Manor Gallery Wall: A Collected Cottage Display - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/french-countryside-gallery-wall/",
+          "page_slug": "french-countryside-gallery-wall",
+          "title": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display",
+          "listing_id": "4537309221",
+          "relation": "same-room",
+          "caption": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/maximalist-gallery-wall-art/",
+          "page_slug": "maximalist-gallery-wall-art",
+          "title": "Maximalist Gallery Wall Art: A Room of Wonders",
+          "listing_id": "4537107738",
+          "relation": "same-room",
+          "caption": "Maximalist Gallery Wall Art: A Room of Wonders - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "kitchen-cottagecore-botanical",
+      "room": "kitchen",
+      "collection_slug": "cottagecore-botanical-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/cottagecore-botanical-wall-art/",
+          "page_slug": "cottagecore-botanical-wall-art",
+          "title": "How to Style Cottagecore Botanical Wall Art Without Making the Room Feel Busy",
+          "listing_id": "4537322950",
+          "relation": "collection",
+          "caption": "How to Style Cottagecore Botanical Wall Art Without Making the Room Feel Busy - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/cozy-bakery-kitchen-wall-art/",
+          "page_slug": "cozy-bakery-kitchen-wall-art",
+          "title": "Cozy Bakery Kitchen Wall Art: Build a Warm Baker’s-Shelf Gallery",
+          "listing_id": "4538114849",
+          "relation": "same-room",
+          "caption": "Cozy Bakery Kitchen Wall Art: Build a Warm Baker’s-Shelf Gallery - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/heirloom-tomato-kitchen-wall-art/",
+          "page_slug": "heirloom-tomato-kitchen-wall-art",
+          "title": "How to Style Heirloom Tomato Kitchen Wall Art",
+          "listing_id": "4538128260",
+          "relation": "same-room",
+          "caption": "How to Style Heirloom Tomato Kitchen Wall Art - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/retro-cherry-kitchen-wall-art/",
+          "page_slug": "retro-cherry-kitchen-wall-art",
+          "title": "Retro Cherry Kitchen Wall Art Ideas",
+          "listing_id": "4538128188",
+          "relation": "same-room",
+          "caption": "Retro Cherry Kitchen Wall Art Ideas - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/tinned-sardine-kitchen-wall-art/",
+          "page_slug": "tinned-sardine-kitchen-wall-art",
+          "title": "Tinned Sardine Kitchen Wall Art Ideas",
+          "listing_id": "4538113861",
+          "relation": "same-room",
+          "caption": "Tinned Sardine Kitchen Wall Art Ideas - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "kitchen-cozy-bakery-kitchen",
+      "room": "kitchen",
+      "collection_slug": "cozy-bakery-kitchen-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/cozy-bakery-kitchen-wall-art/",
+          "page_slug": "cozy-bakery-kitchen-wall-art",
+          "title": "Cozy Bakery Kitchen Wall Art: Build a Warm Baker’s-Shelf Gallery",
+          "listing_id": "4538114849",
+          "relation": "collection",
+          "caption": "Cozy Bakery Kitchen Wall Art: Build a Warm Baker’s-Shelf Gallery - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/greenhouse-botanical-printable-wall-art/",
+          "page_slug": "greenhouse-botanical-printable-wall-art",
+          "title": "Greenhouse botanical printable wall art for plant rooms and cozy corners",
+          "listing_id": "4537322950",
+          "relation": "same-room",
+          "caption": "Greenhouse botanical printable wall art for plant rooms and cozy corners - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/heirloom-tomato-kitchen-wall-art/",
+          "page_slug": "heirloom-tomato-kitchen-wall-art",
+          "title": "How to Style Heirloom Tomato Kitchen Wall Art",
+          "listing_id": "4538128260",
+          "relation": "same-room",
+          "caption": "How to Style Heirloom Tomato Kitchen Wall Art - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/retro-cherry-kitchen-wall-art/",
+          "page_slug": "retro-cherry-kitchen-wall-art",
+          "title": "Retro Cherry Kitchen Wall Art Ideas",
+          "listing_id": "4538128188",
+          "relation": "same-room",
+          "caption": "Retro Cherry Kitchen Wall Art Ideas - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/tinned-sardine-kitchen-wall-art/",
+          "page_slug": "tinned-sardine-kitchen-wall-art",
+          "title": "Tinned Sardine Kitchen Wall Art Ideas",
+          "listing_id": "4538113861",
+          "relation": "same-room",
+          "caption": "Tinned Sardine Kitchen Wall Art Ideas - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "kitchen-greenhouse-botanical",
+      "room": "kitchen",
+      "collection_slug": "greenhouse-botanical-printable-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/greenhouse-botanical-printable-wall-art/",
+          "page_slug": "greenhouse-botanical-printable-wall-art",
+          "title": "Greenhouse botanical printable wall art for plant rooms and cozy corners",
+          "listing_id": "4537322950",
+          "relation": "collection",
+          "caption": "Greenhouse botanical printable wall art for plant rooms and cozy corners - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/heirloom-tomato-kitchen-wall-art/",
+          "page_slug": "heirloom-tomato-kitchen-wall-art",
+          "title": "How to Style Heirloom Tomato Kitchen Wall Art",
+          "listing_id": "4538128260",
+          "relation": "same-room",
+          "caption": "How to Style Heirloom Tomato Kitchen Wall Art - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/retro-cherry-kitchen-wall-art/",
+          "page_slug": "retro-cherry-kitchen-wall-art",
+          "title": "Retro Cherry Kitchen Wall Art Ideas",
+          "listing_id": "4538128188",
+          "relation": "same-room",
+          "caption": "Retro Cherry Kitchen Wall Art Ideas - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/tinned-sardine-kitchen-wall-art/",
+          "page_slug": "tinned-sardine-kitchen-wall-art",
+          "title": "Tinned Sardine Kitchen Wall Art Ideas",
+          "listing_id": "4538113861",
+          "relation": "same-room",
+          "caption": "Tinned Sardine Kitchen Wall Art Ideas - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/cozy-bakery-kitchen-wall-art/",
+          "page_slug": "cozy-bakery-kitchen-wall-art",
+          "title": "Cozy Bakery Kitchen Wall Art: Build a Warm Baker’s-Shelf Gallery",
+          "listing_id": "4538114849",
+          "relation": "same-room",
+          "caption": "Cozy Bakery Kitchen Wall Art: Build a Warm Baker’s-Shelf Gallery - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "kitchen-heirloom-tomato-kitchen",
+      "room": "kitchen",
+      "collection_slug": "heirloom-tomato-kitchen-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/heirloom-tomato-kitchen-wall-art/",
+          "page_slug": "heirloom-tomato-kitchen-wall-art",
+          "title": "How to Style Heirloom Tomato Kitchen Wall Art",
+          "listing_id": "4538128260",
+          "relation": "collection",
+          "caption": "How to Style Heirloom Tomato Kitchen Wall Art - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/retro-cherry-kitchen-wall-art/",
+          "page_slug": "retro-cherry-kitchen-wall-art",
+          "title": "Retro Cherry Kitchen Wall Art Ideas",
+          "listing_id": "4538128188",
+          "relation": "same-room",
+          "caption": "Retro Cherry Kitchen Wall Art Ideas - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/tinned-sardine-kitchen-wall-art/",
+          "page_slug": "tinned-sardine-kitchen-wall-art",
+          "title": "Tinned Sardine Kitchen Wall Art Ideas",
+          "listing_id": "4538113861",
+          "relation": "same-room",
+          "caption": "Tinned Sardine Kitchen Wall Art Ideas - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/cottagecore-botanical-wall-art/",
+          "page_slug": "cottagecore-botanical-wall-art",
+          "title": "How to Style Cottagecore Botanical Wall Art Without Making the Room Feel Busy",
+          "listing_id": "4537322950",
+          "relation": "same-room",
+          "caption": "How to Style Cottagecore Botanical Wall Art Without Making the Room Feel Busy - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/cozy-bakery-kitchen-wall-art/",
+          "page_slug": "cozy-bakery-kitchen-wall-art",
+          "title": "Cozy Bakery Kitchen Wall Art: Build a Warm Baker’s-Shelf Gallery",
+          "listing_id": "4538114849",
+          "relation": "same-room",
+          "caption": "Cozy Bakery Kitchen Wall Art: Build a Warm Baker’s-Shelf Gallery - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "kitchen-retro-cherry-kitchen",
+      "room": "kitchen",
+      "collection_slug": "retro-cherry-kitchen-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/retro-cherry-kitchen-wall-art/",
+          "page_slug": "retro-cherry-kitchen-wall-art",
+          "title": "Retro Cherry Kitchen Wall Art Ideas",
+          "listing_id": "4538128188",
+          "relation": "collection",
+          "caption": "Retro Cherry Kitchen Wall Art Ideas - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/tinned-sardine-kitchen-wall-art/",
+          "page_slug": "tinned-sardine-kitchen-wall-art",
+          "title": "Tinned Sardine Kitchen Wall Art Ideas",
+          "listing_id": "4538113861",
+          "relation": "same-room",
+          "caption": "Tinned Sardine Kitchen Wall Art Ideas - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/cottagecore-botanical-wall-art/",
+          "page_slug": "cottagecore-botanical-wall-art",
+          "title": "How to Style Cottagecore Botanical Wall Art Without Making the Room Feel Busy",
+          "listing_id": "4537322950",
+          "relation": "same-room",
+          "caption": "How to Style Cottagecore Botanical Wall Art Without Making the Room Feel Busy - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/cozy-bakery-kitchen-wall-art/",
+          "page_slug": "cozy-bakery-kitchen-wall-art",
+          "title": "Cozy Bakery Kitchen Wall Art: Build a Warm Baker’s-Shelf Gallery",
+          "listing_id": "4538114849",
+          "relation": "same-room",
+          "caption": "Cozy Bakery Kitchen Wall Art: Build a Warm Baker’s-Shelf Gallery - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/heirloom-tomato-kitchen-wall-art/",
+          "page_slug": "heirloom-tomato-kitchen-wall-art",
+          "title": "How to Style Heirloom Tomato Kitchen Wall Art",
+          "listing_id": "4538128260",
+          "relation": "same-room",
+          "caption": "How to Style Heirloom Tomato Kitchen Wall Art - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "kitchen-tinned-sardine-kitchen",
+      "room": "kitchen",
+      "collection_slug": "tinned-sardine-kitchen-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/tinned-sardine-kitchen-wall-art/",
+          "page_slug": "tinned-sardine-kitchen-wall-art",
+          "title": "Tinned Sardine Kitchen Wall Art Ideas",
+          "listing_id": "4538113861",
+          "relation": "collection",
+          "caption": "Tinned Sardine Kitchen Wall Art Ideas - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/cottagecore-botanical-wall-art/",
+          "page_slug": "cottagecore-botanical-wall-art",
+          "title": "How to Style Cottagecore Botanical Wall Art Without Making the Room Feel Busy",
+          "listing_id": "4537322950",
+          "relation": "same-room",
+          "caption": "How to Style Cottagecore Botanical Wall Art Without Making the Room Feel Busy - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/cozy-bakery-kitchen-wall-art/",
+          "page_slug": "cozy-bakery-kitchen-wall-art",
+          "title": "Cozy Bakery Kitchen Wall Art: Build a Warm Baker’s-Shelf Gallery",
+          "listing_id": "4538114849",
+          "relation": "same-room",
+          "caption": "Cozy Bakery Kitchen Wall Art: Build a Warm Baker’s-Shelf Gallery - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/heirloom-tomato-kitchen-wall-art/",
+          "page_slug": "heirloom-tomato-kitchen-wall-art",
+          "title": "How to Style Heirloom Tomato Kitchen Wall Art",
+          "listing_id": "4538128260",
+          "relation": "same-room",
+          "caption": "How to Style Heirloom Tomato Kitchen Wall Art - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/retro-cherry-kitchen-wall-art/",
+          "page_slug": "retro-cherry-kitchen-wall-art",
+          "title": "Retro Cherry Kitchen Wall Art Ideas",
+          "listing_id": "4538128188",
+          "relation": "same-room",
+          "caption": "Retro Cherry Kitchen Wall Art Ideas - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "home-office-brutalist-home-office",
+      "room": "home office",
+      "collection_slug": "brutalist-home-office-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/brutalist-home-office-wall-art/",
+          "page_slug": "brutalist-home-office-wall-art",
+          "title": "Brutalist Home Office Wall Art: Build a Concrete Gallery Wall",
+          "listing_id": "4540244119",
+          "relation": "collection",
+          "caption": "Brutalist Home Office Wall Art: Build a Concrete Gallery Wall - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/deep-space-nebula-wall-art/",
+          "page_slug": "deep-space-nebula-wall-art",
+          "title": "Deep Space Nebula Wall Art for a Cosmic Office",
+          "listing_id": "4540258882",
+          "relation": "same-room",
+          "caption": "Deep Space Nebula Wall Art for a Cosmic Office - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/high-desert-wind-turbine-wall-art/",
+          "page_slug": "high-desert-wind-turbine-wall-art",
+          "title": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery",
+          "listing_id": "4540241363",
+          "relation": "same-room",
+          "caption": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/microscopic-botanical-cells-wall-art/",
+          "page_slug": "microscopic-botanical-cells-wall-art",
+          "title": "Microscopic Botanical Cells Wall Art: A Quiet Study Gallery",
+          "listing_id": "4540246194",
+          "relation": "same-room",
+          "caption": "Microscopic Botanical Cells Wall Art: A Quiet Study Gallery - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/solarpunk-city-wall-art/",
+          "page_slug": "solarpunk-city-wall-art",
+          "title": "Solarpunk City Wall Art for a Green Modern Office",
+          "listing_id": "4538127122",
+          "relation": "same-room",
+          "caption": "Solarpunk City Wall Art for a Green Modern Office - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/stratospheric-balloon-office-wall-art/",
+          "page_slug": "stratospheric-balloon-office-wall-art",
+          "title": "Stratospheric Balloon Wall Art: Build a Science-Focused Gallery",
+          "listing_id": "4540204928",
+          "relation": "same-room",
+          "caption": "Stratospheric Balloon Wall Art: Build a Science-Focused Gallery - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "home-office-deep-space-nebula",
+      "room": "home office",
+      "collection_slug": "deep-space-nebula-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/deep-space-nebula-wall-art/",
+          "page_slug": "deep-space-nebula-wall-art",
+          "title": "Deep Space Nebula Wall Art for a Cosmic Office",
+          "listing_id": "4540258882",
+          "relation": "collection",
+          "caption": "Deep Space Nebula Wall Art for a Cosmic Office - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/high-desert-wind-turbine-wall-art/",
+          "page_slug": "high-desert-wind-turbine-wall-art",
+          "title": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery",
+          "listing_id": "4540241363",
+          "relation": "same-room",
+          "caption": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/microscopic-botanical-cells-wall-art/",
+          "page_slug": "microscopic-botanical-cells-wall-art",
+          "title": "Microscopic Botanical Cells Wall Art: A Quiet Study Gallery",
+          "listing_id": "4540246194",
+          "relation": "same-room",
+          "caption": "Microscopic Botanical Cells Wall Art: A Quiet Study Gallery - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/solarpunk-city-wall-art/",
+          "page_slug": "solarpunk-city-wall-art",
+          "title": "Solarpunk City Wall Art for a Green Modern Office",
+          "listing_id": "4538127122",
+          "relation": "same-room",
+          "caption": "Solarpunk City Wall Art for a Green Modern Office - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/stratospheric-balloon-office-wall-art/",
+          "page_slug": "stratospheric-balloon-office-wall-art",
+          "title": "Stratospheric Balloon Wall Art: Build a Science-Focused Gallery",
+          "listing_id": "4540204928",
+          "relation": "same-room",
+          "caption": "Stratospheric Balloon Wall Art: Build a Science-Focused Gallery - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/brutalist-home-office-wall-art/",
+          "page_slug": "brutalist-home-office-wall-art",
+          "title": "Brutalist Home Office Wall Art: Build a Concrete Gallery Wall",
+          "listing_id": "4540244119",
+          "relation": "same-room",
+          "caption": "Brutalist Home Office Wall Art: Build a Concrete Gallery Wall - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "home-office-high-desert-wind-turbine",
+      "room": "home office",
+      "collection_slug": "high-desert-wind-turbine-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/high-desert-wind-turbine-wall-art/",
+          "page_slug": "high-desert-wind-turbine-wall-art",
+          "title": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery",
+          "listing_id": "4540241363",
+          "relation": "collection",
+          "caption": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/microscopic-botanical-cells-wall-art/",
+          "page_slug": "microscopic-botanical-cells-wall-art",
+          "title": "Microscopic Botanical Cells Wall Art: A Quiet Study Gallery",
+          "listing_id": "4540246194",
+          "relation": "same-room",
+          "caption": "Microscopic Botanical Cells Wall Art: A Quiet Study Gallery - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/solarpunk-city-wall-art/",
+          "page_slug": "solarpunk-city-wall-art",
+          "title": "Solarpunk City Wall Art for a Green Modern Office",
+          "listing_id": "4538127122",
+          "relation": "same-room",
+          "caption": "Solarpunk City Wall Art for a Green Modern Office - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/stratospheric-balloon-office-wall-art/",
+          "page_slug": "stratospheric-balloon-office-wall-art",
+          "title": "Stratospheric Balloon Wall Art: Build a Science-Focused Gallery",
+          "listing_id": "4540204928",
+          "relation": "same-room",
+          "caption": "Stratospheric Balloon Wall Art: Build a Science-Focused Gallery - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/brutalist-home-office-wall-art/",
+          "page_slug": "brutalist-home-office-wall-art",
+          "title": "Brutalist Home Office Wall Art: Build a Concrete Gallery Wall",
+          "listing_id": "4540244119",
+          "relation": "same-room",
+          "caption": "Brutalist Home Office Wall Art: Build a Concrete Gallery Wall - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/deep-space-nebula-wall-art/",
+          "page_slug": "deep-space-nebula-wall-art",
+          "title": "Deep Space Nebula Wall Art for a Cosmic Office",
+          "listing_id": "4540258882",
+          "relation": "same-room",
+          "caption": "Deep Space Nebula Wall Art for a Cosmic Office - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "home-office-microscopic-botanical-cells",
+      "room": "home office",
+      "collection_slug": "microscopic-botanical-cells-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/microscopic-botanical-cells-wall-art/",
+          "page_slug": "microscopic-botanical-cells-wall-art",
+          "title": "Microscopic Botanical Cells Wall Art: A Quiet Study Gallery",
+          "listing_id": "4540246194",
+          "relation": "collection",
+          "caption": "Microscopic Botanical Cells Wall Art: A Quiet Study Gallery - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/solarpunk-city-wall-art/",
+          "page_slug": "solarpunk-city-wall-art",
+          "title": "Solarpunk City Wall Art for a Green Modern Office",
+          "listing_id": "4538127122",
+          "relation": "same-room",
+          "caption": "Solarpunk City Wall Art for a Green Modern Office - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/stratospheric-balloon-office-wall-art/",
+          "page_slug": "stratospheric-balloon-office-wall-art",
+          "title": "Stratospheric Balloon Wall Art: Build a Science-Focused Gallery",
+          "listing_id": "4540204928",
+          "relation": "same-room",
+          "caption": "Stratospheric Balloon Wall Art: Build a Science-Focused Gallery - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/brutalist-home-office-wall-art/",
+          "page_slug": "brutalist-home-office-wall-art",
+          "title": "Brutalist Home Office Wall Art: Build a Concrete Gallery Wall",
+          "listing_id": "4540244119",
+          "relation": "same-room",
+          "caption": "Brutalist Home Office Wall Art: Build a Concrete Gallery Wall - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/deep-space-nebula-wall-art/",
+          "page_slug": "deep-space-nebula-wall-art",
+          "title": "Deep Space Nebula Wall Art for a Cosmic Office",
+          "listing_id": "4540258882",
+          "relation": "same-room",
+          "caption": "Deep Space Nebula Wall Art for a Cosmic Office - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/high-desert-wind-turbine-wall-art/",
+          "page_slug": "high-desert-wind-turbine-wall-art",
+          "title": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery",
+          "listing_id": "4540241363",
+          "relation": "same-room",
+          "caption": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "home-office-solarpunk-city",
+      "room": "home office",
+      "collection_slug": "solarpunk-city-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/solarpunk-city-wall-art/",
+          "page_slug": "solarpunk-city-wall-art",
+          "title": "Solarpunk City Wall Art for a Green Modern Office",
+          "listing_id": "4538127122",
+          "relation": "collection",
+          "caption": "Solarpunk City Wall Art for a Green Modern Office - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/stratospheric-balloon-office-wall-art/",
+          "page_slug": "stratospheric-balloon-office-wall-art",
+          "title": "Stratospheric Balloon Wall Art: Build a Science-Focused Gallery",
+          "listing_id": "4540204928",
+          "relation": "same-room",
+          "caption": "Stratospheric Balloon Wall Art: Build a Science-Focused Gallery - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/brutalist-home-office-wall-art/",
+          "page_slug": "brutalist-home-office-wall-art",
+          "title": "Brutalist Home Office Wall Art: Build a Concrete Gallery Wall",
+          "listing_id": "4540244119",
+          "relation": "same-room",
+          "caption": "Brutalist Home Office Wall Art: Build a Concrete Gallery Wall - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/deep-space-nebula-wall-art/",
+          "page_slug": "deep-space-nebula-wall-art",
+          "title": "Deep Space Nebula Wall Art for a Cosmic Office",
+          "listing_id": "4540258882",
+          "relation": "same-room",
+          "caption": "Deep Space Nebula Wall Art for a Cosmic Office - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/high-desert-wind-turbine-wall-art/",
+          "page_slug": "high-desert-wind-turbine-wall-art",
+          "title": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery",
+          "listing_id": "4540241363",
+          "relation": "same-room",
+          "caption": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/microscopic-botanical-cells-wall-art/",
+          "page_slug": "microscopic-botanical-cells-wall-art",
+          "title": "Microscopic Botanical Cells Wall Art: A Quiet Study Gallery",
+          "listing_id": "4540246194",
+          "relation": "same-room",
+          "caption": "Microscopic Botanical Cells Wall Art: A Quiet Study Gallery - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "home-office-stratospheric-balloon",
+      "room": "home office",
+      "collection_slug": "stratospheric-balloon-office-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/stratospheric-balloon-office-wall-art/",
+          "page_slug": "stratospheric-balloon-office-wall-art",
+          "title": "Stratospheric Balloon Wall Art: Build a Science-Focused Gallery",
+          "listing_id": "4540204928",
+          "relation": "collection",
+          "caption": "Stratospheric Balloon Wall Art: Build a Science-Focused Gallery - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/brutalist-home-office-wall-art/",
+          "page_slug": "brutalist-home-office-wall-art",
+          "title": "Brutalist Home Office Wall Art: Build a Concrete Gallery Wall",
+          "listing_id": "4540244119",
+          "relation": "same-room",
+          "caption": "Brutalist Home Office Wall Art: Build a Concrete Gallery Wall - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/deep-space-nebula-wall-art/",
+          "page_slug": "deep-space-nebula-wall-art",
+          "title": "Deep Space Nebula Wall Art for a Cosmic Office",
+          "listing_id": "4540258882",
+          "relation": "same-room",
+          "caption": "Deep Space Nebula Wall Art for a Cosmic Office - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/high-desert-wind-turbine-wall-art/",
+          "page_slug": "high-desert-wind-turbine-wall-art",
+          "title": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery",
+          "listing_id": "4540241363",
+          "relation": "same-room",
+          "caption": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/microscopic-botanical-cells-wall-art/",
+          "page_slug": "microscopic-botanical-cells-wall-art",
+          "title": "Microscopic Botanical Cells Wall Art: A Quiet Study Gallery",
+          "listing_id": "4540246194",
+          "relation": "same-room",
+          "caption": "Microscopic Botanical Cells Wall Art: A Quiet Study Gallery - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/solarpunk-city-wall-art/",
+          "page_slug": "solarpunk-city-wall-art",
+          "title": "Solarpunk City Wall Art for a Green Modern Office",
+          "listing_id": "4538127122",
+          "relation": "same-room",
+          "caption": "Solarpunk City Wall Art for a Green Modern Office - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "nursery-celestial-moon-phase",
+      "room": "nursery",
+      "collection_slug": "celestial-moon-phase-bedroom-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/celestial-moon-phase-bedroom-wall-art/",
+          "page_slug": "celestial-moon-phase-bedroom-wall-art",
+          "title": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery",
+          "listing_id": "4537306325",
+          "relation": "collection",
+          "caption": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/folk-art-bird-prints-gallery-wall/",
+          "page_slug": "folk-art-bird-prints-gallery-wall",
+          "title": "How to Style Folk Art Bird Prints in a Cottage Room, Nursery or Reading Nook",
+          "listing_id": "4537319334",
+          "relation": "same-room",
+          "caption": "How to Style Folk Art Bird Prints in a Cottage Room, Nursery or Reading Nook - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/nursery-and-personalized-printable-art/",
+          "page_slug": "nursery-and-personalized-printable-art",
+          "title": "Nursery &amp; Personalized Printable Art Guide",
+          "listing_id": "4533102733",
+          "relation": "same-room",
+          "caption": "Nursery &amp; Personalized Printable Art Guide - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/tundra-reindeer-wall-art/",
+          "page_slug": "tundra-reindeer-wall-art",
+          "title": "Tundra Reindeer Wall Art: Build a Calm Nordic Gallery",
+          "listing_id": "4539990057",
+          "relation": "same-room",
+          "caption": "Tundra Reindeer Wall Art: Build a Calm Nordic Gallery - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/vintage-mushroom-botanical-wall-art/",
+          "page_slug": "vintage-mushroom-botanical-wall-art",
+          "title": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall",
+          "listing_id": "4537320062",
+          "relation": "same-room",
+          "caption": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "nursery-folk-art-bird-prints",
+      "room": "nursery",
+      "collection_slug": "folk-art-bird-prints-gallery-wall",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/folk-art-bird-prints-gallery-wall/",
+          "page_slug": "folk-art-bird-prints-gallery-wall",
+          "title": "How to Style Folk Art Bird Prints in a Cottage Room, Nursery or Reading Nook",
+          "listing_id": "4537319334",
+          "relation": "collection",
+          "caption": "How to Style Folk Art Bird Prints in a Cottage Room, Nursery or Reading Nook - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/nursery-and-personalized-printable-art/",
+          "page_slug": "nursery-and-personalized-printable-art",
+          "title": "Nursery &amp; Personalized Printable Art Guide",
+          "listing_id": "4533102733",
+          "relation": "same-room",
+          "caption": "Nursery &amp; Personalized Printable Art Guide - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/tundra-reindeer-wall-art/",
+          "page_slug": "tundra-reindeer-wall-art",
+          "title": "Tundra Reindeer Wall Art: Build a Calm Nordic Gallery",
+          "listing_id": "4539990057",
+          "relation": "same-room",
+          "caption": "Tundra Reindeer Wall Art: Build a Calm Nordic Gallery - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/vintage-mushroom-botanical-wall-art/",
+          "page_slug": "vintage-mushroom-botanical-wall-art",
+          "title": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall",
+          "listing_id": "4537320062",
+          "relation": "same-room",
+          "caption": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/celestial-moon-phase-bedroom-wall-art/",
+          "page_slug": "celestial-moon-phase-bedroom-wall-art",
+          "title": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery",
+          "listing_id": "4537306325",
+          "relation": "same-room",
+          "caption": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "nursery-nursery-personalized",
+      "room": "nursery",
+      "collection_slug": "nursery-and-personalized-printable-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/nursery-and-personalized-printable-art/",
+          "page_slug": "nursery-and-personalized-printable-art",
+          "title": "Nursery &amp; Personalized Printable Art Guide",
+          "listing_id": "4533102733",
+          "relation": "collection",
+          "caption": "Nursery &amp; Personalized Printable Art Guide - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/tundra-reindeer-wall-art/",
+          "page_slug": "tundra-reindeer-wall-art",
+          "title": "Tundra Reindeer Wall Art: Build a Calm Nordic Gallery",
+          "listing_id": "4539990057",
+          "relation": "same-room",
+          "caption": "Tundra Reindeer Wall Art: Build a Calm Nordic Gallery - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/vintage-mushroom-botanical-wall-art/",
+          "page_slug": "vintage-mushroom-botanical-wall-art",
+          "title": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall",
+          "listing_id": "4537320062",
+          "relation": "same-room",
+          "caption": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/celestial-moon-phase-bedroom-wall-art/",
+          "page_slug": "celestial-moon-phase-bedroom-wall-art",
+          "title": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery",
+          "listing_id": "4537306325",
+          "relation": "same-room",
+          "caption": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/folk-art-bird-prints-gallery-wall/",
+          "page_slug": "folk-art-bird-prints-gallery-wall",
+          "title": "How to Style Folk Art Bird Prints in a Cottage Room, Nursery or Reading Nook",
+          "listing_id": "4537319334",
+          "relation": "same-room",
+          "caption": "How to Style Folk Art Bird Prints in a Cottage Room, Nursery or Reading Nook - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "nursery-tundra-reindeer",
+      "room": "nursery",
+      "collection_slug": "tundra-reindeer-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/tundra-reindeer-wall-art/",
+          "page_slug": "tundra-reindeer-wall-art",
+          "title": "Tundra Reindeer Wall Art: Build a Calm Nordic Gallery",
+          "listing_id": "4539990057",
+          "relation": "collection",
+          "caption": "Tundra Reindeer Wall Art: Build a Calm Nordic Gallery - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/vintage-mushroom-botanical-wall-art/",
+          "page_slug": "vintage-mushroom-botanical-wall-art",
+          "title": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall",
+          "listing_id": "4537320062",
+          "relation": "same-room",
+          "caption": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/woodland-nursery-gallery-wall/",
+          "page_slug": "woodland-nursery-gallery-wall",
+          "title": "How to Plan a Calm Woodland Nursery Gallery Wall",
+          "listing_id": "4533102733",
+          "relation": "same-room",
+          "caption": "How to Plan a Calm Woodland Nursery Gallery Wall - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/celestial-moon-phase-bedroom-wall-art/",
+          "page_slug": "celestial-moon-phase-bedroom-wall-art",
+          "title": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery",
+          "listing_id": "4537306325",
+          "relation": "same-room",
+          "caption": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/folk-art-bird-prints-gallery-wall/",
+          "page_slug": "folk-art-bird-prints-gallery-wall",
+          "title": "How to Style Folk Art Bird Prints in a Cottage Room, Nursery or Reading Nook",
+          "listing_id": "4537319334",
+          "relation": "same-room",
+          "caption": "How to Style Folk Art Bird Prints in a Cottage Room, Nursery or Reading Nook - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "nursery-vintage-mushroom-botanical",
+      "room": "nursery",
+      "collection_slug": "vintage-mushroom-botanical-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/vintage-mushroom-botanical-wall-art/",
+          "page_slug": "vintage-mushroom-botanical-wall-art",
+          "title": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall",
+          "listing_id": "4537320062",
+          "relation": "collection",
+          "caption": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/woodland-nursery-gallery-wall/",
+          "page_slug": "woodland-nursery-gallery-wall",
+          "title": "How to Plan a Calm Woodland Nursery Gallery Wall",
+          "listing_id": "4533102733",
+          "relation": "same-room",
+          "caption": "How to Plan a Calm Woodland Nursery Gallery Wall - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/celestial-moon-phase-bedroom-wall-art/",
+          "page_slug": "celestial-moon-phase-bedroom-wall-art",
+          "title": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery",
+          "listing_id": "4537306325",
+          "relation": "same-room",
+          "caption": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/folk-art-bird-prints-gallery-wall/",
+          "page_slug": "folk-art-bird-prints-gallery-wall",
+          "title": "How to Style Folk Art Bird Prints in a Cottage Room, Nursery or Reading Nook",
+          "listing_id": "4537319334",
+          "relation": "same-room",
+          "caption": "How to Style Folk Art Bird Prints in a Cottage Room, Nursery or Reading Nook - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/tundra-reindeer-wall-art/",
+          "page_slug": "tundra-reindeer-wall-art",
+          "title": "Tundra Reindeer Wall Art: Build a Calm Nordic Gallery",
+          "listing_id": "4539990057",
+          "relation": "same-room",
+          "caption": "Tundra Reindeer Wall Art: Build a Calm Nordic Gallery - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "nursery-woodland-nursery",
+      "room": "nursery",
+      "collection_slug": "woodland-nursery-gallery-wall",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/woodland-nursery-gallery-wall/",
+          "page_slug": "woodland-nursery-gallery-wall",
+          "title": "How to Plan a Calm Woodland Nursery Gallery Wall",
+          "listing_id": "4533102733",
+          "relation": "collection",
+          "caption": "How to Plan a Calm Woodland Nursery Gallery Wall - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/celestial-moon-phase-bedroom-wall-art/",
+          "page_slug": "celestial-moon-phase-bedroom-wall-art",
+          "title": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery",
+          "listing_id": "4537306325",
+          "relation": "same-room",
+          "caption": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/folk-art-bird-prints-gallery-wall/",
+          "page_slug": "folk-art-bird-prints-gallery-wall",
+          "title": "How to Style Folk Art Bird Prints in a Cottage Room, Nursery or Reading Nook",
+          "listing_id": "4537319334",
+          "relation": "same-room",
+          "caption": "How to Style Folk Art Bird Prints in a Cottage Room, Nursery or Reading Nook - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/tundra-reindeer-wall-art/",
+          "page_slug": "tundra-reindeer-wall-art",
+          "title": "Tundra Reindeer Wall Art: Build a Calm Nordic Gallery",
+          "listing_id": "4539990057",
+          "relation": "same-room",
+          "caption": "Tundra Reindeer Wall Art: Build a Calm Nordic Gallery - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/vintage-mushroom-botanical-wall-art/",
+          "page_slug": "vintage-mushroom-botanical-wall-art",
+          "title": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall",
+          "listing_id": "4537320062",
+          "relation": "same-room",
+          "caption": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "bathroom-beach-house-bathroom",
+      "room": "bathroom",
+      "collection_slug": "beach-house-bathroom-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/beach-house-bathroom-wall-art/",
+          "page_slug": "beach-house-bathroom-wall-art",
+          "title": "Beach House Bathroom Wall Art with Tropical Fish and Coral Reef Style",
+          "listing_id": "4540243905",
+          "relation": "collection",
+          "caption": "Beach House Bathroom Wall Art with Tropical Fish and Coral Reef Style - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/blue-hydrangea-sailboat-wall-art/",
+          "page_slug": "blue-hydrangea-sailboat-wall-art",
+          "title": "Blue Hydrangea and Sailboat Printable Wall Art",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Blue Hydrangea and Sailboat Printable Wall Art - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/deep-sea-creatures-gallery-wall/",
+          "page_slug": "deep-sea-creatures-gallery-wall",
+          "title": "Deep Sea Creatures Gallery Wall: Build a Dark Ocean Display",
+          "listing_id": "4538127966",
+          "relation": "same-room",
+          "caption": "Deep Sea Creatures Gallery Wall: Build a Dark Ocean Display - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/nautical-studio-wall-art/",
+          "page_slug": "nautical-studio-wall-art",
+          "title": "Nautical Studio Wall Art: Plan a Maritime Office Gallery",
+          "listing_id": "4538127244",
+          "relation": "same-room",
+          "caption": "Nautical Studio Wall Art: Plan a Maritime Office Gallery - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/nordic-sauna-wall-art/",
+          "page_slug": "nordic-sauna-wall-art",
+          "title": "Nordic Sauna Wall Art for a Calm Spa Bathroom",
+          "listing_id": "4538127596",
+          "relation": "same-room",
+          "caption": "Nordic Sauna Wall Art for a Calm Spa Bathroom - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "bathroom-blue-hydrangea-sailboat",
+      "room": "bathroom",
+      "collection_slug": "blue-hydrangea-sailboat-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/blue-hydrangea-sailboat-wall-art/",
+          "page_slug": "blue-hydrangea-sailboat-wall-art",
+          "title": "Blue Hydrangea and Sailboat Printable Wall Art",
+          "listing_id": "4537307161",
+          "relation": "collection",
+          "caption": "Blue Hydrangea and Sailboat Printable Wall Art - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/deep-sea-creatures-gallery-wall/",
+          "page_slug": "deep-sea-creatures-gallery-wall",
+          "title": "Deep Sea Creatures Gallery Wall: Build a Dark Ocean Display",
+          "listing_id": "4538127966",
+          "relation": "same-room",
+          "caption": "Deep Sea Creatures Gallery Wall: Build a Dark Ocean Display - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/nautical-studio-wall-art/",
+          "page_slug": "nautical-studio-wall-art",
+          "title": "Nautical Studio Wall Art: Plan a Maritime Office Gallery",
+          "listing_id": "4538127244",
+          "relation": "same-room",
+          "caption": "Nautical Studio Wall Art: Plan a Maritime Office Gallery - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/nordic-sauna-wall-art/",
+          "page_slug": "nordic-sauna-wall-art",
+          "title": "Nordic Sauna Wall Art for a Calm Spa Bathroom",
+          "listing_id": "4538127596",
+          "relation": "same-room",
+          "caption": "Nordic Sauna Wall Art for a Calm Spa Bathroom - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/tropical-aquarium-wall-art/",
+          "page_slug": "tropical-aquarium-wall-art",
+          "title": "Tropical Aquarium Bathroom Wall Art Set of 6",
+          "listing_id": "4540243905",
+          "relation": "same-room",
+          "caption": "Tropical Aquarium Bathroom Wall Art Set of 6 - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "bathroom-deep-sea-creatures",
+      "room": "bathroom",
+      "collection_slug": "deep-sea-creatures-gallery-wall",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/deep-sea-creatures-gallery-wall/",
+          "page_slug": "deep-sea-creatures-gallery-wall",
+          "title": "Deep Sea Creatures Gallery Wall: Build a Dark Ocean Display",
+          "listing_id": "4538127966",
+          "relation": "collection",
+          "caption": "Deep Sea Creatures Gallery Wall: Build a Dark Ocean Display - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/nautical-studio-wall-art/",
+          "page_slug": "nautical-studio-wall-art",
+          "title": "Nautical Studio Wall Art: Plan a Maritime Office Gallery",
+          "listing_id": "4538127244",
+          "relation": "same-room",
+          "caption": "Nautical Studio Wall Art: Plan a Maritime Office Gallery - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/nordic-sauna-wall-art/",
+          "page_slug": "nordic-sauna-wall-art",
+          "title": "Nordic Sauna Wall Art for a Calm Spa Bathroom",
+          "listing_id": "4538127596",
+          "relation": "same-room",
+          "caption": "Nordic Sauna Wall Art for a Calm Spa Bathroom - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/tropical-aquarium-wall-art/",
+          "page_slug": "tropical-aquarium-wall-art",
+          "title": "Tropical Aquarium Bathroom Wall Art Set of 6",
+          "listing_id": "4540243905",
+          "relation": "same-room",
+          "caption": "Tropical Aquarium Bathroom Wall Art Set of 6 - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/blue-hydrangea-sailboat-wall-art/",
+          "page_slug": "blue-hydrangea-sailboat-wall-art",
+          "title": "Blue Hydrangea and Sailboat Printable Wall Art",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Blue Hydrangea and Sailboat Printable Wall Art - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "bathroom-nautical-studio",
+      "room": "bathroom",
+      "collection_slug": "nautical-studio-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/nautical-studio-wall-art/",
+          "page_slug": "nautical-studio-wall-art",
+          "title": "Nautical Studio Wall Art: Plan a Maritime Office Gallery",
+          "listing_id": "4538127244",
+          "relation": "collection",
+          "caption": "Nautical Studio Wall Art: Plan a Maritime Office Gallery - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/nordic-sauna-wall-art/",
+          "page_slug": "nordic-sauna-wall-art",
+          "title": "Nordic Sauna Wall Art for a Calm Spa Bathroom",
+          "listing_id": "4538127596",
+          "relation": "same-room",
+          "caption": "Nordic Sauna Wall Art for a Calm Spa Bathroom - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/tropical-aquarium-wall-art/",
+          "page_slug": "tropical-aquarium-wall-art",
+          "title": "Tropical Aquarium Bathroom Wall Art Set of 6",
+          "listing_id": "4540243905",
+          "relation": "same-room",
+          "caption": "Tropical Aquarium Bathroom Wall Art Set of 6 - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/blue-hydrangea-sailboat-wall-art/",
+          "page_slug": "blue-hydrangea-sailboat-wall-art",
+          "title": "Blue Hydrangea and Sailboat Printable Wall Art",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Blue Hydrangea and Sailboat Printable Wall Art - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/deep-sea-creatures-gallery-wall/",
+          "page_slug": "deep-sea-creatures-gallery-wall",
+          "title": "Deep Sea Creatures Gallery Wall: Build a Dark Ocean Display",
+          "listing_id": "4538127966",
+          "relation": "same-room",
+          "caption": "Deep Sea Creatures Gallery Wall: Build a Dark Ocean Display - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "bathroom-nordic-sauna",
+      "room": "bathroom",
+      "collection_slug": "nordic-sauna-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/nordic-sauna-wall-art/",
+          "page_slug": "nordic-sauna-wall-art",
+          "title": "Nordic Sauna Wall Art for a Calm Spa Bathroom",
+          "listing_id": "4538127596",
+          "relation": "collection",
+          "caption": "Nordic Sauna Wall Art for a Calm Spa Bathroom - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/tropical-aquarium-wall-art/",
+          "page_slug": "tropical-aquarium-wall-art",
+          "title": "Tropical Aquarium Bathroom Wall Art Set of 6",
+          "listing_id": "4540243905",
+          "relation": "same-room",
+          "caption": "Tropical Aquarium Bathroom Wall Art Set of 6 - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/blue-hydrangea-sailboat-wall-art/",
+          "page_slug": "blue-hydrangea-sailboat-wall-art",
+          "title": "Blue Hydrangea and Sailboat Printable Wall Art",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Blue Hydrangea and Sailboat Printable Wall Art - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/deep-sea-creatures-gallery-wall/",
+          "page_slug": "deep-sea-creatures-gallery-wall",
+          "title": "Deep Sea Creatures Gallery Wall: Build a Dark Ocean Display",
+          "listing_id": "4538127966",
+          "relation": "same-room",
+          "caption": "Deep Sea Creatures Gallery Wall: Build a Dark Ocean Display - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/nautical-studio-wall-art/",
+          "page_slug": "nautical-studio-wall-art",
+          "title": "Nautical Studio Wall Art: Plan a Maritime Office Gallery",
+          "listing_id": "4538127244",
+          "relation": "same-room",
+          "caption": "Nautical Studio Wall Art: Plan a Maritime Office Gallery - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "bathroom-tropical-aquarium",
+      "room": "bathroom",
+      "collection_slug": "tropical-aquarium-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/tropical-aquarium-wall-art/",
+          "page_slug": "tropical-aquarium-wall-art",
+          "title": "Tropical Aquarium Bathroom Wall Art Set of 6",
+          "listing_id": "4540243905",
+          "relation": "collection",
+          "caption": "Tropical Aquarium Bathroom Wall Art Set of 6 - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/blue-hydrangea-sailboat-wall-art/",
+          "page_slug": "blue-hydrangea-sailboat-wall-art",
+          "title": "Blue Hydrangea and Sailboat Printable Wall Art",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Blue Hydrangea and Sailboat Printable Wall Art - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/deep-sea-creatures-gallery-wall/",
+          "page_slug": "deep-sea-creatures-gallery-wall",
+          "title": "Deep Sea Creatures Gallery Wall: Build a Dark Ocean Display",
+          "listing_id": "4538127966",
+          "relation": "same-room",
+          "caption": "Deep Sea Creatures Gallery Wall: Build a Dark Ocean Display - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/nautical-studio-wall-art/",
+          "page_slug": "nautical-studio-wall-art",
+          "title": "Nautical Studio Wall Art: Plan a Maritime Office Gallery",
+          "listing_id": "4538127244",
+          "relation": "same-room",
+          "caption": "Nautical Studio Wall Art: Plan a Maritime Office Gallery - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/nordic-sauna-wall-art/",
+          "page_slug": "nordic-sauna-wall-art",
+          "title": "Nordic Sauna Wall Art for a Calm Spa Bathroom",
+          "listing_id": "4538127596",
+          "relation": "same-room",
+          "caption": "Nordic Sauna Wall Art for a Calm Spa Bathroom - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "entryway-coastal-cottage",
+      "room": "entryway",
+      "collection_slug": "coastal-cottage-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/coastal-cottage-wall-art/",
+          "page_slug": "coastal-cottage-wall-art",
+          "title": "Coastal Cottage Wall Art for Beach Homes and Lake Houses",
+          "listing_id": "4537307161",
+          "relation": "collection",
+          "caption": "Coastal Cottage Wall Art for Beach Homes and Lake Houses - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/english-country-manor-gallery-wall/",
+          "page_slug": "english-country-manor-gallery-wall",
+          "title": "English Country Manor Gallery Wall: A Collected Cottage Display",
+          "listing_id": "4537309523",
+          "relation": "same-room",
+          "caption": "English Country Manor Gallery Wall: A Collected Cottage Display - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/equestrian-tack-room-wall-art/",
+          "page_slug": "equestrian-tack-room-wall-art",
+          "title": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme",
+          "listing_id": "4537306563",
+          "relation": "same-room",
+          "caption": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/french-countryside-gallery-wall/",
+          "page_slug": "french-countryside-gallery-wall",
+          "title": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display",
+          "listing_id": "4537309221",
+          "relation": "same-room",
+          "caption": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display - a quieter option for the wall opposite."
+        }
+      ]
+    },
+    {
+      "slug": "entryway-english-country-manor",
+      "room": "entryway",
+      "collection_slug": "english-country-manor-gallery-wall",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/english-country-manor-gallery-wall/",
+          "page_slug": "english-country-manor-gallery-wall",
+          "title": "English Country Manor Gallery Wall: A Collected Cottage Display",
+          "listing_id": "4537309523",
+          "relation": "collection",
+          "caption": "English Country Manor Gallery Wall: A Collected Cottage Display - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/equestrian-tack-room-wall-art/",
+          "page_slug": "equestrian-tack-room-wall-art",
+          "title": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme",
+          "listing_id": "4537306563",
+          "relation": "same-room",
+          "caption": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/french-countryside-gallery-wall/",
+          "page_slug": "french-countryside-gallery-wall",
+          "title": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display",
+          "listing_id": "4537309221",
+          "relation": "same-room",
+          "caption": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/lake-house-entryway-wall-art/",
+          "page_slug": "lake-house-entryway-wall-art",
+          "title": "Lake house entryway wall art for a calm cottage arrival",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Lake house entryway wall art for a calm cottage arrival - a quieter option for the wall opposite."
+        }
+      ]
+    },
+    {
+      "slug": "entryway-equestrian-tack-room",
+      "room": "entryway",
+      "collection_slug": "equestrian-tack-room-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/equestrian-tack-room-wall-art/",
+          "page_slug": "equestrian-tack-room-wall-art",
+          "title": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme",
+          "listing_id": "4537306563",
+          "relation": "collection",
+          "caption": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/french-countryside-gallery-wall/",
+          "page_slug": "french-countryside-gallery-wall",
+          "title": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display",
+          "listing_id": "4537309221",
+          "relation": "same-room",
+          "caption": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/lake-house-entryway-wall-art/",
+          "page_slug": "lake-house-entryway-wall-art",
+          "title": "Lake house entryway wall art for a calm cottage arrival",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Lake house entryway wall art for a calm cottage arrival - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/english-country-manor-gallery-wall/",
+          "page_slug": "english-country-manor-gallery-wall",
+          "title": "English Country Manor Gallery Wall: A Collected Cottage Display",
+          "listing_id": "4537309523",
+          "relation": "same-room",
+          "caption": "English Country Manor Gallery Wall: A Collected Cottage Display - a quieter option for the wall opposite."
+        }
+      ]
+    },
+    {
+      "slug": "entryway-french-countryside",
+      "room": "entryway",
+      "collection_slug": "french-countryside-gallery-wall",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/french-countryside-gallery-wall/",
+          "page_slug": "french-countryside-gallery-wall",
+          "title": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display",
+          "listing_id": "4537309221",
+          "relation": "collection",
+          "caption": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/lake-house-entryway-wall-art/",
+          "page_slug": "lake-house-entryway-wall-art",
+          "title": "Lake house entryway wall art for a calm cottage arrival",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Lake house entryway wall art for a calm cottage arrival - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/english-country-manor-gallery-wall/",
+          "page_slug": "english-country-manor-gallery-wall",
+          "title": "English Country Manor Gallery Wall: A Collected Cottage Display",
+          "listing_id": "4537309523",
+          "relation": "same-room",
+          "caption": "English Country Manor Gallery Wall: A Collected Cottage Display - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/equestrian-tack-room-wall-art/",
+          "page_slug": "equestrian-tack-room-wall-art",
+          "title": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme",
+          "listing_id": "4537306563",
+          "relation": "same-room",
+          "caption": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme - a quieter option for the wall opposite."
+        }
+      ]
+    },
+    {
+      "slug": "entryway-lake-house-entryway",
+      "room": "entryway",
+      "collection_slug": "lake-house-entryway-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/lake-house-entryway-wall-art/",
+          "page_slug": "lake-house-entryway-wall-art",
+          "title": "Lake house entryway wall art for a calm cottage arrival",
+          "listing_id": "4537307161",
+          "relation": "collection",
+          "caption": "Lake house entryway wall art for a calm cottage arrival - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/english-country-manor-gallery-wall/",
+          "page_slug": "english-country-manor-gallery-wall",
+          "title": "English Country Manor Gallery Wall: A Collected Cottage Display",
+          "listing_id": "4537309523",
+          "relation": "same-room",
+          "caption": "English Country Manor Gallery Wall: A Collected Cottage Display - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/equestrian-tack-room-wall-art/",
+          "page_slug": "equestrian-tack-room-wall-art",
+          "title": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme",
+          "listing_id": "4537306563",
+          "relation": "same-room",
+          "caption": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/french-countryside-gallery-wall/",
+          "page_slug": "french-countryside-gallery-wall",
+          "title": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display",
+          "listing_id": "4537309221",
+          "relation": "same-room",
+          "caption": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display - a quieter option for the wall opposite."
+        }
+      ]
+    },
+    {
+      "slug": "entryway-up-north-cottage",
+      "room": "entryway",
+      "collection_slug": "up-north-cottage-printable-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/up-north-cottage-printable-wall-art/",
+          "page_slug": "up-north-cottage-printable-wall-art",
+          "title": "Up North Cottage Wall Art for a Relaxed Lake House",
+          "listing_id": "4537307161",
+          "relation": "collection",
+          "caption": "Up North Cottage Wall Art for a Relaxed Lake House - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/english-country-manor-gallery-wall/",
+          "page_slug": "english-country-manor-gallery-wall",
+          "title": "English Country Manor Gallery Wall: A Collected Cottage Display",
+          "listing_id": "4537309523",
+          "relation": "same-room",
+          "caption": "English Country Manor Gallery Wall: A Collected Cottage Display - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/equestrian-tack-room-wall-art/",
+          "page_slug": "equestrian-tack-room-wall-art",
+          "title": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme",
+          "listing_id": "4537306563",
+          "relation": "same-room",
+          "caption": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/french-countryside-gallery-wall/",
+          "page_slug": "french-countryside-gallery-wall",
+          "title": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display",
+          "listing_id": "4537309221",
+          "relation": "same-room",
+          "caption": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display - a quieter option for the wall opposite."
+        }
+      ]
+    },
+    {
+      "slug": "bedroom-boho-desert",
+      "room": "bedroom",
+      "collection_slug": "boho-desert-bedroom-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/boho-desert-bedroom-wall-art/",
+          "page_slug": "boho-desert-bedroom-wall-art",
+          "title": "Boho Desert Wall Art: A Warm Terracotta Gallery",
+          "listing_id": "4537309817",
+          "relation": "collection",
+          "caption": "Boho Desert Wall Art: A Warm Terracotta Gallery - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/celestial-moon-phase-bedroom-wall-art/",
+          "page_slug": "celestial-moon-phase-bedroom-wall-art",
+          "title": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery",
+          "listing_id": "4537306325",
+          "relation": "same-room",
+          "caption": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/coastal-blue-wall-art-bedroom/",
+          "page_slug": "coastal-blue-wall-art-bedroom",
+          "title": "Coastal blue wall art for a calm bedroom",
+          "listing_id": "4537321812",
+          "relation": "same-room",
+          "caption": "Coastal blue wall art for a calm bedroom - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/coastal-grandmother-bedroom-wall-art/",
+          "page_slug": "coastal-grandmother-bedroom-wall-art",
+          "title": "Coastal Grandmother Bedroom Wall Art",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Coastal Grandmother Bedroom Wall Art - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/dark-academia-library-wall-art/",
+          "page_slug": "dark-academia-library-wall-art",
+          "title": "Dark Academia Library Wall Art Ideas",
+          "listing_id": "4533115926",
+          "relation": "same-room",
+          "caption": "Dark Academia Library Wall Art Ideas - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/moody-city-bedroom-wall-art/",
+          "page_slug": "moody-city-bedroom-wall-art",
+          "title": "Moody City Wall Art for a Cinematic Bedroom or Office",
+          "listing_id": "4538115183",
+          "relation": "same-room",
+          "caption": "Moody City Wall Art for a Cinematic Bedroom or Office - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "bedroom-celestial-moon-phase",
+      "room": "bedroom",
+      "collection_slug": "celestial-moon-phase-bedroom-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/celestial-moon-phase-bedroom-wall-art/",
+          "page_slug": "celestial-moon-phase-bedroom-wall-art",
+          "title": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery",
+          "listing_id": "4537306325",
+          "relation": "collection",
+          "caption": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/coastal-blue-wall-art-bedroom/",
+          "page_slug": "coastal-blue-wall-art-bedroom",
+          "title": "Coastal blue wall art for a calm bedroom",
+          "listing_id": "4537321812",
+          "relation": "same-room",
+          "caption": "Coastal blue wall art for a calm bedroom - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/coastal-grandmother-bedroom-wall-art/",
+          "page_slug": "coastal-grandmother-bedroom-wall-art",
+          "title": "Coastal Grandmother Bedroom Wall Art",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Coastal Grandmother Bedroom Wall Art - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/dark-academia-library-wall-art/",
+          "page_slug": "dark-academia-library-wall-art",
+          "title": "Dark Academia Library Wall Art Ideas",
+          "listing_id": "4533115926",
+          "relation": "same-room",
+          "caption": "Dark Academia Library Wall Art Ideas - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/moody-city-bedroom-wall-art/",
+          "page_slug": "moody-city-bedroom-wall-art",
+          "title": "Moody City Wall Art for a Cinematic Bedroom or Office",
+          "listing_id": "4538115183",
+          "relation": "same-room",
+          "caption": "Moody City Wall Art for a Cinematic Bedroom or Office - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/boho-desert-bedroom-wall-art/",
+          "page_slug": "boho-desert-bedroom-wall-art",
+          "title": "Boho Desert Wall Art: A Warm Terracotta Gallery",
+          "listing_id": "4537309817",
+          "relation": "same-room",
+          "caption": "Boho Desert Wall Art: A Warm Terracotta Gallery - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "bedroom-coastal-blue",
+      "room": "bedroom",
+      "collection_slug": "coastal-blue-wall-art-bedroom",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/coastal-blue-wall-art-bedroom/",
+          "page_slug": "coastal-blue-wall-art-bedroom",
+          "title": "Coastal blue wall art for a calm bedroom",
+          "listing_id": "4537321812",
+          "relation": "collection",
+          "caption": "Coastal blue wall art for a calm bedroom - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/coastal-grandmother-bedroom-wall-art/",
+          "page_slug": "coastal-grandmother-bedroom-wall-art",
+          "title": "Coastal Grandmother Bedroom Wall Art",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Coastal Grandmother Bedroom Wall Art - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/dark-academia-library-wall-art/",
+          "page_slug": "dark-academia-library-wall-art",
+          "title": "Dark Academia Library Wall Art Ideas",
+          "listing_id": "4533115926",
+          "relation": "same-room",
+          "caption": "Dark Academia Library Wall Art Ideas - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/moody-city-bedroom-wall-art/",
+          "page_slug": "moody-city-bedroom-wall-art",
+          "title": "Moody City Wall Art for a Cinematic Bedroom or Office",
+          "listing_id": "4538115183",
+          "relation": "same-room",
+          "caption": "Moody City Wall Art for a Cinematic Bedroom or Office - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/boho-desert-bedroom-wall-art/",
+          "page_slug": "boho-desert-bedroom-wall-art",
+          "title": "Boho Desert Wall Art: A Warm Terracotta Gallery",
+          "listing_id": "4537309817",
+          "relation": "same-room",
+          "caption": "Boho Desert Wall Art: A Warm Terracotta Gallery - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/celestial-moon-phase-bedroom-wall-art/",
+          "page_slug": "celestial-moon-phase-bedroom-wall-art",
+          "title": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery",
+          "listing_id": "4537306325",
+          "relation": "same-room",
+          "caption": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "bedroom-coastal-grandmother",
+      "room": "bedroom",
+      "collection_slug": "coastal-grandmother-bedroom-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/coastal-grandmother-bedroom-wall-art/",
+          "page_slug": "coastal-grandmother-bedroom-wall-art",
+          "title": "Coastal Grandmother Bedroom Wall Art",
+          "listing_id": "4537307161",
+          "relation": "collection",
+          "caption": "Coastal Grandmother Bedroom Wall Art - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/dark-academia-library-wall-art/",
+          "page_slug": "dark-academia-library-wall-art",
+          "title": "Dark Academia Library Wall Art Ideas",
+          "listing_id": "4533115926",
+          "relation": "same-room",
+          "caption": "Dark Academia Library Wall Art Ideas - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/moody-city-bedroom-wall-art/",
+          "page_slug": "moody-city-bedroom-wall-art",
+          "title": "Moody City Wall Art for a Cinematic Bedroom or Office",
+          "listing_id": "4538115183",
+          "relation": "same-room",
+          "caption": "Moody City Wall Art for a Cinematic Bedroom or Office - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/boho-desert-bedroom-wall-art/",
+          "page_slug": "boho-desert-bedroom-wall-art",
+          "title": "Boho Desert Wall Art: A Warm Terracotta Gallery",
+          "listing_id": "4537309817",
+          "relation": "same-room",
+          "caption": "Boho Desert Wall Art: A Warm Terracotta Gallery - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/celestial-moon-phase-bedroom-wall-art/",
+          "page_slug": "celestial-moon-phase-bedroom-wall-art",
+          "title": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery",
+          "listing_id": "4537306325",
+          "relation": "same-room",
+          "caption": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/coastal-blue-wall-art-bedroom/",
+          "page_slug": "coastal-blue-wall-art-bedroom",
+          "title": "Coastal blue wall art for a calm bedroom",
+          "listing_id": "4537321812",
+          "relation": "same-room",
+          "caption": "Coastal blue wall art for a calm bedroom - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "bedroom-dark-academia-library",
+      "room": "bedroom",
+      "collection_slug": "dark-academia-library-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/dark-academia-library-wall-art/",
+          "page_slug": "dark-academia-library-wall-art",
+          "title": "Dark Academia Library Wall Art Ideas",
+          "listing_id": "4533115926",
+          "relation": "collection",
+          "caption": "Dark Academia Library Wall Art Ideas - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/moody-city-bedroom-wall-art/",
+          "page_slug": "moody-city-bedroom-wall-art",
+          "title": "Moody City Wall Art for a Cinematic Bedroom or Office",
+          "listing_id": "4538115183",
+          "relation": "same-room",
+          "caption": "Moody City Wall Art for a Cinematic Bedroom or Office - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/boho-desert-bedroom-wall-art/",
+          "page_slug": "boho-desert-bedroom-wall-art",
+          "title": "Boho Desert Wall Art: A Warm Terracotta Gallery",
+          "listing_id": "4537309817",
+          "relation": "same-room",
+          "caption": "Boho Desert Wall Art: A Warm Terracotta Gallery - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/celestial-moon-phase-bedroom-wall-art/",
+          "page_slug": "celestial-moon-phase-bedroom-wall-art",
+          "title": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery",
+          "listing_id": "4537306325",
+          "relation": "same-room",
+          "caption": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/coastal-blue-wall-art-bedroom/",
+          "page_slug": "coastal-blue-wall-art-bedroom",
+          "title": "Coastal blue wall art for a calm bedroom",
+          "listing_id": "4537321812",
+          "relation": "same-room",
+          "caption": "Coastal blue wall art for a calm bedroom - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/coastal-grandmother-bedroom-wall-art/",
+          "page_slug": "coastal-grandmother-bedroom-wall-art",
+          "title": "Coastal Grandmother Bedroom Wall Art",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Coastal Grandmother Bedroom Wall Art - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "bedroom-moody-city",
+      "room": "bedroom",
+      "collection_slug": "moody-city-bedroom-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/moody-city-bedroom-wall-art/",
+          "page_slug": "moody-city-bedroom-wall-art",
+          "title": "Moody City Wall Art for a Cinematic Bedroom or Office",
+          "listing_id": "4538115183",
+          "relation": "collection",
+          "caption": "Moody City Wall Art for a Cinematic Bedroom or Office - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/boho-desert-bedroom-wall-art/",
+          "page_slug": "boho-desert-bedroom-wall-art",
+          "title": "Boho Desert Wall Art: A Warm Terracotta Gallery",
+          "listing_id": "4537309817",
+          "relation": "same-room",
+          "caption": "Boho Desert Wall Art: A Warm Terracotta Gallery - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/celestial-moon-phase-bedroom-wall-art/",
+          "page_slug": "celestial-moon-phase-bedroom-wall-art",
+          "title": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery",
+          "listing_id": "4537306325",
+          "relation": "same-room",
+          "caption": "Celestial Moon Phase Wall Art: A Calm Navy-and-Gold Gallery - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/coastal-blue-wall-art-bedroom/",
+          "page_slug": "coastal-blue-wall-art-bedroom",
+          "title": "Coastal blue wall art for a calm bedroom",
+          "listing_id": "4537321812",
+          "relation": "same-room",
+          "caption": "Coastal blue wall art for a calm bedroom - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/coastal-grandmother-bedroom-wall-art/",
+          "page_slug": "coastal-grandmother-bedroom-wall-art",
+          "title": "Coastal Grandmother Bedroom Wall Art",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Coastal Grandmother Bedroom Wall Art - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/dark-academia-library-wall-art/",
+          "page_slug": "dark-academia-library-wall-art",
+          "title": "Dark Academia Library Wall Art Ideas",
+          "listing_id": "4533115926",
+          "relation": "same-room",
+          "caption": "Dark Academia Library Wall Art Ideas - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "dining-room-art-deco-cocktail-bar",
+      "room": "dining room",
+      "collection_slug": "art-deco-cocktail-bar-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/art-deco-cocktail-bar-wall-art/",
+          "page_slug": "art-deco-cocktail-bar-wall-art",
+          "title": "Art Deco Cocktail Wall Art: Style a Moody Entertaining Corner",
+          "listing_id": "4538128122",
+          "relation": "collection",
+          "caption": "Art Deco Cocktail Wall Art: Style a Moody Entertaining Corner - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/english-country-manor-gallery-wall/",
+          "page_slug": "english-country-manor-gallery-wall",
+          "title": "English Country Manor Gallery Wall: A Collected Cottage Display",
+          "listing_id": "4537309523",
+          "relation": "same-room",
+          "caption": "English Country Manor Gallery Wall: A Collected Cottage Display - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/french-countryside-gallery-wall/",
+          "page_slug": "french-countryside-gallery-wall",
+          "title": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display",
+          "listing_id": "4537309221",
+          "relation": "same-room",
+          "caption": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/heirloom-tomato-kitchen-wall-art/",
+          "page_slug": "heirloom-tomato-kitchen-wall-art",
+          "title": "How to Style Heirloom Tomato Kitchen Wall Art",
+          "listing_id": "4538128260",
+          "relation": "same-room",
+          "caption": "How to Style Heirloom Tomato Kitchen Wall Art - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/medieval-castle-wall-art/",
+          "page_slug": "medieval-castle-wall-art",
+          "title": "Medieval Castle Wall Art Ideas for an Old World Room",
+          "listing_id": "4538126842",
+          "relation": "same-room",
+          "caption": "Medieval Castle Wall Art Ideas for an Old World Room - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/moody-dining-room-wall-art/",
+          "page_slug": "moody-dining-room-wall-art",
+          "title": "Moody Dining Room Wall Art Ideas",
+          "listing_id": "4538113313",
+          "relation": "same-room",
+          "caption": "Moody Dining Room Wall Art Ideas - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "dining-room-english-country-manor",
+      "room": "dining room",
+      "collection_slug": "english-country-manor-gallery-wall",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/english-country-manor-gallery-wall/",
+          "page_slug": "english-country-manor-gallery-wall",
+          "title": "English Country Manor Gallery Wall: A Collected Cottage Display",
+          "listing_id": "4537309523",
+          "relation": "collection",
+          "caption": "English Country Manor Gallery Wall: A Collected Cottage Display - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/french-countryside-gallery-wall/",
+          "page_slug": "french-countryside-gallery-wall",
+          "title": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display",
+          "listing_id": "4537309221",
+          "relation": "same-room",
+          "caption": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/heirloom-tomato-kitchen-wall-art/",
+          "page_slug": "heirloom-tomato-kitchen-wall-art",
+          "title": "How to Style Heirloom Tomato Kitchen Wall Art",
+          "listing_id": "4538128260",
+          "relation": "same-room",
+          "caption": "How to Style Heirloom Tomato Kitchen Wall Art - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/medieval-castle-wall-art/",
+          "page_slug": "medieval-castle-wall-art",
+          "title": "Medieval Castle Wall Art Ideas for an Old World Room",
+          "listing_id": "4538126842",
+          "relation": "same-room",
+          "caption": "Medieval Castle Wall Art Ideas for an Old World Room - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/moody-dining-room-wall-art/",
+          "page_slug": "moody-dining-room-wall-art",
+          "title": "Moody Dining Room Wall Art Ideas",
+          "listing_id": "4538113313",
+          "relation": "same-room",
+          "caption": "Moody Dining Room Wall Art Ideas - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/art-deco-cocktail-bar-wall-art/",
+          "page_slug": "art-deco-cocktail-bar-wall-art",
+          "title": "Art Deco Cocktail Wall Art: Style a Moody Entertaining Corner",
+          "listing_id": "4538128122",
+          "relation": "same-room",
+          "caption": "Art Deco Cocktail Wall Art: Style a Moody Entertaining Corner - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "dining-room-french-countryside",
+      "room": "dining room",
+      "collection_slug": "french-countryside-gallery-wall",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/french-countryside-gallery-wall/",
+          "page_slug": "french-countryside-gallery-wall",
+          "title": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display",
+          "listing_id": "4537309221",
+          "relation": "collection",
+          "caption": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/heirloom-tomato-kitchen-wall-art/",
+          "page_slug": "heirloom-tomato-kitchen-wall-art",
+          "title": "How to Style Heirloom Tomato Kitchen Wall Art",
+          "listing_id": "4538128260",
+          "relation": "same-room",
+          "caption": "How to Style Heirloom Tomato Kitchen Wall Art - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/medieval-castle-wall-art/",
+          "page_slug": "medieval-castle-wall-art",
+          "title": "Medieval Castle Wall Art Ideas for an Old World Room",
+          "listing_id": "4538126842",
+          "relation": "same-room",
+          "caption": "Medieval Castle Wall Art Ideas for an Old World Room - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/moody-dining-room-wall-art/",
+          "page_slug": "moody-dining-room-wall-art",
+          "title": "Moody Dining Room Wall Art Ideas",
+          "listing_id": "4538113313",
+          "relation": "same-room",
+          "caption": "Moody Dining Room Wall Art Ideas - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/art-deco-cocktail-bar-wall-art/",
+          "page_slug": "art-deco-cocktail-bar-wall-art",
+          "title": "Art Deco Cocktail Wall Art: Style a Moody Entertaining Corner",
+          "listing_id": "4538128122",
+          "relation": "same-room",
+          "caption": "Art Deco Cocktail Wall Art: Style a Moody Entertaining Corner - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/english-country-manor-gallery-wall/",
+          "page_slug": "english-country-manor-gallery-wall",
+          "title": "English Country Manor Gallery Wall: A Collected Cottage Display",
+          "listing_id": "4537309523",
+          "relation": "same-room",
+          "caption": "English Country Manor Gallery Wall: A Collected Cottage Display - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "dining-room-heirloom-tomato-kitchen",
+      "room": "dining room",
+      "collection_slug": "heirloom-tomato-kitchen-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/heirloom-tomato-kitchen-wall-art/",
+          "page_slug": "heirloom-tomato-kitchen-wall-art",
+          "title": "How to Style Heirloom Tomato Kitchen Wall Art",
+          "listing_id": "4538128260",
+          "relation": "collection",
+          "caption": "How to Style Heirloom Tomato Kitchen Wall Art - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/medieval-castle-wall-art/",
+          "page_slug": "medieval-castle-wall-art",
+          "title": "Medieval Castle Wall Art Ideas for an Old World Room",
+          "listing_id": "4538126842",
+          "relation": "same-room",
+          "caption": "Medieval Castle Wall Art Ideas for an Old World Room - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/moody-dining-room-wall-art/",
+          "page_slug": "moody-dining-room-wall-art",
+          "title": "Moody Dining Room Wall Art Ideas",
+          "listing_id": "4538113313",
+          "relation": "same-room",
+          "caption": "Moody Dining Room Wall Art Ideas - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/art-deco-cocktail-bar-wall-art/",
+          "page_slug": "art-deco-cocktail-bar-wall-art",
+          "title": "Art Deco Cocktail Wall Art: Style a Moody Entertaining Corner",
+          "listing_id": "4538128122",
+          "relation": "same-room",
+          "caption": "Art Deco Cocktail Wall Art: Style a Moody Entertaining Corner - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/english-country-manor-gallery-wall/",
+          "page_slug": "english-country-manor-gallery-wall",
+          "title": "English Country Manor Gallery Wall: A Collected Cottage Display",
+          "listing_id": "4537309523",
+          "relation": "same-room",
+          "caption": "English Country Manor Gallery Wall: A Collected Cottage Display - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/french-countryside-gallery-wall/",
+          "page_slug": "french-countryside-gallery-wall",
+          "title": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display",
+          "listing_id": "4537309221",
+          "relation": "same-room",
+          "caption": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "dining-room-medieval-castle",
+      "room": "dining room",
+      "collection_slug": "medieval-castle-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/medieval-castle-wall-art/",
+          "page_slug": "medieval-castle-wall-art",
+          "title": "Medieval Castle Wall Art Ideas for an Old World Room",
+          "listing_id": "4538126842",
+          "relation": "collection",
+          "caption": "Medieval Castle Wall Art Ideas for an Old World Room - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/moody-dining-room-wall-art/",
+          "page_slug": "moody-dining-room-wall-art",
+          "title": "Moody Dining Room Wall Art Ideas",
+          "listing_id": "4538113313",
+          "relation": "same-room",
+          "caption": "Moody Dining Room Wall Art Ideas - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/art-deco-cocktail-bar-wall-art/",
+          "page_slug": "art-deco-cocktail-bar-wall-art",
+          "title": "Art Deco Cocktail Wall Art: Style a Moody Entertaining Corner",
+          "listing_id": "4538128122",
+          "relation": "same-room",
+          "caption": "Art Deco Cocktail Wall Art: Style a Moody Entertaining Corner - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/english-country-manor-gallery-wall/",
+          "page_slug": "english-country-manor-gallery-wall",
+          "title": "English Country Manor Gallery Wall: A Collected Cottage Display",
+          "listing_id": "4537309523",
+          "relation": "same-room",
+          "caption": "English Country Manor Gallery Wall: A Collected Cottage Display - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/french-countryside-gallery-wall/",
+          "page_slug": "french-countryside-gallery-wall",
+          "title": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display",
+          "listing_id": "4537309221",
+          "relation": "same-room",
+          "caption": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/heirloom-tomato-kitchen-wall-art/",
+          "page_slug": "heirloom-tomato-kitchen-wall-art",
+          "title": "How to Style Heirloom Tomato Kitchen Wall Art",
+          "listing_id": "4538128260",
+          "relation": "same-room",
+          "caption": "How to Style Heirloom Tomato Kitchen Wall Art - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "dining-room-moody-dining-room",
+      "room": "dining room",
+      "collection_slug": "moody-dining-room-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/moody-dining-room-wall-art/",
+          "page_slug": "moody-dining-room-wall-art",
+          "title": "Moody Dining Room Wall Art Ideas",
+          "listing_id": "4538113313",
+          "relation": "collection",
+          "caption": "Moody Dining Room Wall Art Ideas - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/art-deco-cocktail-bar-wall-art/",
+          "page_slug": "art-deco-cocktail-bar-wall-art",
+          "title": "Art Deco Cocktail Wall Art: Style a Moody Entertaining Corner",
+          "listing_id": "4538128122",
+          "relation": "same-room",
+          "caption": "Art Deco Cocktail Wall Art: Style a Moody Entertaining Corner - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/english-country-manor-gallery-wall/",
+          "page_slug": "english-country-manor-gallery-wall",
+          "title": "English Country Manor Gallery Wall: A Collected Cottage Display",
+          "listing_id": "4537309523",
+          "relation": "same-room",
+          "caption": "English Country Manor Gallery Wall: A Collected Cottage Display - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/french-countryside-gallery-wall/",
+          "page_slug": "french-countryside-gallery-wall",
+          "title": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display",
+          "listing_id": "4537309221",
+          "relation": "same-room",
+          "caption": "French Countryside Gallery Wall: A Relaxed Provence-Inspired Display - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/heirloom-tomato-kitchen-wall-art/",
+          "page_slug": "heirloom-tomato-kitchen-wall-art",
+          "title": "How to Style Heirloom Tomato Kitchen Wall Art",
+          "listing_id": "4538128260",
+          "relation": "same-room",
+          "caption": "How to Style Heirloom Tomato Kitchen Wall Art - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/medieval-castle-wall-art/",
+          "page_slug": "medieval-castle-wall-art",
+          "title": "Medieval Castle Wall Art Ideas for an Old World Room",
+          "listing_id": "4538126842",
+          "relation": "same-room",
+          "caption": "Medieval Castle Wall Art Ideas for an Old World Room - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "outdoor-patio-gardening-potting-shed",
+      "room": "outdoor patio",
+      "collection_slug": "gardening-potting-shed-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/gardening-potting-shed-wall-art/",
+          "page_slug": "gardening-potting-shed-wall-art",
+          "title": "Gardening Wall Art for a Potting Shed or Garden Room",
+          "listing_id": "4552421778",
+          "relation": "collection",
+          "caption": "Gardening Wall Art for a Potting Shed or Garden Room - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/greenhouse-botanical-printable-wall-art/",
+          "page_slug": "greenhouse-botanical-printable-wall-art",
+          "title": "Greenhouse botanical printable wall art for plant rooms and cozy corners",
+          "listing_id": "4537322950",
+          "relation": "same-room",
+          "caption": "Greenhouse botanical printable wall art for plant rooms and cozy corners - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/high-desert-wind-turbine-wall-art/",
+          "page_slug": "high-desert-wind-turbine-wall-art",
+          "title": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery",
+          "listing_id": "4540241363",
+          "relation": "same-room",
+          "caption": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/rowing-lake-house-wall-art/",
+          "page_slug": "rowing-lake-house-wall-art",
+          "title": "Rowing Lake House Wall Art: Create a Preppy Crew Gallery",
+          "listing_id": "4538128502",
+          "relation": "same-room",
+          "caption": "Rowing Lake House Wall Art: Create a Preppy Crew Gallery - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/tropical-aquarium-wall-art/",
+          "page_slug": "tropical-aquarium-wall-art",
+          "title": "Tropical Aquarium Bathroom Wall Art Set of 6",
+          "listing_id": "4540243905",
+          "relation": "same-room",
+          "caption": "Tropical Aquarium Bathroom Wall Art Set of 6 - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/volcano-glass-workshop-wall-art/",
+          "page_slug": "volcano-glass-workshop-wall-art",
+          "title": "How to Style Volcano Glass Workshop Wall Art in a Creative Space",
+          "listing_id": "4539976717",
+          "relation": "same-room",
+          "caption": "How to Style Volcano Glass Workshop Wall Art in a Creative Space - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "outdoor-patio-greenhouse-botanical",
+      "room": "outdoor patio",
+      "collection_slug": "greenhouse-botanical-printable-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/greenhouse-botanical-printable-wall-art/",
+          "page_slug": "greenhouse-botanical-printable-wall-art",
+          "title": "Greenhouse botanical printable wall art for plant rooms and cozy corners",
+          "listing_id": "4537322950",
+          "relation": "collection",
+          "caption": "Greenhouse botanical printable wall art for plant rooms and cozy corners - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/high-desert-wind-turbine-wall-art/",
+          "page_slug": "high-desert-wind-turbine-wall-art",
+          "title": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery",
+          "listing_id": "4540241363",
+          "relation": "same-room",
+          "caption": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/rowing-lake-house-wall-art/",
+          "page_slug": "rowing-lake-house-wall-art",
+          "title": "Rowing Lake House Wall Art: Create a Preppy Crew Gallery",
+          "listing_id": "4538128502",
+          "relation": "same-room",
+          "caption": "Rowing Lake House Wall Art: Create a Preppy Crew Gallery - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/tropical-aquarium-wall-art/",
+          "page_slug": "tropical-aquarium-wall-art",
+          "title": "Tropical Aquarium Bathroom Wall Art Set of 6",
+          "listing_id": "4540243905",
+          "relation": "same-room",
+          "caption": "Tropical Aquarium Bathroom Wall Art Set of 6 - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/volcano-glass-workshop-wall-art/",
+          "page_slug": "volcano-glass-workshop-wall-art",
+          "title": "How to Style Volcano Glass Workshop Wall Art in a Creative Space",
+          "listing_id": "4539976717",
+          "relation": "same-room",
+          "caption": "How to Style Volcano Glass Workshop Wall Art in a Creative Space - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/gardening-potting-shed-wall-art/",
+          "page_slug": "gardening-potting-shed-wall-art",
+          "title": "Gardening Wall Art for a Potting Shed or Garden Room",
+          "listing_id": "4552421778",
+          "relation": "same-room",
+          "caption": "Gardening Wall Art for a Potting Shed or Garden Room - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "outdoor-patio-high-desert-wind-turbine",
+      "room": "outdoor patio",
+      "collection_slug": "high-desert-wind-turbine-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/high-desert-wind-turbine-wall-art/",
+          "page_slug": "high-desert-wind-turbine-wall-art",
+          "title": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery",
+          "listing_id": "4540241363",
+          "relation": "collection",
+          "caption": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/rowing-lake-house-wall-art/",
+          "page_slug": "rowing-lake-house-wall-art",
+          "title": "Rowing Lake House Wall Art: Create a Preppy Crew Gallery",
+          "listing_id": "4538128502",
+          "relation": "same-room",
+          "caption": "Rowing Lake House Wall Art: Create a Preppy Crew Gallery - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/tropical-aquarium-wall-art/",
+          "page_slug": "tropical-aquarium-wall-art",
+          "title": "Tropical Aquarium Bathroom Wall Art Set of 6",
+          "listing_id": "4540243905",
+          "relation": "same-room",
+          "caption": "Tropical Aquarium Bathroom Wall Art Set of 6 - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/volcano-glass-workshop-wall-art/",
+          "page_slug": "volcano-glass-workshop-wall-art",
+          "title": "How to Style Volcano Glass Workshop Wall Art in a Creative Space",
+          "listing_id": "4539976717",
+          "relation": "same-room",
+          "caption": "How to Style Volcano Glass Workshop Wall Art in a Creative Space - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/gardening-potting-shed-wall-art/",
+          "page_slug": "gardening-potting-shed-wall-art",
+          "title": "Gardening Wall Art for a Potting Shed or Garden Room",
+          "listing_id": "4552421778",
+          "relation": "same-room",
+          "caption": "Gardening Wall Art for a Potting Shed or Garden Room - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/greenhouse-botanical-printable-wall-art/",
+          "page_slug": "greenhouse-botanical-printable-wall-art",
+          "title": "Greenhouse botanical printable wall art for plant rooms and cozy corners",
+          "listing_id": "4537322950",
+          "relation": "same-room",
+          "caption": "Greenhouse botanical printable wall art for plant rooms and cozy corners - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "outdoor-patio-rowing-lake-house",
+      "room": "outdoor patio",
+      "collection_slug": "rowing-lake-house-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/rowing-lake-house-wall-art/",
+          "page_slug": "rowing-lake-house-wall-art",
+          "title": "Rowing Lake House Wall Art: Create a Preppy Crew Gallery",
+          "listing_id": "4538128502",
+          "relation": "collection",
+          "caption": "Rowing Lake House Wall Art: Create a Preppy Crew Gallery - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/tropical-aquarium-wall-art/",
+          "page_slug": "tropical-aquarium-wall-art",
+          "title": "Tropical Aquarium Bathroom Wall Art Set of 6",
+          "listing_id": "4540243905",
+          "relation": "same-room",
+          "caption": "Tropical Aquarium Bathroom Wall Art Set of 6 - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/volcano-glass-workshop-wall-art/",
+          "page_slug": "volcano-glass-workshop-wall-art",
+          "title": "How to Style Volcano Glass Workshop Wall Art in a Creative Space",
+          "listing_id": "4539976717",
+          "relation": "same-room",
+          "caption": "How to Style Volcano Glass Workshop Wall Art in a Creative Space - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/gardening-potting-shed-wall-art/",
+          "page_slug": "gardening-potting-shed-wall-art",
+          "title": "Gardening Wall Art for a Potting Shed or Garden Room",
+          "listing_id": "4552421778",
+          "relation": "same-room",
+          "caption": "Gardening Wall Art for a Potting Shed or Garden Room - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/greenhouse-botanical-printable-wall-art/",
+          "page_slug": "greenhouse-botanical-printable-wall-art",
+          "title": "Greenhouse botanical printable wall art for plant rooms and cozy corners",
+          "listing_id": "4537322950",
+          "relation": "same-room",
+          "caption": "Greenhouse botanical printable wall art for plant rooms and cozy corners - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/high-desert-wind-turbine-wall-art/",
+          "page_slug": "high-desert-wind-turbine-wall-art",
+          "title": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery",
+          "listing_id": "4540241363",
+          "relation": "same-room",
+          "caption": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "outdoor-patio-tropical-aquarium",
+      "room": "outdoor patio",
+      "collection_slug": "tropical-aquarium-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/tropical-aquarium-wall-art/",
+          "page_slug": "tropical-aquarium-wall-art",
+          "title": "Tropical Aquarium Bathroom Wall Art Set of 6",
+          "listing_id": "4540243905",
+          "relation": "collection",
+          "caption": "Tropical Aquarium Bathroom Wall Art Set of 6 - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/volcano-glass-workshop-wall-art/",
+          "page_slug": "volcano-glass-workshop-wall-art",
+          "title": "How to Style Volcano Glass Workshop Wall Art in a Creative Space",
+          "listing_id": "4539976717",
+          "relation": "same-room",
+          "caption": "How to Style Volcano Glass Workshop Wall Art in a Creative Space - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/gardening-potting-shed-wall-art/",
+          "page_slug": "gardening-potting-shed-wall-art",
+          "title": "Gardening Wall Art for a Potting Shed or Garden Room",
+          "listing_id": "4552421778",
+          "relation": "same-room",
+          "caption": "Gardening Wall Art for a Potting Shed or Garden Room - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/greenhouse-botanical-printable-wall-art/",
+          "page_slug": "greenhouse-botanical-printable-wall-art",
+          "title": "Greenhouse botanical printable wall art for plant rooms and cozy corners",
+          "listing_id": "4537322950",
+          "relation": "same-room",
+          "caption": "Greenhouse botanical printable wall art for plant rooms and cozy corners - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/high-desert-wind-turbine-wall-art/",
+          "page_slug": "high-desert-wind-turbine-wall-art",
+          "title": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery",
+          "listing_id": "4540241363",
+          "relation": "same-room",
+          "caption": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/rowing-lake-house-wall-art/",
+          "page_slug": "rowing-lake-house-wall-art",
+          "title": "Rowing Lake House Wall Art: Create a Preppy Crew Gallery",
+          "listing_id": "4538128502",
+          "relation": "same-room",
+          "caption": "Rowing Lake House Wall Art: Create a Preppy Crew Gallery - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "outdoor-patio-volcano-glass-workshop",
+      "room": "outdoor patio",
+      "collection_slug": "volcano-glass-workshop-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/volcano-glass-workshop-wall-art/",
+          "page_slug": "volcano-glass-workshop-wall-art",
+          "title": "How to Style Volcano Glass Workshop Wall Art in a Creative Space",
+          "listing_id": "4539976717",
+          "relation": "collection",
+          "caption": "How to Style Volcano Glass Workshop Wall Art in a Creative Space - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/gardening-potting-shed-wall-art/",
+          "page_slug": "gardening-potting-shed-wall-art",
+          "title": "Gardening Wall Art for a Potting Shed or Garden Room",
+          "listing_id": "4552421778",
+          "relation": "same-room",
+          "caption": "Gardening Wall Art for a Potting Shed or Garden Room - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/greenhouse-botanical-printable-wall-art/",
+          "page_slug": "greenhouse-botanical-printable-wall-art",
+          "title": "Greenhouse botanical printable wall art for plant rooms and cozy corners",
+          "listing_id": "4537322950",
+          "relation": "same-room",
+          "caption": "Greenhouse botanical printable wall art for plant rooms and cozy corners - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/high-desert-wind-turbine-wall-art/",
+          "page_slug": "high-desert-wind-turbine-wall-art",
+          "title": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery",
+          "listing_id": "4540241363",
+          "relation": "same-room",
+          "caption": "High Desert Wind Turbine Wall Art: Build a Clean, Purposeful Gallery - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/rowing-lake-house-wall-art/",
+          "page_slug": "rowing-lake-house-wall-art",
+          "title": "Rowing Lake House Wall Art: Create a Preppy Crew Gallery",
+          "listing_id": "4538128502",
+          "relation": "same-room",
+          "caption": "Rowing Lake House Wall Art: Create a Preppy Crew Gallery - for the secondary wall or a shorter run of frames."
+        },
+        {
+          "url": "https://jtnprintable.com/tropical-aquarium-wall-art/",
+          "page_slug": "tropical-aquarium-wall-art",
+          "title": "Tropical Aquarium Bathroom Wall Art Set of 6",
+          "listing_id": "4540243905",
+          "relation": "same-room",
+          "caption": "Tropical Aquarium Bathroom Wall Art Set of 6 - to anchor the first wall while the hero set takes the second."
+        }
+      ]
+    },
+    {
+      "slug": "laundry-beach-house-bathroom",
+      "room": "laundry",
+      "collection_slug": "beach-house-bathroom-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/beach-house-bathroom-wall-art/",
+          "page_slug": "beach-house-bathroom-wall-art",
+          "title": "Beach House Bathroom Wall Art with Tropical Fish and Coral Reef Style",
+          "listing_id": "4540243905",
+          "relation": "collection",
+          "caption": "Beach House Bathroom Wall Art with Tropical Fish and Coral Reef Style - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/coastal-cottage-wall-art/",
+          "page_slug": "coastal-cottage-wall-art",
+          "title": "Coastal Cottage Wall Art for Beach Homes and Lake Houses",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Coastal Cottage Wall Art for Beach Homes and Lake Houses - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/greenhouse-botanical-printable-wall-art/",
+          "page_slug": "greenhouse-botanical-printable-wall-art",
+          "title": "Greenhouse botanical printable wall art for plant rooms and cozy corners",
+          "listing_id": "4537322950",
+          "relation": "same-room",
+          "caption": "Greenhouse botanical printable wall art for plant rooms and cozy corners - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/nordic-sauna-wall-art/",
+          "page_slug": "nordic-sauna-wall-art",
+          "title": "Nordic Sauna Wall Art for a Calm Spa Bathroom",
+          "listing_id": "4538127596",
+          "relation": "same-room",
+          "caption": "Nordic Sauna Wall Art for a Calm Spa Bathroom - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/sewing-room-wall-art-guide/",
+          "page_slug": "sewing-room-wall-art-guide",
+          "title": "How to Style Sewing Room Wall Art in a Craft or Quilting Space",
+          "listing_id": "4552420492",
+          "relation": "same-room",
+          "caption": "How to Style Sewing Room Wall Art in a Craft or Quilting Space - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "laundry-coastal-cottage",
+      "room": "laundry",
+      "collection_slug": "coastal-cottage-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/coastal-cottage-wall-art/",
+          "page_slug": "coastal-cottage-wall-art",
+          "title": "Coastal Cottage Wall Art for Beach Homes and Lake Houses",
+          "listing_id": "4537307161",
+          "relation": "collection",
+          "caption": "Coastal Cottage Wall Art for Beach Homes and Lake Houses - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/greenhouse-botanical-printable-wall-art/",
+          "page_slug": "greenhouse-botanical-printable-wall-art",
+          "title": "Greenhouse botanical printable wall art for plant rooms and cozy corners",
+          "listing_id": "4537322950",
+          "relation": "same-room",
+          "caption": "Greenhouse botanical printable wall art for plant rooms and cozy corners - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/nordic-sauna-wall-art/",
+          "page_slug": "nordic-sauna-wall-art",
+          "title": "Nordic Sauna Wall Art for a Calm Spa Bathroom",
+          "listing_id": "4538127596",
+          "relation": "same-room",
+          "caption": "Nordic Sauna Wall Art for a Calm Spa Bathroom - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/sewing-room-wall-art-guide/",
+          "page_slug": "sewing-room-wall-art-guide",
+          "title": "How to Style Sewing Room Wall Art in a Craft or Quilting Space",
+          "listing_id": "4552420492",
+          "relation": "same-room",
+          "caption": "How to Style Sewing Room Wall Art in a Craft or Quilting Space - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/beach-house-bathroom-wall-art/",
+          "page_slug": "beach-house-bathroom-wall-art",
+          "title": "Beach House Bathroom Wall Art with Tropical Fish and Coral Reef Style",
+          "listing_id": "4540243905",
+          "relation": "same-room",
+          "caption": "Beach House Bathroom Wall Art with Tropical Fish and Coral Reef Style - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "laundry-greenhouse-botanical",
+      "room": "laundry",
+      "collection_slug": "greenhouse-botanical-printable-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/greenhouse-botanical-printable-wall-art/",
+          "page_slug": "greenhouse-botanical-printable-wall-art",
+          "title": "Greenhouse botanical printable wall art for plant rooms and cozy corners",
+          "listing_id": "4537322950",
+          "relation": "collection",
+          "caption": "Greenhouse botanical printable wall art for plant rooms and cozy corners - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/nordic-sauna-wall-art/",
+          "page_slug": "nordic-sauna-wall-art",
+          "title": "Nordic Sauna Wall Art for a Calm Spa Bathroom",
+          "listing_id": "4538127596",
+          "relation": "same-room",
+          "caption": "Nordic Sauna Wall Art for a Calm Spa Bathroom - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/sewing-room-wall-art-guide/",
+          "page_slug": "sewing-room-wall-art-guide",
+          "title": "How to Style Sewing Room Wall Art in a Craft or Quilting Space",
+          "listing_id": "4552420492",
+          "relation": "same-room",
+          "caption": "How to Style Sewing Room Wall Art in a Craft or Quilting Space - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/up-north-cottage-printable-wall-art/",
+          "page_slug": "up-north-cottage-printable-wall-art",
+          "title": "Up North Cottage Wall Art for a Relaxed Lake House",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Up North Cottage Wall Art for a Relaxed Lake House - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/beach-house-bathroom-wall-art/",
+          "page_slug": "beach-house-bathroom-wall-art",
+          "title": "Beach House Bathroom Wall Art with Tropical Fish and Coral Reef Style",
+          "listing_id": "4540243905",
+          "relation": "same-room",
+          "caption": "Beach House Bathroom Wall Art with Tropical Fish and Coral Reef Style - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "laundry-nordic-sauna",
+      "room": "laundry",
+      "collection_slug": "nordic-sauna-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/nordic-sauna-wall-art/",
+          "page_slug": "nordic-sauna-wall-art",
+          "title": "Nordic Sauna Wall Art for a Calm Spa Bathroom",
+          "listing_id": "4538127596",
+          "relation": "collection",
+          "caption": "Nordic Sauna Wall Art for a Calm Spa Bathroom - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/sewing-room-wall-art-guide/",
+          "page_slug": "sewing-room-wall-art-guide",
+          "title": "How to Style Sewing Room Wall Art in a Craft or Quilting Space",
+          "listing_id": "4552420492",
+          "relation": "same-room",
+          "caption": "How to Style Sewing Room Wall Art in a Craft or Quilting Space - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/up-north-cottage-printable-wall-art/",
+          "page_slug": "up-north-cottage-printable-wall-art",
+          "title": "Up North Cottage Wall Art for a Relaxed Lake House",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Up North Cottage Wall Art for a Relaxed Lake House - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/beach-house-bathroom-wall-art/",
+          "page_slug": "beach-house-bathroom-wall-art",
+          "title": "Beach House Bathroom Wall Art with Tropical Fish and Coral Reef Style",
+          "listing_id": "4540243905",
+          "relation": "same-room",
+          "caption": "Beach House Bathroom Wall Art with Tropical Fish and Coral Reef Style - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/greenhouse-botanical-printable-wall-art/",
+          "page_slug": "greenhouse-botanical-printable-wall-art",
+          "title": "Greenhouse botanical printable wall art for plant rooms and cozy corners",
+          "listing_id": "4537322950",
+          "relation": "same-room",
+          "caption": "Greenhouse botanical printable wall art for plant rooms and cozy corners - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "laundry-sewing-room",
+      "room": "laundry",
+      "collection_slug": "sewing-room-wall-art-guide",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/sewing-room-wall-art-guide/",
+          "page_slug": "sewing-room-wall-art-guide",
+          "title": "How to Style Sewing Room Wall Art in a Craft or Quilting Space",
+          "listing_id": "4552420492",
+          "relation": "collection",
+          "caption": "How to Style Sewing Room Wall Art in a Craft or Quilting Space - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/up-north-cottage-printable-wall-art/",
+          "page_slug": "up-north-cottage-printable-wall-art",
+          "title": "Up North Cottage Wall Art for a Relaxed Lake House",
+          "listing_id": "4537307161",
+          "relation": "same-room",
+          "caption": "Up North Cottage Wall Art for a Relaxed Lake House - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/beach-house-bathroom-wall-art/",
+          "page_slug": "beach-house-bathroom-wall-art",
+          "title": "Beach House Bathroom Wall Art with Tropical Fish and Coral Reef Style",
+          "listing_id": "4540243905",
+          "relation": "same-room",
+          "caption": "Beach House Bathroom Wall Art with Tropical Fish and Coral Reef Style - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/greenhouse-botanical-printable-wall-art/",
+          "page_slug": "greenhouse-botanical-printable-wall-art",
+          "title": "Greenhouse botanical printable wall art for plant rooms and cozy corners",
+          "listing_id": "4537322950",
+          "relation": "same-room",
+          "caption": "Greenhouse botanical printable wall art for plant rooms and cozy corners - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/nordic-sauna-wall-art/",
+          "page_slug": "nordic-sauna-wall-art",
+          "title": "Nordic Sauna Wall Art for a Calm Spa Bathroom",
+          "listing_id": "4538127596",
+          "relation": "same-room",
+          "caption": "Nordic Sauna Wall Art for a Calm Spa Bathroom - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "laundry-up-north-cottage",
+      "room": "laundry",
+      "collection_slug": "up-north-cottage-printable-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/up-north-cottage-printable-wall-art/",
+          "page_slug": "up-north-cottage-printable-wall-art",
+          "title": "Up North Cottage Wall Art for a Relaxed Lake House",
+          "listing_id": "4537307161",
+          "relation": "collection",
+          "caption": "Up North Cottage Wall Art for a Relaxed Lake House - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/beach-house-bathroom-wall-art/",
+          "page_slug": "beach-house-bathroom-wall-art",
+          "title": "Beach House Bathroom Wall Art with Tropical Fish and Coral Reef Style",
+          "listing_id": "4540243905",
+          "relation": "same-room",
+          "caption": "Beach House Bathroom Wall Art with Tropical Fish and Coral Reef Style - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/greenhouse-botanical-printable-wall-art/",
+          "page_slug": "greenhouse-botanical-printable-wall-art",
+          "title": "Greenhouse botanical printable wall art for plant rooms and cozy corners",
+          "listing_id": "4537322950",
+          "relation": "same-room",
+          "caption": "Greenhouse botanical printable wall art for plant rooms and cozy corners - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/nordic-sauna-wall-art/",
+          "page_slug": "nordic-sauna-wall-art",
+          "title": "Nordic Sauna Wall Art for a Calm Spa Bathroom",
+          "listing_id": "4538127596",
+          "relation": "same-room",
+          "caption": "Nordic Sauna Wall Art for a Calm Spa Bathroom - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/sewing-room-wall-art-guide/",
+          "page_slug": "sewing-room-wall-art-guide",
+          "title": "How to Style Sewing Room Wall Art in a Craft or Quilting Space",
+          "listing_id": "4552420492",
+          "relation": "same-room",
+          "caption": "How to Style Sewing Room Wall Art in a Craft or Quilting Space - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "game-room-mahjong-game-room",
+      "room": "game room",
+      "collection_slug": "mahjong-game-room-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/mahjong-game-room-wall-art/",
+          "page_slug": "mahjong-game-room-wall-art",
+          "title": "Mahjong Game Room Wall Art Ideas",
+          "listing_id": "4537738362",
+          "relation": "collection",
+          "caption": "Mahjong Game Room Wall Art Ideas - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/minimalist-chess-game-room-wall-art/",
+          "page_slug": "minimalist-chess-game-room-wall-art",
+          "title": "Minimalist Chess Wall Art for a Modern Game Room",
+          "listing_id": "4538128448",
+          "relation": "same-room",
+          "caption": "Minimalist Chess Wall Art for a Modern Game Room - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/moody-billiards-game-room-wall-art/",
+          "page_slug": "moody-billiards-game-room-wall-art",
+          "title": "Moody Billiards Room Wall Art: Build a Focused Pool-Room Gallery",
+          "listing_id": "4538127724",
+          "relation": "same-room",
+          "caption": "Moody Billiards Room Wall Art: Build a Focused Pool-Room Gallery - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/preppy-croquet-game-room-wall-art/",
+          "page_slug": "preppy-croquet-game-room-wall-art",
+          "title": "Croquet Wall Art for a Preppy Game Room",
+          "listing_id": "4538114185",
+          "relation": "same-room",
+          "caption": "Croquet Wall Art for a Preppy Game Room - a quieter option for the wall opposite."
+        }
+      ]
+    },
+    {
+      "slug": "game-room-minimalist-chess-game-room",
+      "room": "game room",
+      "collection_slug": "minimalist-chess-game-room-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/minimalist-chess-game-room-wall-art/",
+          "page_slug": "minimalist-chess-game-room-wall-art",
+          "title": "Minimalist Chess Wall Art for a Modern Game Room",
+          "listing_id": "4538128448",
+          "relation": "collection",
+          "caption": "Minimalist Chess Wall Art for a Modern Game Room - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/moody-billiards-game-room-wall-art/",
+          "page_slug": "moody-billiards-game-room-wall-art",
+          "title": "Moody Billiards Room Wall Art: Build a Focused Pool-Room Gallery",
+          "listing_id": "4538127724",
+          "relation": "same-room",
+          "caption": "Moody Billiards Room Wall Art: Build a Focused Pool-Room Gallery - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/preppy-croquet-game-room-wall-art/",
+          "page_slug": "preppy-croquet-game-room-wall-art",
+          "title": "Croquet Wall Art for a Preppy Game Room",
+          "listing_id": "4538114185",
+          "relation": "same-room",
+          "caption": "Croquet Wall Art for a Preppy Game Room - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/preppy-mahjong-game-room-decor/",
+          "page_slug": "preppy-mahjong-game-room-decor",
+          "title": "Preppy Mahjong Game Room Decor Ideas",
+          "listing_id": "4537738362",
+          "relation": "same-room",
+          "caption": "Preppy Mahjong Game Room Decor Ideas - a quieter option for the wall opposite."
+        }
+      ]
+    },
+    {
+      "slug": "game-room-moody-billiards-game-room",
+      "room": "game room",
+      "collection_slug": "moody-billiards-game-room-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/moody-billiards-game-room-wall-art/",
+          "page_slug": "moody-billiards-game-room-wall-art",
+          "title": "Moody Billiards Room Wall Art: Build a Focused Pool-Room Gallery",
+          "listing_id": "4538127724",
+          "relation": "collection",
+          "caption": "Moody Billiards Room Wall Art: Build a Focused Pool-Room Gallery - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/preppy-croquet-game-room-wall-art/",
+          "page_slug": "preppy-croquet-game-room-wall-art",
+          "title": "Croquet Wall Art for a Preppy Game Room",
+          "listing_id": "4538114185",
+          "relation": "same-room",
+          "caption": "Croquet Wall Art for a Preppy Game Room - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/preppy-mahjong-game-room-decor/",
+          "page_slug": "preppy-mahjong-game-room-decor",
+          "title": "Preppy Mahjong Game Room Decor Ideas",
+          "listing_id": "4537738362",
+          "relation": "same-room",
+          "caption": "Preppy Mahjong Game Room Decor Ideas - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/minimalist-chess-game-room-wall-art/",
+          "page_slug": "minimalist-chess-game-room-wall-art",
+          "title": "Minimalist Chess Wall Art for a Modern Game Room",
+          "listing_id": "4538128448",
+          "relation": "same-room",
+          "caption": "Minimalist Chess Wall Art for a Modern Game Room - a quieter option for the wall opposite."
+        }
+      ]
+    },
+    {
+      "slug": "game-room-preppy-croquet",
+      "room": "game room",
+      "collection_slug": "preppy-croquet-game-room-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/preppy-croquet-game-room-wall-art/",
+          "page_slug": "preppy-croquet-game-room-wall-art",
+          "title": "Croquet Wall Art for a Preppy Game Room",
+          "listing_id": "4538114185",
+          "relation": "collection",
+          "caption": "Croquet Wall Art for a Preppy Game Room - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/preppy-mahjong-game-room-decor/",
+          "page_slug": "preppy-mahjong-game-room-decor",
+          "title": "Preppy Mahjong Game Room Decor Ideas",
+          "listing_id": "4537738362",
+          "relation": "same-room",
+          "caption": "Preppy Mahjong Game Room Decor Ideas - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/retro-bowling-game-room-wall-art/",
+          "page_slug": "retro-bowling-game-room-wall-art",
+          "title": "Retro Bowling Game Room Wall Art: Build a Playful Gallery",
+          "listing_id": "4538127724",
+          "relation": "same-room",
+          "caption": "Retro Bowling Game Room Wall Art: Build a Playful Gallery - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/minimalist-chess-game-room-wall-art/",
+          "page_slug": "minimalist-chess-game-room-wall-art",
+          "title": "Minimalist Chess Wall Art for a Modern Game Room",
+          "listing_id": "4538128448",
+          "relation": "same-room",
+          "caption": "Minimalist Chess Wall Art for a Modern Game Room - a quieter option for the wall opposite."
+        }
+      ]
+    },
+    {
+      "slug": "game-room-preppy-mahjong",
+      "room": "game room",
+      "collection_slug": "preppy-mahjong-game-room-decor",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/preppy-mahjong-game-room-decor/",
+          "page_slug": "preppy-mahjong-game-room-decor",
+          "title": "Preppy Mahjong Game Room Decor Ideas",
+          "listing_id": "4537738362",
+          "relation": "collection",
+          "caption": "Preppy Mahjong Game Room Decor Ideas - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/retro-bowling-game-room-wall-art/",
+          "page_slug": "retro-bowling-game-room-wall-art",
+          "title": "Retro Bowling Game Room Wall Art: Build a Playful Gallery",
+          "listing_id": "4538127724",
+          "relation": "same-room",
+          "caption": "Retro Bowling Game Room Wall Art: Build a Playful Gallery - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/minimalist-chess-game-room-wall-art/",
+          "page_slug": "minimalist-chess-game-room-wall-art",
+          "title": "Minimalist Chess Wall Art for a Modern Game Room",
+          "listing_id": "4538128448",
+          "relation": "same-room",
+          "caption": "Minimalist Chess Wall Art for a Modern Game Room - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/preppy-croquet-game-room-wall-art/",
+          "page_slug": "preppy-croquet-game-room-wall-art",
+          "title": "Croquet Wall Art for a Preppy Game Room",
+          "listing_id": "4538114185",
+          "relation": "same-room",
+          "caption": "Croquet Wall Art for a Preppy Game Room - a quieter option for the wall opposite."
+        }
+      ]
+    },
+    {
+      "slug": "game-room-retro-bowling",
+      "room": "game room",
+      "collection_slug": "retro-bowling-game-room-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/retro-bowling-game-room-wall-art/",
+          "page_slug": "retro-bowling-game-room-wall-art",
+          "title": "Retro Bowling Game Room Wall Art: Build a Playful Gallery",
+          "listing_id": "4538127724",
+          "relation": "collection",
+          "caption": "Retro Bowling Game Room Wall Art: Build a Playful Gallery - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/mahjong-game-room-wall-art/",
+          "page_slug": "mahjong-game-room-wall-art",
+          "title": "Mahjong Game Room Wall Art Ideas",
+          "listing_id": "4537738362",
+          "relation": "same-room",
+          "caption": "Mahjong Game Room Wall Art Ideas - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/minimalist-chess-game-room-wall-art/",
+          "page_slug": "minimalist-chess-game-room-wall-art",
+          "title": "Minimalist Chess Wall Art for a Modern Game Room",
+          "listing_id": "4538128448",
+          "relation": "same-room",
+          "caption": "Minimalist Chess Wall Art for a Modern Game Room - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/preppy-croquet-game-room-wall-art/",
+          "page_slug": "preppy-croquet-game-room-wall-art",
+          "title": "Croquet Wall Art for a Preppy Game Room",
+          "listing_id": "4538114185",
+          "relation": "same-room",
+          "caption": "Croquet Wall Art for a Preppy Game Room - a quieter option for the wall opposite."
+        }
+      ]
+    },
+    {
+      "slug": "craft-room-cottagecore-botanical",
+      "room": "craft room",
+      "collection_slug": "cottagecore-botanical-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/cottagecore-botanical-wall-art/",
+          "page_slug": "cottagecore-botanical-wall-art",
+          "title": "How to Style Cottagecore Botanical Wall Art Without Making the Room Feel Busy",
+          "listing_id": "4537322950",
+          "relation": "collection",
+          "caption": "How to Style Cottagecore Botanical Wall Art Without Making the Room Feel Busy - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/equestrian-tack-room-wall-art/",
+          "page_slug": "equestrian-tack-room-wall-art",
+          "title": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme",
+          "listing_id": "4537306563",
+          "relation": "same-room",
+          "caption": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/gardening-potting-shed-wall-art/",
+          "page_slug": "gardening-potting-shed-wall-art",
+          "title": "Gardening Wall Art for a Potting Shed or Garden Room",
+          "listing_id": "4552421778",
+          "relation": "same-room",
+          "caption": "Gardening Wall Art for a Potting Shed or Garden Room - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/sewing-room-wall-art-guide/",
+          "page_slug": "sewing-room-wall-art-guide",
+          "title": "How to Style Sewing Room Wall Art in a Craft or Quilting Space",
+          "listing_id": "4552420492",
+          "relation": "same-room",
+          "caption": "How to Style Sewing Room Wall Art in a Craft or Quilting Space - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/vintage-mushroom-botanical-wall-art/",
+          "page_slug": "vintage-mushroom-botanical-wall-art",
+          "title": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall",
+          "listing_id": "4537320062",
+          "relation": "same-room",
+          "caption": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "craft-room-equestrian-tack-room",
+      "room": "craft room",
+      "collection_slug": "equestrian-tack-room-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/equestrian-tack-room-wall-art/",
+          "page_slug": "equestrian-tack-room-wall-art",
+          "title": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme",
+          "listing_id": "4537306563",
+          "relation": "collection",
+          "caption": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/gardening-potting-shed-wall-art/",
+          "page_slug": "gardening-potting-shed-wall-art",
+          "title": "Gardening Wall Art for a Potting Shed or Garden Room",
+          "listing_id": "4552421778",
+          "relation": "same-room",
+          "caption": "Gardening Wall Art for a Potting Shed or Garden Room - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/greenhouse-botanical-printable-wall-art/",
+          "page_slug": "greenhouse-botanical-printable-wall-art",
+          "title": "Greenhouse botanical printable wall art for plant rooms and cozy corners",
+          "listing_id": "4537322950",
+          "relation": "same-room",
+          "caption": "Greenhouse botanical printable wall art for plant rooms and cozy corners - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/sewing-room-wall-art-guide/",
+          "page_slug": "sewing-room-wall-art-guide",
+          "title": "How to Style Sewing Room Wall Art in a Craft or Quilting Space",
+          "listing_id": "4552420492",
+          "relation": "same-room",
+          "caption": "How to Style Sewing Room Wall Art in a Craft or Quilting Space - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/vintage-mushroom-botanical-wall-art/",
+          "page_slug": "vintage-mushroom-botanical-wall-art",
+          "title": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall",
+          "listing_id": "4537320062",
+          "relation": "same-room",
+          "caption": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "craft-room-gardening-potting-shed",
+      "room": "craft room",
+      "collection_slug": "gardening-potting-shed-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/gardening-potting-shed-wall-art/",
+          "page_slug": "gardening-potting-shed-wall-art",
+          "title": "Gardening Wall Art for a Potting Shed or Garden Room",
+          "listing_id": "4552421778",
+          "relation": "collection",
+          "caption": "Gardening Wall Art for a Potting Shed or Garden Room - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/greenhouse-botanical-printable-wall-art/",
+          "page_slug": "greenhouse-botanical-printable-wall-art",
+          "title": "Greenhouse botanical printable wall art for plant rooms and cozy corners",
+          "listing_id": "4537322950",
+          "relation": "same-room",
+          "caption": "Greenhouse botanical printable wall art for plant rooms and cozy corners - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/sewing-room-wall-art-guide/",
+          "page_slug": "sewing-room-wall-art-guide",
+          "title": "How to Style Sewing Room Wall Art in a Craft or Quilting Space",
+          "listing_id": "4552420492",
+          "relation": "same-room",
+          "caption": "How to Style Sewing Room Wall Art in a Craft or Quilting Space - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/vintage-mushroom-botanical-wall-art/",
+          "page_slug": "vintage-mushroom-botanical-wall-art",
+          "title": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall",
+          "listing_id": "4537320062",
+          "relation": "same-room",
+          "caption": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/equestrian-tack-room-wall-art/",
+          "page_slug": "equestrian-tack-room-wall-art",
+          "title": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme",
+          "listing_id": "4537306563",
+          "relation": "same-room",
+          "caption": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "craft-room-greenhouse-botanical",
+      "room": "craft room",
+      "collection_slug": "greenhouse-botanical-printable-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/greenhouse-botanical-printable-wall-art/",
+          "page_slug": "greenhouse-botanical-printable-wall-art",
+          "title": "Greenhouse botanical printable wall art for plant rooms and cozy corners",
+          "listing_id": "4537322950",
+          "relation": "collection",
+          "caption": "Greenhouse botanical printable wall art for plant rooms and cozy corners - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/sewing-room-wall-art-guide/",
+          "page_slug": "sewing-room-wall-art-guide",
+          "title": "How to Style Sewing Room Wall Art in a Craft or Quilting Space",
+          "listing_id": "4552420492",
+          "relation": "same-room",
+          "caption": "How to Style Sewing Room Wall Art in a Craft or Quilting Space - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/vintage-mushroom-botanical-wall-art/",
+          "page_slug": "vintage-mushroom-botanical-wall-art",
+          "title": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall",
+          "listing_id": "4537320062",
+          "relation": "same-room",
+          "caption": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/equestrian-tack-room-wall-art/",
+          "page_slug": "equestrian-tack-room-wall-art",
+          "title": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme",
+          "listing_id": "4537306563",
+          "relation": "same-room",
+          "caption": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/gardening-potting-shed-wall-art/",
+          "page_slug": "gardening-potting-shed-wall-art",
+          "title": "Gardening Wall Art for a Potting Shed or Garden Room",
+          "listing_id": "4552421778",
+          "relation": "same-room",
+          "caption": "Gardening Wall Art for a Potting Shed or Garden Room - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "craft-room-sewing-room",
+      "room": "craft room",
+      "collection_slug": "sewing-room-wall-art-guide",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/sewing-room-wall-art-guide/",
+          "page_slug": "sewing-room-wall-art-guide",
+          "title": "How to Style Sewing Room Wall Art in a Craft or Quilting Space",
+          "listing_id": "4552420492",
+          "relation": "collection",
+          "caption": "How to Style Sewing Room Wall Art in a Craft or Quilting Space - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/vintage-mushroom-botanical-wall-art/",
+          "page_slug": "vintage-mushroom-botanical-wall-art",
+          "title": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall",
+          "listing_id": "4537320062",
+          "relation": "same-room",
+          "caption": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/cottagecore-botanical-wall-art/",
+          "page_slug": "cottagecore-botanical-wall-art",
+          "title": "How to Style Cottagecore Botanical Wall Art Without Making the Room Feel Busy",
+          "listing_id": "4537322950",
+          "relation": "same-room",
+          "caption": "How to Style Cottagecore Botanical Wall Art Without Making the Room Feel Busy - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/equestrian-tack-room-wall-art/",
+          "page_slug": "equestrian-tack-room-wall-art",
+          "title": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme",
+          "listing_id": "4537306563",
+          "relation": "same-room",
+          "caption": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/gardening-potting-shed-wall-art/",
+          "page_slug": "gardening-potting-shed-wall-art",
+          "title": "Gardening Wall Art for a Potting Shed or Garden Room",
+          "listing_id": "4552421778",
+          "relation": "same-room",
+          "caption": "Gardening Wall Art for a Potting Shed or Garden Room - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    },
+    {
+      "slug": "craft-room-vintage-mushroom-botanical",
+      "room": "craft room",
+      "collection_slug": "vintage-mushroom-botanical-wall-art",
+      "products": [
+        {
+          "url": "https://jtnprintable.com/vintage-mushroom-botanical-wall-art/",
+          "page_slug": "vintage-mushroom-botanical-wall-art",
+          "title": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall",
+          "listing_id": "4537320062",
+          "relation": "collection",
+          "caption": "Vintage Mushroom Botanical Prints: Build a Woodland Fungi Gallery Wall - the set this guide is built around."
+        },
+        {
+          "url": "https://jtnprintable.com/cottagecore-botanical-wall-art/",
+          "page_slug": "cottagecore-botanical-wall-art",
+          "title": "How to Style Cottagecore Botanical Wall Art Without Making the Room Feel Busy",
+          "listing_id": "4537322950",
+          "relation": "same-room",
+          "caption": "How to Style Cottagecore Botanical Wall Art Without Making the Room Feel Busy - same room, different subject - pairs with the hero set without repeating the motif."
+        },
+        {
+          "url": "https://jtnprintable.com/equestrian-tack-room-wall-art/",
+          "page_slug": "equestrian-tack-room-wall-art",
+          "title": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme",
+          "listing_id": "4537306563",
+          "relation": "same-room",
+          "caption": "How to Style Equestrian Tack Room Wall Art Without Overdoing the Theme - a darker wall to balance the lighter pieces."
+        },
+        {
+          "url": "https://jtnprintable.com/gardening-potting-shed-wall-art/",
+          "page_slug": "gardening-potting-shed-wall-art",
+          "title": "Gardening Wall Art for a Potting Shed or Garden Room",
+          "listing_id": "4552421778",
+          "relation": "same-room",
+          "caption": "Gardening Wall Art for a Potting Shed or Garden Room - a quieter option for the wall opposite."
+        },
+        {
+          "url": "https://jtnprintable.com/sewing-room-wall-art-guide/",
+          "page_slug": "sewing-room-wall-art-guide",
+          "title": "How to Style Sewing Room Wall Art in a Craft or Quilting Space",
+          "listing_id": "4552420492",
+          "relation": "same-room",
+          "caption": "How to Style Sewing Room Wall Art in a Craft or Quilting Space - for the secondary wall or a shorter run of frames."
+        }
+      ]
+    }
+  ]
+}
