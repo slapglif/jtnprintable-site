@@ -1,0 +1,4 @@
+{
+  "ga4_measurement_id": "",
+  "_note": "The one place the GA4 Measurement ID lives. Empty = tag off everywhere. Set it to G-XXXXXXXXXX, run `python scripts/ga4_tag.py --apply`, then `--check` and `--verify-live`."
+}

@@ -29,7 +29,11 @@ CATALOGUE = os.path.join(ROOT, "llms.txt")
 UTM = {"utm_source": "jtnprintable_site", "utm_medium": "organic",
        "utm_campaign": "100k_etsy_visitors"}
 
-HEAD = ('<!doctype html><html lang="en"><head><meta charset="utf-8">'
+# The GA4 tag rides in the shared head so a regenerated guide page cannot drop it.
+from ga4_tag import measurement_id, snippet  # noqa: E402  (same directory, stdlib only)
+GA4_TAG = snippet(measurement_id())
+
+HEAD = ('<!doctype html><html lang="en"><head>' + GA4_TAG + '<meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width,initial-scale=1">')
 FOOT = ('<footer class="footer">JTN Printable &mdash; buyer guides for JTNPrintableCo '
         'digital wall art.</footer></body></html>')
