@@ -296,6 +296,15 @@ def run(selftest=False):
             else:
                 status, body, route = fetch(engine, q)
             urls = parse(engine, body) if status == "OK" else []
+            # A jar that already met a captcha answers later site: queries with a
+            # results-less "did not match any documents" page. That is a poisoned
+            # session, not an empty index (measured 2026-12-31: the same query got
+            # 10 of our URLs seconds later in a fresh jar), so re-ask exactly once
+            # in a new jar - a genuine zero answers the same way twice.
+            if not selftest and not urls and route == "browser":
+                CAMOFOX["user"] = "idx-" + datetime.now().strftime("%Y%m%d%H%M%S%f")
+                status, body, route = fetch(engine, q)
+                urls = parse(engine, body) if status == "OK" else []
             if status == "OK":
                 status, mine = classify(q, urls, trusted[engine])
             else:
