@@ -39,7 +39,25 @@ GA4_TAG = snippet(measurement_id())
 HEAD = ('<!doctype html><html lang="en"><head>' + GA4_TAG + '<meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width,initial-scale=1">')
 FOOT = ('<footer class="footer">JTN Printable &mdash; buyer guides for JTNPrintableCo '
-        'digital wall art.</footer></body></html>')
+        'digital wall art.</footer>%s</body></html>')
+# One hit per page view. GET /px is served by the Hermes origin: jtnprintable.com is static
+# GitHub Pages, which cannot answer a server-side path. The tag is built from the visitor's own
+# location, so the page path AND any utm_* the visit arrived with reach the log; the noscript
+# form keeps the hit when JS is off. No cookie, no third party, nothing that blocks render.
+PIXEL_HOST = "https://hermes.agentswith.agency"
+
+
+def pixel(page_url):
+    return ('<noscript><img src="%s/px?p=%s" width="1" height="1" '
+            'style="position:absolute;left:-9999px" alt="" loading="eager" decoding="async">'
+            '</noscript><script>(function(){var q=new URLSearchParams(location.search),'
+            'u="%s/px?p="+encodeURIComponent(location.pathname);'
+            '["utm_source","utm_medium","utm_campaign"].forEach(function(k){var v=q.get(k);'
+            'if(v)u+="&"+k+"="+encodeURIComponent(v)});'
+            'if(q.get("utm_source"))u+="&s="+encodeURIComponent(q.get("utm_source"));'
+            'var i=new Image(1,1);i.alt="";i.style.cssText="position:absolute;left:-9999px";'
+            'i.src=u;document.body.appendChild(i)})()</script>'
+            % (PIXEL_HOST, urlsplit(page_url).path, PIXEL_HOST))
 NOTICE = ('<p class="notice">Digital download only. Etsy handles checkout and file delivery. '
           'No physical product is shipped.</p>')
 MIN_PRODUCTS, MAX_PRODUCTS = 3, 6
@@ -219,7 +237,7 @@ def render_guide(entry, coll, catalogue, room_guides, products):
                  % (esc(own["image"]), esc(own["image_alt"] or entry["title"]),
                     esc(own["image"])))
     head += '<link rel="stylesheet" href="%sstyles.css">%s</head>' % (prefix, crumbs_ld(ld_items))
-    return head + "<body>" + header(prefix) + body + FOOT
+    return head + "<body>" + header(prefix) + body + FOOT % pixel(page_url)
 
 
 def page_shell(title, meta, page_url, prefix, trail_items, ld_items, body, og_type):
@@ -232,7 +250,7 @@ def page_shell(title, meta, page_url, prefix, trail_items, ld_items, body, og_ty
             "<meta property=\"og:url\" content=\"%s\">"
             % (esc(title), esc(meta), page_url, og_type, esc(title), esc(meta), page_url))
     head += '<link rel="stylesheet" href="%sstyles.css">%s</head>' % (prefix, crumbs_ld(ld_items))
-    return head + "<body>" + header(prefix) + body + FOOT
+    return head + "<body>" + header(prefix) + body + FOOT % pixel(page_url)
 
 
 def render_room(room, entries, coll, catalogue, products, all_rooms):
@@ -326,7 +344,7 @@ def render_hub(room_guides, articles):
             "<meta property=\"og:url\" content=\"%s\">"
             "<link rel=\"stylesheet\" href=\"%sstyles.css\">%s</head>"
             % (page_url, page_url, prefix, crumbs_ld([("Home", SITE + "/"), ("Guides", page_url)])))
-    return head + "<body>" + header(prefix) + body + FOOT
+    return head + "<body>" + header(prefix) + body + FOOT % pixel(page_url)
 
 
 def render_all():
