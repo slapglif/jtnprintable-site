@@ -18,7 +18,7 @@ import json
 import os
 import re
 import sys
-from urllib.parse import urlsplit, urlencode, urlunsplit
+from urllib.parse import urlsplit, urlencode, urlunsplit, parse_qsl
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://jtnprintable.com"
@@ -26,8 +26,9 @@ DATA = os.path.join(ROOT, "data", "guides", "room-collection-guides.json")
 PRODUCT_MAP = os.path.join(ROOT, "data", "guides", "room-collection-product-map.json")
 ARTICLES = os.path.join(ROOT, "data", "guides", "print-and-hang-guides.json")
 CATALOGUE = os.path.join(ROOT, "llms.txt")
-UTM = {"utm_source": "jtnprintable_site", "utm_medium": "organic",
-       "utm_campaign": "100k_etsy_visitors"}
+# Guide cards link straight to Etsy, so Etsy Shop Stats' "Direct and referral" line is
+# attributable to the guide page the visit came from.
+UTM = {"utm_source": "jtnprintable", "utm_medium": "guide"}
 
 # The GA4 tag rides in the shared head so a regenerated guide page cannot drop it.
 from ga4_tag import measurement_id, snippet  # noqa: E402  (same directory, stdlib only)
@@ -118,14 +119,13 @@ def make_products(page_slugs, coll):
 
 
 
-def etsy_link(url, content):
-    """Add the site's four UTM tags, keeping any the catalogue URL already carries."""
+def etsy_link(url, campaign):
+    """Add this guide page's UTM tags, keeping any query the catalogue URL already carries."""
     parts = urlsplit(url)
-    q = dict(re.findall(r"([^=&]+)=([^&]*)", parts.query))
+    q = dict(parse_qsl(parts.query))
     q.setdefault("utm_source", UTM["utm_source"])
     q.setdefault("utm_medium", UTM["utm_medium"])
-    q.setdefault("utm_campaign", UTM["utm_campaign"])
-    q.setdefault("utm_content", content)
+    q.setdefault("utm_campaign", campaign)
     return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(q), parts.fragment))
 
 
@@ -159,14 +159,15 @@ def header(prefix):
             % (prefix, prefix, prefix, prefix))
 
 
-def product_card(product, pages, catalogue, prefix):
+def product_card(product, pages, catalogue, prefix, campaign):
     page = pages[product["page_slug"]]
-    price = catalogue.get(product["listing_id"] or "")
+    row = catalogue.get(product["listing_id"] or "")
     src = (page["image"] or "").replace(SITE + "/", "", 1)
-    meta = ('<p><strong>%s</strong> on Etsy</p>' % esc(price["price"])) if price else ""
+    meta = ('<p><strong>%s</strong> on Etsy</p>' % esc(row["price"])) if row else ""
     own = product.get("relation") == "collection"
     tag = '<p class="eyebrow">This guide&rsquo;s collection</p>' if own else ""
-    href = "%s%s/" % (prefix, product["page_slug"])
+    # Etsy handles checkout, so the card goes straight to the listing, tagged for Shop Stats.
+    href = etsy_link(row["url"], campaign) if row else "%s%s/" % (prefix, product["page_slug"])
     return ('<div class="card"><a href="%s"><img loading="lazy" decoding="async" src="%s%s" '
             'alt="%s" width="1000" height="1500"></a><div>%s<h3><a href="%s">%s</a></h3>'
             '<p>%s</p>%s</div></div>'
@@ -186,7 +187,7 @@ def render_guide(entry, coll, catalogue, room_guides, products):
                 (entry["room"].capitalize(), SITE + "/" + room_anchor),
                 (entry["collection"], SITE + entry["collection_url"]),
                 (entry["title"], page_url)]
-    cards = "".join(product_card(p, coll, catalogue, prefix) for p in products)
+    cards = "".join(product_card(p, coll, catalogue, prefix, slug) for p in products)
     siblings = "".join('<li><a href="../%s/">%s</a></li>' % (g["slug"], esc(g["title"]))
                        for g in room_guides if g["slug"] != slug)
     body = ("<main><article class=\"prose\">%s<p class=\"eyebrow\">%s &middot; %s</p><h1>%s</h1>"
@@ -244,7 +245,7 @@ def render_room(room, entries, coll, catalogue, products, all_rooms):
              "where the frames go, which pieces to choose, and how to hang them. Read the guide "
              "first, then open the set it is about."
              % (len(entries), room))
-    cards = "".join(product_card(p, coll, catalogue, prefix) for p in products)
+    cards = "".join(product_card(p, coll, catalogue, prefix, slug) for p in products)
     guides = "".join('<li><a href="../%s/">%s</a></li>' % (g["slug"], esc(g["title"]))
                      for g in entries)
     others = "".join('<li><a href="../%s/">%s</a></li>' % (room_slug(r), esc(r.capitalize()))
@@ -267,7 +268,7 @@ def render_article(entry, coll, catalogue, products, siblings):
     """One page per print-and-hang guide, rendered from data/guides/print-and-hang-guides.json."""
     slug, prefix = entry["slug"], rel_prefix(2)
     page_url = "%s/guides/%s/" % (SITE, slug)
-    cards = "".join(product_card(p, coll, catalogue, prefix) for p in products)
+    cards = "".join(product_card(p, coll, catalogue, prefix, slug) for p in products)
     sections = "".join("<h2>%s</h2>%s" % (esc(s["h2"]),
                                          "".join("<p>%s</p>" % esc(p) for p in s["paragraphs"]))
                        for s in entry["sections"])
