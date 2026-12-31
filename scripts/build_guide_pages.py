@@ -27,8 +27,10 @@ PRODUCT_MAP = os.path.join(ROOT, "data", "guides", "room-collection-product-map.
 ARTICLES = os.path.join(ROOT, "data", "guides", "print-and-hang-guides.json")
 CATALOGUE = os.path.join(ROOT, "llms.txt")
 # Guide cards link straight to Etsy, so Etsy Shop Stats' "Direct and referral" line is
-# attributable to the guide page the visit came from.
-UTM = {"utm_source": "jtnprintable", "utm_medium": "guide"}
+# attributable to the guide page the visit came from. The campaign is one shared value so
+# Etsy's report rolls up per channel; the page slug rides in utm_content for per-page detail.
+UTM = {"utm_source": "jtnprintable", "utm_medium": "guide",
+       "utm_campaign": "guide_placements_2026"}
 
 # The GA4 tag rides in the shared head so a regenerated guide page cannot drop it.
 from ga4_tag import measurement_id, snippet  # noqa: E402  (same directory, stdlib only)
@@ -125,7 +127,8 @@ def etsy_link(url, campaign):
     q = dict(parse_qsl(parts.query))
     q.setdefault("utm_source", UTM["utm_source"])
     q.setdefault("utm_medium", UTM["utm_medium"])
-    q.setdefault("utm_campaign", campaign)
+    q.setdefault("utm_campaign", UTM["utm_campaign"])
+    q.setdefault("utm_content", campaign)
     return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(q), parts.fragment))
 
 
