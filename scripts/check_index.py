@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check whether Bing and Google return our own URLs for site:/brand queries.
 
-Usage:  python3 scripts/check_index.py [--selftest]
+Usage:  python3 scripts/check_index.py [--selftest | --measure [--rung N] | --via harness]
 
 Measured through a real browser session: plain HTTP gets Google's JS shell and
 Bing's decoy pages, so http responses are only trusted when they carry result
@@ -400,6 +400,67 @@ def selftest():
             assert m["indexed_pages"] == 1 and m["answered"] is True, m
         finally:
             LADDER, negative_control = saved_l, saved_c
+        # --via harness: an answered rung gives an int count and a source label;
+        # an all-blocked ladder gives NO count key at all and a non-zero exit.
+        import contextlib
+        import io
+
+        def via():
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                rc = harness_mode("jtnprintable.com")
+            return rc, json.loads(buf.getvalue())
+
+        ok = lambda h, u: [_rec("fx", 1, ["https://jtnprintable.com/a"], u, "OK", True)]
+        dead = lambda h, u: [_rec("fx", 1, [], u, "BLOCKED:HTTP429", False)]
+        zero_control = {"host": NEG_CONTROL_HOST, "per_engine": {}, "count": 0,
+                        "queried": [], "records": []}
+        saved = LADDER, negative_control
+        try:
+            negative_control, LADDER = (lambda: zero_control), ((1, ok),)
+            rc, out = via()
+            assert rc == 0 and out["indexed_pages"] == 1 and out["rung"] == 1, (rc, out)
+            assert out["source"] == "harness-web_search:rung1:fx", out["source"]
+            assert out["control_count"] == 0 and isinstance(out["indexed_pages"], int), out
+            # A zero from a usable engine is a measurement: still exit 0, int kept.
+            LADDER = ((1, lambda h, u: [_rec("fx", 1, [], u, "OK:HTTP200 returned=0", True)]),)
+            rc, out = via()
+            assert rc == 0 and out["indexed_pages"] == 0, (rc, out)
+            # Nothing answered: no count key, never a null and never a string.
+            LADDER = ((1, dead),)
+            rc, out = via()
+            assert rc == 2 and "indexed_pages" not in out, (rc, out)
+            assert out["not_usable"] == ["fx"] and "no rung answered" in out["error"], out
+            # A positive negative control invalidates the run even if a rung answered.
+            negative_control = lambda: dict(zero_control, per_engine={"fx": 1}, count=1)
+            LADDER = ((1, ok),)
+            rc, out = via()
+            assert rc == 2 and "negative control" in out["error"], (rc, out)
+        finally:
+            LADDER, negative_control = saved
+        # Rung 1 walks the harness keyless ring: a refusing vendor is skipped and
+        # not re-probed within the run; the next one answers and both are recorded.
+        global RING1, _DEAD
+        saved_r1, saved_dead = RING1, dict(_DEAD)
+        calls = []
+
+        def _refuse(h, n):
+            calls.append("refuse")
+            return None, "BLOCKED:HTTP429"
+
+        def _answer(h, n):
+            calls.append("answer")
+            return ["https://jtnprintable.com/a"], "OK:HTTP200 returned=1"
+
+        try:
+            RING1 = (("dead", _refuse), ("live", _answer))
+            recs = rung1_harness("jtnprintable.com", ["https://jtnprintable.com/a"])
+            assert [(r["engine"], r["count"], r["usable"]) for r in recs] == \
+                [("dead", 0, False), ("live", 1, True)], recs
+            rung1_harness("jtnprintable.com", [])
+            assert calls == ["refuse", "answer", "answer"], calls
+        finally:
+            RING1, _DEAD = saved_r1, saved_dead
         print("selftest PASS")
         return 0
     except AssertionError as e:
@@ -431,10 +492,11 @@ HTML_ENGINES = {
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
-def _req(url, data=None, timeout=60):
+def _req(url, data=None, timeout=60, headers=None):
     """(status, body). transport failures come back as status 'ERROR:<Exc>'."""
     hdr = {"User-Agent": UA, "Accept": "application/json, text/html",
            "Accept-Language": "en-US,en;q=0.9"}
+    hdr.update(headers or {})
     body = None
     if data is not None:
         body = json.dumps(data).encode()
@@ -473,26 +535,69 @@ def target_urls(path=None):
         return []
 
 
-def rung1_harness(host, urls, limit=100):
-    """Rung 1: the harness web_search backend (keyless Firecrawl /v2/search)."""
+KEENABLE_SEARCH = "https://api.keenable.ai/v1/search/public"
+# Rung 1 IS the harness web_search, and the harness resolves that to a RING of
+# keyless vendors, not one vendor (agent/web_search_registry._KEYLESS_PREFERENCE
+# = exa, parallel, firecrawl, keenable). Measured 2026-12-31: the tool itself
+# answered served_by=keenable minutes after firecrawl's free tier 429'd with
+# retry_after=68917 (19h), so a rung 1 pinned to firecrawl alone reports a block
+# while the harness can still measure. exa and parallel are deliberately NOT in
+# this ring: both answer 200 while DROPPING the site: operator (exa says so in
+# its own payload), so an exact-host filter would turn their off-host results
+# into a manufactured 0 - the one defect this ladder exists to prevent.
+def _firecrawl_site(host, limit):
     status, body = _req(FIRECRAWL_SEARCH, {"query": "site:" + host, "limit": limit})
-    if status != 200 or "BLOCKED:decoy-serp" in body:
+    if status != 200:
         # surface the keyless-quota wake time so a blocked run is explainable
         try:
             wait = json.loads(body).get("retry_after_seconds")
         except (ValueError, AttributeError):
             wait = None
-        return [_rec("firecrawl-keyless", 1, [], urls,
-                     "BLOCKED:HTTP%s%s" % (status, " retry_after=%ss" % wait if wait else ""),
-                     False)]
+        return None, "BLOCKED:HTTP%s%s" % (status, " retry_after=%ss" % wait if wait else "")
     try:
         web = (json.loads(body).get("data") or {}).get("web") or []
     except ValueError:
-        return [_rec("firecrawl-keyless", 1, [], urls, "BLOCKED:unparseable", False)]
-    found = [w.get("url") or "" for w in web
-             if _key(w.get("url") or "")[0] == host.lower()]
-    return [_rec("firecrawl-keyless", 1, found, urls,
-                 "OK:HTTP200 returned=%d" % len(web), True)]
+        return None, "BLOCKED:unparseable"
+    return ([w.get("url") or "" for w in web
+             if _key(w.get("url") or "")[0] == host.lower()],
+            "OK:HTTP200 returned=%d" % len(web))
+
+
+def _keenable_site(host, limit):
+    # max_results is 1..50 at the vendor, so a full page of 50 is a FLOOR.
+    n = max(1, min(int(limit), 50))
+    status, body = _req(KEENABLE_SEARCH, {"query": "site:" + host, "max_results": n},
+                        headers={"X-Keenable-Title": "hermes-agent"})
+    if status != 200:
+        return None, "BLOCKED:HTTP%s" % status
+    try:
+        rows = json.loads(body).get("results") or []
+    except ValueError:
+        return None, "BLOCKED:unparseable"
+    return ([r.get("url") or "" for r in rows
+             if _key(r.get("url") or "")[0] == host.lower()],
+            "OK:HTTP200 returned=%d%s" % (len(rows),
+                                          " (vendor cap 50: floor)" if len(rows) >= n else ""))
+
+
+RING1 = (("firecrawl-keyless", _firecrawl_site), ("keenable", _keenable_site))
+_DEAD = {}  # vendor -> refusal status this run: a walled tier is never re-probed
+
+
+def rung1_harness(host, urls, limit=100):
+    """Rung 1: the harness web_search ring; the first vendor that answers counts."""
+    recs = []
+    for name, probe in RING1:
+        if name in _DEAD:
+            recs.append(_rec(name, 1, [], urls, _DEAD[name], False))
+            continue
+        found, status = probe(host, limit)
+        if found is None:
+            _DEAD[name] = status
+        recs.append(_rec(name, 1, found or [], urls, status, found is not None))
+        if found is not None:
+            break
+    return recs
 
 
 def rung2_indexnow(host, urls):
@@ -629,9 +734,55 @@ def measure(host=TARGET_HOST, urls=None, force_rung=None):
             "records": records}
 
 
+# Rung 1 IS the harness web_search path, and that path is a ring of keyless
+# vendors - so the ledger label names the rung AND the vendor that answered.
+# A stable 'harness-web_search:rung1' prefix keeps the rung comparable week to
+# week while the vendor suffix keeps a vendor switch from reading as the site's
+# index growing (2 today from keenable vs 26 from firecrawl is recall, not rank).
+RUNG_LABEL = {1: "harness-web_search"}
+
+
+def harness_mode(host=TARGET_HOST):
+    """--via harness: one JSON object, no other context needed to consume it.
+
+    indexed_pages is an int whenever the key is present. A run where no site:
+    rung answered has measured NOTHING, so it exits non-zero and carries no
+    count at all - a block is not a zero (see the ladder's own rule), and a
+    null or a 'BLOCKED:...' string in that column is what this card removes.
+    """
+    m = measure(host)
+    blocked = sorted({r["engine"] for r in m["records"] if not r["usable"]})
+    if m["control_broken"] or not m["answered"]:
+        print(json.dumps({
+            "host": m["host"], "answered": False,
+            "error": ("negative control returned %d - every count in this run is untrustworthy"
+                      % m["control_count"]) if m["control_broken"]
+                     else "no rung answered: %s" % (", ".join(blocked) or "no engine reached"),
+            "per_engine": m["per_engine"], "not_usable": blocked,
+            "control_count": int(m["control_count"])}, indent=2))
+        return 2
+    print(json.dumps({
+        "host": m["host"], "urls_measured": m["urls"],
+        "rung": int(m["rung"]), "engine": m["engine"],
+        "indexed_pages": int(m["indexed_pages"]),
+        "source": ":".join(filter(None, [RUNG_LABEL.get(m["rung"]),
+                                         "rung%d" % m["rung"], m["engine"]])),
+        "per_engine": m["per_engine"],
+        "per_url": m["title_hits"],  # rung 4's map; {} when the title rung did not run
+        "not_usable": blocked,       # a walled engine's 0 in per_engine is not an index zero
+        "control_count": int(m["control_count"])}, indent=2))
+    return 0
+
+
 if __name__ == "__main__":
     if "--selftest" in sys.argv:
         sys.exit(selftest())
+    if "--via" in sys.argv:
+        i = sys.argv.index("--via") + 1
+        via = sys.argv[i] if len(sys.argv) > i else ""
+        if via != "harness":
+            sys.exit("unknown --via mode %r - only 'harness'" % via)
+        sys.exit(harness_mode())
     if "--measure" in sys.argv:
         force = None
         if "--rung" in sys.argv:
