@@ -12,6 +12,7 @@ BLOCKED, never as 0.
 import base64
 import html
 import json
+import os
 import re
 import sys
 import time
@@ -380,7 +381,204 @@ def selftest():
         return 1
 
 
+# --- index measurement ladder -------------------------------------------------
+# The site: probes above are answered by a decoy SERP from this host, so
+# indexed_pages stayed unmeasurable. Each rung below is an INDEPENDENT access
+# path; every rung returns integer counts (0 is a measurement, never null) and
+# names its engine, so a ledger row can record which rung answered. Scope is
+# counts only: a URL returned here is not a claim about its ranking position.
+TARGET_HOST = "jtnprintable.com"
+# Keyless Firecrawl REST - the backend the harness web_search tool itself falls
+# back to when its configured provider cannot answer client-side (a tool call on
+# 2026-12-31 carried served_by=firecrawl). No auth, and no google/bing SERP.
+FIRECRAWL_SEARCH = "https://api.firecrawl.dev/v2/search"
+INDEXNOW = "https://api.indexnow.org/indexnow"
+INDEXNOW_KEY = "c7d68d8ddbf114ba1682f6b178866211"
+HTML_ENGINES = {
+    "duckduckgo": ("https://html.duckduckgo.com/html/?q={q}",
+                   r'result__a[^>]+href="([^"]+)"'),
+    "startpage": ("https://www.startpage.com/sp/search?query={q}",
+                  r'class="[^"]*(?:result-link|w-gl__result-title)[^"]*"[^>]+href="([^"]+)"'),
+}
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def _req(url, data=None, timeout=60):
+    """(status, body). transport failures come back as status 'ERROR:<Exc>'."""
+    hdr = {"User-Agent": UA, "Accept": "application/json, text/html",
+           "Accept-Language": "en-US,en;q=0.9"}
+    body = None
+    if data is not None:
+        body = json.dumps(data).encode()
+        hdr["Content-Type"] = "application/json"
+    req = urllib.request.Request(url, data=body, headers=hdr)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.status, r.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        return e.code, (e.read().decode("utf-8", "replace") if e.fp else "")
+    except Exception as e:  # noqa: BLE001 - timeouts/DNS/TLS are unreachable, not zero
+        return "ERROR:" + type(e).__name__, ""
+
+
+def _key(url):
+    """Host+path with the trailing slash dropped: the identity a count compares."""
+    p = urllib.parse.urlsplit(url)
+    return ((p.hostname or "").lower(), p.path.rstrip("/"))
+
+
+def _rec(engine, rung, found, urls, status, usable):
+    """One adapter's result. count is always an int; usable means 'engine answered'."""
+    keys = {_key(u) for u in found}
+    return {"engine": engine, "rung": int(rung), "count": int(len(keys)),
+            "per_url_hits": {u: _key(u) in keys for u in urls},
+            "status": status, "usable": bool(usable)}
+
+
+def target_urls(path=None):
+    """The canonical URL set being measured: indexnow-urls.txt, else sitemap locs."""
+    path = path or os.path.join(REPO_ROOT, "indexnow-urls.txt")
+    try:
+        with open(path, encoding="utf-8") as f:
+            return [ln.strip() for ln in f if ln.strip().startswith("http")]
+    except OSError:
+        return []
+
+
+def rung1_harness(host, urls, limit=100):
+    """Rung 1: the harness web_search backend (keyless Firecrawl /v2/search)."""
+    status, body = _req(FIRECRAWL_SEARCH, {"query": "site:" + host, "limit": limit})
+    if status != 200 or "BLOCKED:decoy-serp" in body:
+        return [_rec("firecrawl-keyless", 1, [], urls, "BLOCKED:HTTP%s" % status, False)]
+    try:
+        web = (json.loads(body).get("data") or {}).get("web") or []
+    except ValueError:
+        return [_rec("firecrawl-keyless", 1, [], urls, "BLOCKED:unparseable", False)]
+    found = [w.get("url") or "" for w in web
+             if _key(w.get("url") or "")[0] == host.lower()]
+    return [_rec("firecrawl-keyless", 1, found, urls,
+                 "OK:HTTP200 returned=%d" % len(web), True)]
+
+
+def rung2_indexnow(host, urls):
+    """Rung 2: IndexNow key-file + submit-echo. Engine STATUS only, never a count."""
+    ks, kb = _req("https://%s/%s.txt" % (host, INDEXNOW_KEY))
+    target = urllib.parse.quote(urls[0], safe="") if urls else urllib.parse.quote("https://" + host + "/", safe="")
+    es, _ = _req("%s?url=%s&key=%s" % (INDEXNOW, target, INDEXNOW_KEY))
+    status = "STATUS keyfile=%s key_match=%s submit_echo=%s" % (ks, kb.strip() == INDEXNOW_KEY, es)
+    return [_rec("indexnow", 2, [], urls, status, False)]
+
+
+def rung3_html_engines(host, urls):
+    """Rung 3: DuckDuckGo html + Startpage, exact-host matches only."""
+    out = []
+    for name, (tpl, pat) in HTML_ENGINES.items():
+        status, body = _req(tpl.format(q=urllib.parse.quote("site:" + host)))
+        if status != 200:
+            # DuckDuckGo answers its bot wall with 202, not a 4xx.
+            kind = "BLOCKED:bot-wall" if status == 202 else "ERROR:HTTP%s" % status
+            out.append(_rec(name, 3, [], urls, kind, False))
+            continue
+        if "BLOCKED:decoy-serp" in body or re.search(
+                r"anomaly|captcha|challenge-form|enablejs|JavaScript is required", body, re.I):
+            out.append(_rec(name, 3, [], urls, "BLOCKED:bot-wall", False))
+            continue
+        links = [u if u.startswith("http") else "https:" + u
+                 for u in (urllib.parse.unquote(m) for m in re.findall(pat, body))]
+        if not links:
+            out.append(_rec(name, 3, [], urls, "BLOCKED:no-result-markup", False))
+            continue
+        found = [u for u in links if _key(u)[0] == host.lower()]
+        out.append(_rec(name, 3, found, urls, "OK:HTTP200 returned=%d" % len(links), True))
+    return out
+
+
+def _local_title(url):
+    """The page's own <title> from the repo on disk - the unique string rung 4 searches."""
+    path = urllib.parse.urlsplit(url).path or "/"
+    fp = os.path.join(REPO_ROOT, path.lstrip("/"))
+    if path.endswith("/") or not os.path.splitext(fp)[1]:
+        fp = os.path.join(fp, "index.html")
+    try:
+        with open(fp, encoding="utf-8", errors="replace") as f:
+            m = re.search(r"<title[^>]*>(.*?)</title>", f.read(), re.S | re.I)
+    except OSError:
+        return ""
+    return html.unescape(m.group(1)).strip() if m else ""
+
+
+def rung4_titles(host, urls, limit=5, max_urls=8):
+    """Rung 4: search each page's unique title; hit = that exact URL came back."""
+    hits, statuses = {}, []
+    for u in urls[:max_urls]:
+        title = _local_title(u)
+        if not title:
+            statuses.append("skip")
+            continue
+        status, body = _req(FIRECRAWL_SEARCH, {"query": title, "limit": limit})
+        if status != 200:
+            statuses.append("http%s" % status)
+            continue
+        try:
+            web = (json.loads(body).get("data") or {}).get("web") or []
+        except ValueError:
+            statuses.append("unparseable")
+            continue
+        found = {_key(w.get("url") or "") for w in web}
+        hits[u] = _key(u) in found
+        statuses.append("ok")
+    answered = "ok" in statuses
+    return [{"engine": "title-search", "rung": 4, "count": int(sum(1 for v in hits.values() if v)),
+             "per_url_hits": hits,
+             "status": ("OK" if answered else "ERROR:no-title-query-answered")
+                       + " queries=%s" % ",".join(sorted(set(statuses))),
+             "usable": answered}]
+
+
+LADDER = ((1, rung1_harness), (2, rung2_indexnow),
+          (3, rung3_html_engines), (4, rung4_titles))
+
+
+def measure(host=TARGET_HOST, urls=None, force_rung=None):
+    """Climb the ladder; the first rung with a usable response answers.
+
+    A rung that returns 0 for every URL is a measurement and stops the climb;
+    only a rung where NO engine responded at all (transport error) lets the
+    climb continue. Rung 2 is engine status by construction, so it never answers.
+    """
+    urls = list(urls) if urls is not None else target_urls()
+    records, answered = [], None
+    for rung, fn in LADDER:
+        if force_rung and rung != force_rung:
+            continue
+        got = fn(host, urls)
+        records.extend(got)
+        if answered is None:
+            answered = next((r for r in got if r["usable"]), None)
+        if answered is not None and not force_rung:
+            break
+    answered = answered or {}
+    return {"host": host, "urls": len(urls),
+            "rung": int(answered.get("rung", 0)), "engine": answered.get("engine"),
+            "indexed_pages": int(answered.get("count", 0)),
+            "answered": bool(answered),
+            "per_engine": {r["engine"]: int(r["count"]) for r in records},
+            "records": records}
+
+
 if __name__ == "__main__":
     if "--selftest" in sys.argv:
         sys.exit(selftest())
+    if "--measure" in sys.argv:
+        force = None
+        if "--rung" in sys.argv:
+            force = int(sys.argv[sys.argv.index("--rung") + 1])
+        host = [a for a in sys.argv[1:] if not a.startswith("-")
+                and not a.isdigit()]
+        print(json.dumps(measure(host[0] if host else TARGET_HOST, force_rung=force),
+                         indent=2))
+        sys.exit(0)
     run()
+
+
+
