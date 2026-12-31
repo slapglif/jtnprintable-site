@@ -374,9 +374,37 @@ def selftest():
         assert classify("site:jtnprintable.com", [], True)[0] == "OK:unindexed"
         assert classify("site:jtnprintable.com", [], False)[0] == "BLOCKED:decoy-serp"
         assert classify("site:jtnprintable.com", ["https://jtnprintable.com/a"], True)[0] == "OK"
+
+        # The negative control must be able to FAIL: a hit on the bogus host scores
+        # above zero, while the exact-host filter drops any foreign URL.
+        assert NEG_CONTROL_HOST not in OUR_HOSTS
+        assert _rec("x", 1, ["https://%s/anything" % NEG_CONTROL_HOST], [], "OK", True)["count"] == 1
+        assert _key("https://example.com/")[0] != NEG_CONTROL_HOST
+
+        # measure(): the control is reported separately, rung 4 never supplies the
+        # site: count, and an all-blocked ladder answers None - never a false 0.
+        global LADDER, negative_control
+        saved_l, saved_c = LADDER, negative_control
+        try:
+            negative_control = lambda: {"host": NEG_CONTROL_HOST, "per_engine": {}, "count": 0,
+                                         "queried": [], "records": []}
+            blocked = lambda h, u: [_rec("fx", 1, [], u, "BLOCKED:HTTP429", False)]
+            titled = lambda h, u: [{"engine": "title-search", "rung": 4, "count": 1,
+                                    "per_url_hits": {u[0]: True}, "status": "OK", "usable": True}]
+            LADDER = ((1, blocked), (4, titled))
+            m = measure("jtnprintable.com", ["https://jtnprintable.com/a"])
+            assert m["indexed_pages"] is None and m["answered"] is False, m["indexed_pages"]
+            assert m["title_total"] == 1 and m["title_hits"] and m["control_count"] == 0
+            LADDER = ((1, lambda h, u: [_rec("fx", 1, ["https://jtnprintable.com/a"], u, "OK", True)]),)
+            m = measure("jtnprintable.com", ["https://jtnprintable.com/a"])
+            assert m["indexed_pages"] == 1 and m["answered"] is True, m
+        finally:
+            LADDER, negative_control = saved_l, saved_c
         print("selftest PASS")
         return 0
     except AssertionError as e:
+        import traceback
+        traceback.print_exc()
         print("selftest FAIL: %r" % (e,))
         return 1
 
@@ -449,7 +477,14 @@ def rung1_harness(host, urls, limit=100):
     """Rung 1: the harness web_search backend (keyless Firecrawl /v2/search)."""
     status, body = _req(FIRECRAWL_SEARCH, {"query": "site:" + host, "limit": limit})
     if status != 200 or "BLOCKED:decoy-serp" in body:
-        return [_rec("firecrawl-keyless", 1, [], urls, "BLOCKED:HTTP%s" % status, False)]
+        # surface the keyless-quota wake time so a blocked run is explainable
+        try:
+            wait = json.loads(body).get("retry_after_seconds")
+        except (ValueError, AttributeError):
+            wait = None
+        return [_rec("firecrawl-keyless", 1, [], urls,
+                     "BLOCKED:HTTP%s%s" % (status, " retry_after=%ss" % wait if wait else ""),
+                     False)]
     try:
         web = (json.loads(body).get("data") or {}).get("web") or []
     except ValueError:
@@ -509,6 +544,8 @@ def _local_title(url):
 
 def rung4_titles(host, urls, limit=5, max_urls=8):
     """Rung 4: search each page's unique title; hit = that exact URL came back."""
+    # shortcut: 8 URLs per run to stay inside the keyless tier; raise max_urls
+    # when the engine tolerates 87 title queries in one pass.
     hits, statuses = {}, []
     for u in urls[:max_urls]:
         title = _local_title(u)
@@ -535,6 +572,22 @@ def rung4_titles(host, urls, limit=5, max_urls=8):
              "usable": answered}]
 
 
+# Negative control: a host that cannot exist, so every engine must return 0.
+# A hit here means the adapter over-matches (substring, redirect, cached decoy)
+# and every real count in the same run is untrustworthy. Probed on EVERY run.
+NEG_CONTROL_HOST = "zzz-nonexistent-control-host.invalid"
+
+
+def negative_control():
+    """Bogus host through the counting adapters (never IndexNow: no submit for it)."""
+    recs = rung1_harness(NEG_CONTROL_HOST, []) + rung3_html_engines(NEG_CONTROL_HOST, [])
+    per = {r["engine"]: int(r["count"]) for r in recs}
+    return {"host": NEG_CONTROL_HOST, "per_engine": per,
+            "count": sum(per.values()),
+            "queried": [r["engine"] for r in recs if r["usable"]],
+            "records": recs}
+
+
 LADDER = ((1, rung1_harness), (2, rung2_indexnow),
           (3, rung3_html_engines), (4, rung4_titles))
 
@@ -547,6 +600,7 @@ def measure(host=TARGET_HOST, urls=None, force_rung=None):
     climb continue. Rung 2 is engine status by construction, so it never answers.
     """
     urls = list(urls) if urls is not None else target_urls()
+    control = negative_control()  # before any count in this run is trusted
     records, answered = [], None
     for rung, fn in LADDER:
         if force_rung and rung != force_rung:
@@ -554,14 +608,23 @@ def measure(host=TARGET_HOST, urls=None, force_rung=None):
         got = fn(host, urls)
         records.extend(got)
         if answered is None:
-            answered = next((r for r in got if r["usable"]), None)
+            # Rung 4 counts URLs whose own title came back, not pages the site:
+            # query returned - supplementary evidence, never the site: count.
+            answered = next((r for r in got if r["usable"] and r["rung"] != 4), None)
         if answered is not None and not force_rung:
             break
     answered = answered or {}
+    title = next((r for r in records if r["rung"] == 4), None)
     return {"host": host, "urls": len(urls),
             "rung": int(answered.get("rung", 0)), "engine": answered.get("engine"),
-            "indexed_pages": int(answered.get("count", 0)),
+            # None, never 0, when no site: rung answered - a block is not a zero
+            "indexed_pages": int(answered["count"]) if answered else None,
             "answered": bool(answered),
+            # the bogus host is measured on its own and never in indexed_pages
+            "control": control, "control_count": control["count"],
+            "control_broken": control["count"] > 0,
+            "title_hits": title["per_url_hits"] if title else {},
+            "title_total": int(title["count"]) if title else 0,
             "per_engine": {r["engine"]: int(r["count"]) for r in records},
             "records": records}
 
